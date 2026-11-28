@@ -62,7 +62,7 @@
       if (root && !root.querySelector(".sat-sheet")) {
         root.innerHTML = '<div class="panel sat-sheet" style="padding:16px;max-width:480px;margin:20px auto;background:#1a1a1a;color:#e8e0d0;border:1px solid #555">' +
           '<h2 style="margin-top:0">Saturday callback — No-cool sheet</h2>' +
-          '<p>Meter first. Isolate the open. Never jump. Parts LEFT.</p>' +
+          '<p>Meter first — prove the open on the meter before you touch a part. Isolate. Never jump. Parts LEFT.</p>' +
           '<ol id="sat-steps" style="line-height:1.8;padding-left:20px">' +
           '<li data-step="call" style="cursor:pointer">Call for cool (stat Y)</li>' +
           '<li data-step="240" style="cursor:pointer">240V at disconnect / contactor L1-L2</li>' +
