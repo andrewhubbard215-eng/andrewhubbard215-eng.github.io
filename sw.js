@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1409: Phone tip shows live SH/SC when running. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1409";
+/* HVAC Allstars — offline cache (v1410: Phone tip shows live SH/SC when running. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1410";
 const CORE = [
 "./",
 "./index.html",
