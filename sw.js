@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1412: sync SW + tighter FIRST YEAR LOCK status — BOTH dials FULL green 0.0 proven BEFORE any seat LEFT. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1412";
+/* HVAC Allstars — offline cache (v1413: sync SW + FIRST YEAR LOCK status bump. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1413";
 const CORE = [
 "./",
 "./index.html",
