@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1405: gauge chip clearer — HOLD each dial FULL green until BOTH 0.0 proven before seat LEFT. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1405";
+/* HVAC Allstars — offline cache (v1406: SW register synced to v1405. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1406";
 const CORE = [
 "./",
 "./index.html",
