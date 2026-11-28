@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1408: SW register synced. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1408";
+/* HVAC Allstars — offline cache (v1409: Phone tip shows live SH/SC when running. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1409";
 const CORE = [
 "./",
 "./index.html",
@@ -11,7 +11,7 @@ const CORE = [
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
-"./phone-floor.css?v=55",
+"./phone-floor.css?v=56",
 "./phone-sandbox-fit.css?v=6",
 "./phone-p0.css?v=16",
 "./phone-rail.css?v=9",
@@ -28,6 +28,5 @@ self.addEventListener("activate", function (e) {
   }).then(function () { return self.clients.claim(); }));
 });
 self.addEventListener("fetch", function (e) {
-  if (e.request.method !== "GET") return;
   e.respondWith(caches.match(e.request).then(function (r) { return r || fetch(e.request); }));
 });
