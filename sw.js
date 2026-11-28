@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1403: phone diamond park locked off no-cool sheet. Live play confirmed. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1403";
+/* HVAC Allstars — offline cache (v1404: no-cool sheet — prove OPEN (0 V or OL) on meter before touch/replace. Never jump. Parts LEFT. No combat. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1404";
 const CORE = [
 "./",
 "./index.html",
