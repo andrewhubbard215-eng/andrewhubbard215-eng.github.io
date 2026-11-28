@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1404: no-cool sheet — prove OPEN (0 V or OL) on meter before touch/replace. Never jump. Parts LEFT. No combat. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1404";
+/* HVAC Allstars — offline cache (v1405: gauge chip clearer — HOLD each dial FULL green until BOTH 0.0 proven before seat LEFT. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1405";
 const CORE = [
 "./",
 "./index.html",
