@@ -1,4 +1,4 @@
-/* Phone Saturday — parts tray capped so the no-cool sheet stays on screen */
+/* Phone Saturday — parts tray capped so the no-cool sheet stays on screen. Diamond park locked off sheet. */
 @media (max-width: 900px) {
   #screen-electrical.screen.active,
   #electrical-root {
@@ -83,6 +83,17 @@
     overflow: auto;
     z-index: 5;
     border-top: 2px solid #CE0034;
+  }
+  /* Phone diamond park locked off the no-cool sheet */
+  #electrical-root .sb-gauges,
+  #electrical-root #sb-gauge-run,
+  #electrical-root [data-sb-gauges],
+  #electrical-root .sb-diamond {
+    position: relative !important;
+    transform: none !important;
+    max-height: 20vh !important;
+    z-index: 2 !important;
+    pointer-events: auto !important;
   }
 }
 @media (max-width: 480px) {

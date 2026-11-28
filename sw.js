@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1402: live play confirmed — no crash. PS prove exam item (hose/trap/vent → 24V → vacuum vs rating → switch last) with why-wrong.  FIRST YEAR LOCK step 6 — EQUALIZED ≠ charge DO NOT RECOVER. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1402";
+/* HVAC Allstars — offline cache (v1403: phone diamond park locked off no-cool sheet. Live play confirmed. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1403";
 const CORE = [
 "./",
 "./index.html",
@@ -15,7 +15,7 @@ const CORE = [
 "./phone-sandbox-fit.css?v=6",
 "./phone-p0.css?v=16",
 "./phone-rail.css?v=9",
-"./saturday-phone.css?v=4",
+"./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 ];
