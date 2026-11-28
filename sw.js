@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1411: tighter gauge chip — HOLD BOTH dials FULL green = proven 0.0. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1411";
+/* HVAC Allstars — offline cache (v1412: sync SW + tighter FIRST YEAR LOCK status — BOTH dials FULL green 0.0 proven BEFORE any seat LEFT. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1412";
 const CORE = [
 "./",
 "./index.html",
