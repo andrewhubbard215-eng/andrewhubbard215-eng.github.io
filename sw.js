@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1410: Phone tip shows live SH/SC when running. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1410";
+/* HVAC Allstars — offline cache (v1411: tighter gauge chip — HOLD BOTH dials FULL green = proven 0.0. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1411";
 const CORE = [
 "./",
 "./index.html",
