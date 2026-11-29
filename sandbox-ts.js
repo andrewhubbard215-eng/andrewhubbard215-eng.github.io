@@ -1,5 +1,5 @@
 /* Shop save — TS sheet follows the bay, not a free tap.
-   v23 — standing first body names LOTO+meter then HOLD green 0.0 proven before seat LEFT: equalized is never a charge. Phone max-height holds.
+   v25 — sheet advances on real work: seats LEFT, Start, stable run, SH/SC read. Phone max-height holds. Equalized never a charge.
    v24 — standing wait locked to 2 min stable THEN SH/SC (matches version strip). Equalized never a charge. Phone max-height holds.
    v16 — cutout step names the plant on the fault line. Generic fingerprint is not a call.
    v15 — HPC/LPC cutout is not standing. Button no longer says Stop, sheet stayed on step 1.
@@ -14,6 +14,7 @@
     { n: "5", title: "Name the fingerprint", body: "High SH + low SC = leak. High SH + high SC = restriction. Low SH + high SC = overcharge. High head + SC about normal = dirty condenser. High head + high SC = air/noncondensables." }
   ];
   var named = false;
+  var progress = 0;
 
   function injectCss() {
     var s = document.getElementById("sb-ts-fix-css");
@@ -66,9 +67,35 @@
     return ol;
   }
 
+  function updateProgress() {
+    var ol = document.getElementById("sb-ts");
+    if (!ol) return;
+    var lis = ol.querySelectorAll("li");
+    if (!lis.length) return;
+    var status = document.getElementById("sb-status");
+    var stText = status ? (status.textContent || "").toLowerCase() : "";
+    var runBtn = document.getElementById("sb-run");
+    var running = runBtn && /stop/i.test(runBtn.textContent || "");
+    var seatsDone = document.querySelectorAll("#sandbox-root [data-part].seated, #sandbox-root .sb-seat.green, #sandbox-root button.seated").length >= 4 || /seated|four left|comp.*cond.*txv.*evap/i.test(stText);
+    var shRead = /sh\s*[:=]\s*\d|superheat/i.test(stText);
+    var scRead = /sc\s*[:=]\s*\d|subcool/i.test(stText);
+    var newProg = 0;
+    if (seatsDone) newProg = 1;
+    if (running) newProg = 2;
+    if (shRead) newProg = 3;
+    if (scRead) newProg = 4;
+    if (newProg > progress) progress = newProg;
+    lis.forEach(function (li, i) {
+      li.classList.remove("wait", "done");
+      if (i < progress) li.classList.add("done");
+      else if (i === progress) li.classList.add("wait");
+    });
+  }
+
   function refresh() {
     injectCss();
     mountList();
+    updateProgress();
   }
 
   if (document.readyState === "loading") {
@@ -78,4 +105,6 @@
   }
   setTimeout(refresh, 800);
   setTimeout(refresh, 2400);
+  setInterval(updateProgress, 1000);
+  document.addEventListener("click", function () { setTimeout(updateProgress, 200); }, true);
 })();
