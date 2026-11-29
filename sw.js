@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1419: vocational only. No combat. */
-const VER = "lt-allstars-v1419";
+/* HVAC Allstars — offline cache (v1420: vocational only. No combat. */
+const VER = "lt-allstars-v1420";
 const CORE = [
 "./",
 "./index.html",
