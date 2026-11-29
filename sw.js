@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1417: morning. No-cool sheet live. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1417";
+/* HVAC Allstars — offline cache (v1418: morning. No-cool sheet live. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1418";
 const CORE = [
 "./",
 "./index.html",
