@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1422: vocational only. No combat. */
-const VER = "lt-allstars-v1422";
+/* HVAC Allstars — offline cache (v1423: service tickets populate. No combat. */
+const VER = "lt-allstars-v1423";
 const CORE = [
 "./",
 "./index.html",
@@ -18,6 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
+"./service.js?v=1",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
