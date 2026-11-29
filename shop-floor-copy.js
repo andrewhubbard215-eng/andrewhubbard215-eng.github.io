@@ -1,4 +1,4 @@
-/* Shop floor copy — vocational status tips (v73). Parts LEFT. No combat. Equalized standing ≠ charge = DO NOT RECOVER. Never jump a safety. BOTH gauges full green 0.0 proven BEFORE any seat LEFT. No-cool: prove OPEN (0 V or OL) first. */
+/* Shop floor copy — vocational status tips (v74). Parts LEFT. No combat. Equalized standing ≠ charge = DO NOT RECOVER. Never jump a safety. BOTH gauges full green 0.0 proven BEFORE any seat LEFT. No-cool: prove OPEN (0 V or OL) first. */
 (function () {
   "use strict";
   function setStatus(msg) {
