@@ -105,6 +105,7 @@
   <script src="shop-floor-copy.js?v=74"></script>
   <script src="shop-labs-data.js?v=1"></script>
   <script src="shop-labs-floor.js?v=1"></script>
+  <script src="service.js?v=1"></script>
   <script>
     window.ltGo = function (id) {
       if ((id === "hub" || id === "shop" || id === "floor") && typeof window.ltGoHub === "function") {
@@ -127,9 +128,16 @@
             root.dataset.started = "1";
           }
         }
+        if (id === "service" && window.ServiceCalls && typeof window.ServiceCalls.start === "function") {
+          var sroot = document.getElementById("service-root");
+          if (sroot && !sroot.dataset.started) {
+            window.ServiceCalls.start(sroot);
+            sroot.dataset.started = "1";
+          }
+        }
       }
     };
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1422").catch(function () {});
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1423").catch(function () {});
     if (!window.LtFilm) {
       var s = document.createElement("script");
       s.src = "film.js?v=7";
