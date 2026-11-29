@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1414: sync SW + FIRST YEAR LOCK status: prove OPEN before touch on no-cool. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1414";
+/* HVAC Allstars — offline cache (v1415: sync SW + TS sheet advances with real work. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1415";
 const CORE = [
 "./",
 "./index.html",
