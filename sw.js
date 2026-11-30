@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1446: cache bust for v3.5.1189. Status strip: liquid line warm / suction cool after STABLE. No combat. */
-const VER = "lt-allstars-v1446";
+/* HVAC Allstars — offline cache (v1447: cache bust for v3.5.1189. Status strip: liquid line warm / suction cool after STABLE. No combat. */
+const VER = "lt-allstars-v1447";
 const CORE = [
 "./",
 "./index.html",

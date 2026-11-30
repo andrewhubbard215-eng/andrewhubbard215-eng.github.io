@@ -100,3 +100,17 @@
     min-height: 48px;
   }
 }
+
+/* tighter SH/SC call visibility once stable */
+#sb-call, #sb-sh, #sb-sc {
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  background: rgba(16, 185, 129, 0.15) !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  color: #10b981 !important;
+}
+#sb-status.stable ~ #sb-call, .stable #sb-call {
+  border: 1px solid #10b981 !important;
+}
+
