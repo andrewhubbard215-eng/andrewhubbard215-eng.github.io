@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1438: cache bust for v3.5.1181. Day 3 compression ratio lab packet. No combat. */
-const VER = "lt-allstars-v1438";
+/* HVAC Allstars — offline cache (v1439: cache bust for v3.5.1182. Clarify 2 min STABLE. No combat. */
+const VER = "lt-allstars-v1439";
 const CORE = [
 "./",
 "./index.html",
