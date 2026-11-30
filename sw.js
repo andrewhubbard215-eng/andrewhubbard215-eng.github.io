@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1429: LOTO lock-on explicit. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1429";
+/* HVAC Allstars — offline cache (v1430: LOTO lock-on explicit. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1430";
 const CORE = [
 "./",
 "./index.html",
