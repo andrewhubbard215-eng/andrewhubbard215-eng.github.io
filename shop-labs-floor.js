@@ -98,7 +98,7 @@
         ? "Lincoln catalog packet"
         : lab.series === "plywood"
           ? "Plywood electrical wall · HVAC parts"
-          : "Shop filler · 90-minute bay";
+          : "Shop filler · " + (lab.durationMin || 90) + "-minute bay";
     return (
       '<article class="lab-sheet">' +
       '<p class="eyebrow">' +
@@ -197,7 +197,9 @@
           return (
             '<button type="button" class="mode-card" data-lab="' +
             esc(l.id) +
-            '"><p class="eyebrow">Shop filler · 90 min</p><h3>' +
+            '"><p class="eyebrow">Shop filler · ' +
+            l.durationMin +
+            ' min</p><h3>' +
             esc(remap(l.title)) +
             "</h3><p>" +
             esc(courseCode(l.courseCode)) +
