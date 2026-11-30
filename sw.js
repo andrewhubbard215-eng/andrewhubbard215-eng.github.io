@@ -1,5 +1,9 @@
+<<<<<<< HEAD
 /* HVAC Allstars — offline cache (v1431: phone fault pills scroll + tighter. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1431";
+=======
+/* HVAC Allstars — offline cache (v1431: TS sheet phone readability tighter for vocational steps. Parts LEFT. No combat. */
+>>>>>>> b854e7b (shop: v3.5.1175 / SW v1431 — TS sheet phone: current step body always readable, higher contrast. Vocational accuracy. Parts LEFT. No combat.)
+const VER = "lt-allstars-v1432";
 const CORE = [
 "./",
 "./index.html",

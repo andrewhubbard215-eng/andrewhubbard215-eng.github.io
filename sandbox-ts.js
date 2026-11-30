@@ -1,8 +1,6 @@
 /* Shop save — TS sheet follows the bay, not a free tap.
+   v26 — phone: current step body always readable (vocational accuracy). Higher contrast. Sheet advances on real work. Phone max-height holds. Equalized never a charge.
    v25 — sheet advances on real work: seats LEFT, Start, stable run, SH/SC read. Phone max-height holds. Equalized never a charge.
-   v24 — standing wait locked to 2 min stable THEN SH/SC (matches version strip). Equalized never a charge. Phone max-height holds.
-   v16 — cutout step names the plant on the fault line. Generic fingerprint is not a call.
-   v15 — HPC/LPC cutout is not standing. Button no longer says Stop, sheet stayed on step 1.
    Advance only when the work is real: seat LEFT, run, read SH, read SC, name a fault. */
 (function () {
   "use strict";
@@ -31,10 +29,10 @@
       "#sb-ts li b{width:22px;height:22px;border-radius:4px;background:#CE0034;color:#fff;font-size:11px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}" +
       "#sb-ts li.done b{background:#3d7a52}" +
       "#sb-ts li strong{font-size:13px}" +
-      "#sb-ts li p{display:none;margin:0;flex:1 1 100%;font-size:12px;color:#9aa3ad}" +
+      "#sb-ts li p{display:none;margin:0;flex:1 1 100%;font-size:12px;color:#c8d0d8;line-height:1.35}" +
       "#sb-ts li.wait p{display:block}" +
-      ".sb-phone-vitals .pv-ts{flex:1 1 100%;font-size:11px;font-weight:600;color:#e8c450;letter-spacing:.02em}" +
-      "@media (max-width:480px){#sandbox-root #sb-ts,#sandbox-root #sb-ts:hover,#sandbox-root #sb-ts:focus-within{max-height:32vh!important;overflow-y:auto!important;display:grid!important;-webkit-overflow-scrolling:touch}#sb-ts li:not(.wait):not(.done){min-height:28px;padding:4px 6px}#sb-ts li.wait p{font-size:11px;line-height:1.3}#sb-fp,.sb-fp{order:3}#sb-sliders,.sb-sliders,#sb-run{order:2}}";
+      "#sb-ts li.wait strong{color:#e8c450}" +
+      "@media (max-width:480px){#sandbox-root #sb-ts,#sandbox-root #sb-ts:hover,#sandbox-root #sb-ts:focus-within{max-height:36vh!important;overflow-y:auto!important;display:grid!important;-webkit-overflow-scrolling:touch}#sb-ts li:not(.wait):not(.done){min-height:28px;padding:4px 6px}#sb-ts li.wait p{font-size:12px;line-height:1.35;color:#e8e8e8}#sb-fp,.sb-fp{order:3}#sb-sliders,.sb-sliders,#sb-run{order:2}}";
   }
 
   function mountList() {
