@@ -1,4 +1,4 @@
-/* Pulse LEFT rail + allow phone to scroll the parts list. Ready pulse on Start when all 4 seated. */
+/* Pulse LEFT rail + allow phone to scroll the parts list. Ready pulse on Start when all 4 seated. STABLE after 2 min run. */
 (function(){
   if (window.__ltSeatNudge) return;
   window.__ltSeatNudge = 1;
@@ -9,6 +9,7 @@
     document.head.appendChild(s);
   }
 
+  var runStartedAt = 0;
 
   function isSeated(id){
     var part = document.querySelector('#sandbox-root [data-part="'+id+'"]');
@@ -37,9 +38,26 @@
 
   function checkReady(){
     var run = document.getElementById("sb-run");
-    if (!run || /Stop compressor/i.test(run.textContent || "")) return;
-    var all = ["compressor", "condenser", "metering", "evaporator"].every(isSeated);
+    if (!run) return;
+    var running = /Stop compressor/i.test(run.textContent || "");
     var st = document.getElementById("sb-status");
+
+    if (running) {
+      run.style.boxShadow = "";
+      run.style.animation = "";
+      if (!runStartedAt) runStartedAt = Date.now();
+      var elapsed = (Date.now() - runStartedAt) / 1000;
+      if (st && elapsed >= 120 && !/STABLE — call SH\/SC/i.test(st.textContent || "")) {
+        st.textContent = "STABLE — call SH/SC fingerprint now. Pressures settled. Equalized standing ≠ charge — DO NOT RECOVER. Parts LEFT.";
+      } else if (st && elapsed < 120 && !/warming|settle|wait/i.test(st.textContent || "") && !/STABLE/i.test(st.textContent || "") && !/RUNNING/i.test(st.textContent || "")) {
+        var left = Math.max(0, Math.ceil(120 - elapsed));
+        st.textContent = "Running — wait " + left + "s STABLE then call SH/SC only. Equalized ≠ charge. Parts LEFT.";
+      }
+      return;
+    }
+
+    runStartedAt = 0;
+    var all = ["compressor", "condenser", "metering", "evaporator"].every(isSeated);
     if (all) {
       run.style.boxShadow = "0 0 0 3px #22c55e";
       run.style.animation = "ltPulse 1.2s ease-in-out infinite";
@@ -56,9 +74,15 @@
   document.addEventListener("click", function(ev){
     var run = document.getElementById("sb-run");
     if (!run || !(ev.target === run || run.contains(ev.target))) return;
-    if (/Stop compressor/i.test(run.textContent || "")) return;
+    if (/Stop compressor/i.test(run.textContent || "")) {
+      runStartedAt = 0;
+      return;
+    }
     var need = ["compressor", "condenser", "metering", "evaporator"].filter(function(id){ return !isSeated(id); });
-    if (!need.length) return;
+    if (!need.length) {
+      runStartedAt = Date.now();
+      return;
+    }
     need.forEach(function(id){
       var btn = document.querySelector('#sandbox-root [data-part="'+id+'"]');
       if (!btn) return;
