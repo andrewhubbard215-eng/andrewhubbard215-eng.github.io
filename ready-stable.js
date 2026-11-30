@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v2 stronger ready. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v3 stronger ready + line temps. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -32,7 +32,7 @@
     var el = Date.now() - startAt;
     var base = "Running " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " — STABLE READY. Call SH/SC now. Fingerprint: lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. Parts LEFT.";
+      st.textContent = base + " — STABLE READY. Call SH/SC now. Fingerprint: lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. After stable: liquid warm, suction cool/sweating. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
