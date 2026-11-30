@@ -22,15 +22,24 @@
     if (!st || !document.getElementById("sandbox-root")) return;
     if (!isRunning()) {
       startAt = 0;
+      st.style.color = "";
+      st.style.fontWeight = "";
+      st.style.background = "";
       return;
     }
     if (!startAt) startAt = Date.now();
     var el = Date.now() - startAt;
     var base = "Running " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " — STABLE. Call SH/SC fingerprint now. Parts LEFT. Equalized ≠ charge.";
+      st.textContent = base + " — STABLE READY. Call SH/SC fingerprint now. Parts LEFT. Equalized ≠ charge.";
+      st.style.color = "#0a0";
+      st.style.fontWeight = "bold";
+      st.style.background = "#e8ffe8";
     } else {
       st.textContent = base + " — wait 2:00 STABLE then SH/SC only. Parts LEFT.";
+      st.style.color = "";
+      st.style.fontWeight = "";
+      st.style.background = "";
     }
   }
 
