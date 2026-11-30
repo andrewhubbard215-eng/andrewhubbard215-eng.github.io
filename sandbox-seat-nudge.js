@@ -43,8 +43,8 @@
     if (all) {
       run.style.boxShadow = "0 0 0 3px #22c55e";
       run.style.animation = "ltPulse 1.2s ease-in-out infinite";
-      if (st && !/All 4 seated/i.test(st.textContent || "")) {
-        st.textContent = "All 4 seated — tap Start compressor. Wait 2 min stable THEN SH/SC. Equalized standing ≠ charge — DO NOT RECOVER.";
+      if (st && !/All 4 LEFT seated/i.test(st.textContent || "")) {
+        st.textContent = "All 4 LEFT seated — tap Start compressor. Wait 2 min STABLE then call SH/SC fingerprint only. Equalized standing ≠ charge — DO NOT RECOVER. Parts LEFT.";
       }
     } else {
       run.style.boxShadow = "";

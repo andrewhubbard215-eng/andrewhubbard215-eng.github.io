@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1433: cache bust for v3.5.1176. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1433";
+/* HVAC Allstars — offline cache (v1434: cache bust for v3.5.1177. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1434";
 const CORE = [
 "./",
 "./index.html",
