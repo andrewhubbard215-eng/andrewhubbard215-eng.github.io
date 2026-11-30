@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC. Vocational only. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v2 stronger ready. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -25,21 +25,24 @@
       st.style.color = "";
       st.style.fontWeight = "";
       st.style.background = "";
+      st.style.border = "";
       return;
     }
     if (!startAt) startAt = Date.now();
     var el = Date.now() - startAt;
     var base = "Running " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " — STABLE READY. Call SH/SC fingerprint now. Parts LEFT. Equalized ≠ charge.";
-      st.style.color = "#0a0";
+      st.textContent = base + " — STABLE READY. Call SH/SC now. Fingerprint: lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. Parts LEFT.";
+      st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
-      st.style.background = "#e8ffe8";
+      st.style.background = "#d1fae5";
+      st.style.border = "2px solid #059669";
     } else {
       st.textContent = base + " — wait 2:00 STABLE then SH/SC only. Parts LEFT.";
       st.style.color = "";
       st.style.fontWeight = "";
       st.style.background = "";
+      st.style.border = "";
     }
   }
 

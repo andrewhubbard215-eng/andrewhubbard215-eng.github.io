@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1443: cache bust for v3.5.1186. Status tip adds liquid/suction feel after stable. No combat. */
-const VER = "lt-allstars-v1443";
+/* HVAC Allstars — offline cache (v1444: cache bust for v3.5.1187. STABLE READY stronger green + fingerprint tip. No combat. */
+const VER = "lt-allstars-v1444";
 const CORE = [
 "./",
 "./index.html",
