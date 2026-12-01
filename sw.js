@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1455: cache bust for v3.5.1199. Saturday callback status polish. STABLE READY adds never jump safety prove OPEN first. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1455";
+/* HVAC Allstars — offline cache (v1456: cache bust after playtest. Sandbox gauges needles + digital live on start. Service ticket rail intact. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1456";
 const CORE = [
 "./",
 "./index.html",
