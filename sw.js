@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1450: cache bust for v3.5.1193. STABLE status now shows countdown + clearer READY banner. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1450";
+/* HVAC Allstars — offline cache (v1451: cache bust for v3.5.1194. Phone diamond tighter scale + larger seat hits for drag. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1451";
 const CORE = [
 "./",
 "./index.html",
@@ -12,7 +12,7 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=57",
-"./phone-sandbox-fit.css?v=7",
+"./phone-sandbox-fit.css?v=8",
 "./phone-p0.css?v=16",
 "./phone-rail.css?v=9",
 "./saturday-phone.css?v=5",

@@ -87,17 +87,21 @@
   }
 }
 
-/* v3.5.1178 morning: whole DX diamond visible on phone, seats scale to fit, drag from LEFT rail hits boxes. */
+/* v3.5.1194 morning: whole DX diamond visible on phone, larger hit areas for drag from LEFT rail onto boxes. Ladder stays readable. HUB AI docked clear of labs. */
 @media (max-width: 480px) {
   #sandbox-root #sb-seats, #sandbox-root .sb-diamond, #sandbox-root #sb-canvas-wrap {
-    transform: scale(0.88);
+    transform: scale(0.85);
     transform-origin: center top;
     margin: 0 auto;
     max-width: 100%;
   }
   #sandbox-root .sb-seat {
-    min-width: 48px;
-    min-height: 48px;
+    min-width: 52px;
+    min-height: 52px;
+    font-size: 11px !important;
+  }
+  #sandbox-root .sb-parts, #sandbox-root #sb-bin {
+    max-height: 22vh !important;
   }
 }
 
