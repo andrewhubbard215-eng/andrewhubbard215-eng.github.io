@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1460: ready status reminds HOLD full green bar proven ZERO. Vocational only. Parts LEFT. No combat.. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1460";
+/* HVAC Allstars — offline cache (v1461: cache bust for v3.5.1203. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1461";
 const CORE = [
 "./",
 "./index.html",
@@ -11,7 +11,7 @@ const CORE = [
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
-"./phone-floor.css?v=57",
+"./phone-floor.css?v=58",
 "./phone-sandbox-fit.css?v=8",
 "./phone-p0.css?v=16",
 "./phone-rail.css?v=9",
