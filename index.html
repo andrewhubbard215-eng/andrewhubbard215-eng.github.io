@@ -48,44 +48,33 @@
         <button class="mode-card" data-mode="ps-prove" type="button"><h3>PS prove path</h3><p>Hose/trap → vent → inducer → switch LAST</p></button>
         <button class="mode-card" data-mode="inducer-prove" type="button"><h3>Inducer prove</h3><p>Call → motor → hose/trap/vent → 24V → vacuum → switch LAST</p></button>
       </div>
+      <p class="version-strip">HVAC Allstars - v3.5.1198 - shop floor · FIRST YEAR LOCK: LOTO (locks power — no tools until locked. Breaker OFF, lock on, tag on) → meter 24V R-C/Y BEFORE hose → hoses OFF → HOLD dials FULL green 0.0 proven (both must hold) → seat LEFT → EQUALIZED ≠ charge (DO NOT RECOVER). Seat 4 LEFT, Start, wait full 2 min until pressures STABLE (hold steady — do not call SH/SC until then) then fingerprint only. After stable: liquid line warm, suction line cool/sweating. No-cool sheet live. Parts LEFT. Phone: whole DX diamond visible — drag from LEFT rail onto boxes (larger hits). Prove OPEN (0 V or OL) before touch. Never jump a safety. TS sheet advances with work. Vocational only — no combat.</p>
     </section>
     <section id="screen-sandbox" class="screen"><div id="sandbox-root"></div></section>
     <section id="screen-electrical" class="screen"><div id="electrical-root"></div></section>
     <section id="screen-exam" class="screen"><div id="exam-root"></div></section>
-    <section id="screen-voltmeter" class="screen"><div id="voltmeter-root"></div></section>
-    <section id="screen-ohm" class="screen"><div id="ohm-root"></div></section>
-    <section id="screen-ohms-law" class="screen"><div id="ohms-law-root"></div></section>
-    <section id="screen-saturday" class="screen"><div id="saturday-root"></div></section>
     <section id="screen-service" class="screen"><div id="service-root"></div></section>
     <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
-    <section id="screen-board-codes" class="screen"><div id="board-codes-root"></div></section>
     <section id="screen-ps-prove" class="screen"><div id="ps-prove-root"></div></section>
     <section id="screen-inducer-prove" class="screen"><div id="inducer-prove-root"></div></section>
-    <section id="screen-shoplabs" class="screen"><div id="shoplabs-root"></div></section>
   </div>
-  <p class="version-strip">HVAC Allstars - v3.5.1197 - shop floor · FIRST YEAR LOCK: LOTO (locks power — no tools until locked. Breaker OFF, lock on, tag on) → meter 24V R-C/Y BEFORE hose → hoses OFF → HOLD dials FULL green 0.0 proven (both must hold) → seat LEFT → EQUALIZED ≠ charge (DO NOT RECOVER). Seat 4 LEFT, Start, wait full 2 min until pressures STABLE (hold steady — do not call SH/SC until then) then fingerprint only. After stable: liquid line warm, suction line cool/sweating. No-cool sheet live. Parts LEFT. Phone: whole DX diamond visible — drag from LEFT rail onto boxes (larger hits). Prove OPEN (0 V or OL) before touch. Never jump a safety. TS sheet advances with work. Vocational only — no combat.</p>
-  <script src="sku.js?v=17"></script>
-  <script src="commandments.js?v=120"></script>
-  <script src="soo-limit.js?v=1"></script>
-  <script src="furnace-soo-floor.js?v=3"></script>
-  <script src="inducer-prove.js?v=1"></script>
-  <script src="voltmeter-school.js?v=8"></script>
-  <script src="ohm-school.js?v=3"></script>
-  <script src="ohms-law-school.js?v=4"></script>
-  <script src="truck-pouch.js?v=6"></script>
-  <script src="exam-untimed.js?v=3"></script>
-  <script src="exam-cutout.js?v=3"></script>
-  <script src="daily.js?v=3"></script>
-  <script src="tutorial.js?v=98"></script>
-  <script src="game.js?v=206"></script>
-  <script src="sandbox.js?v=166"></script>
-  <script src="sandbox-hunt.js?v=2"></script>
+  <script src="analog-gauges.js?v=9"></script>
+  <script src="sandbox.js?v=1"></script>
+  <script src="sandbox.p0.js?v=1"></script>
+  <script src="sandbox-seats.js?v=1"></script>
+  <script src="sandbox-seats.p0.js?v=1"></script>
+  <script src="sandbox-seats.p1.js?v=1"></script>
+  <script src="sandbox-seats.p2.js?v=1"></script>
+  <script src="sandbox-hook.js?v=1"></script>
   <script src="sandbox-eq.js?v=6"></script>
-  <script src="sandbox-hook.js?v=18"></script>
-  <script src="sandbox-seats.js?v=29"></script>
-  <script src="sandbox-seat-nudge.js?v=3"></script>
-  <script src="ready-stable.js?v=5"></script>
-  <script src="sandbox-packs.js?v=1"></script>
+  <script src="sandbox-seat-nudge.js?v=1"></script>
+  <script src="sandbox-seat-glass.js?v=1"></script>
+  <script src="ready-stable.js?v=6"></script>
+  <script src="sandbox-manifold.js?v=1"></script>
+  <script src="sandbox-call-glass.js?v=1"></script>
+  <script src="sandbox-charge-print.js?v=1"></script>
+  <script src="sandbox-hunt.js?v=1"></script>
+  <script src="sandbox-bom.js?v=1"></script>
   <script src="sandbox-poster.js?v=1"></script>
   <script src="sandbox-sound.js?v=1"></script>
   <script src="sandbox-ghost.js?v=1"></script>
@@ -138,7 +127,7 @@
         }
       }
     };
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1450").catch(function () {});
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1454").catch(function () {});
     if (!window.LtFilm) {
       var s = document.createElement("script");
       s.src = "film.js?v=7";
