@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1456: cache bust after playtest. Sandbox gauges needles + digital live on start. Service ticket rail intact. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1456";
+/* HVAC Allstars — offline cache (v1457: cache bust after playtest. Sandbox gauges needles + digital live on start. Service ticket rail intact. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1457";
 const CORE = [
 "./",
 "./index.html",
