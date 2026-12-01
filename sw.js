@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1459: HUB idle now guides seat+Start+2min STABLE + feel lines before SH/SC. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1459";
+/* HVAC Allstars — offline cache (v1460: ready status reminds HOLD full green bar proven ZERO. Vocational only. Parts LEFT. No combat.. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1460";
 const CORE = [
 "./",
 "./index.html",

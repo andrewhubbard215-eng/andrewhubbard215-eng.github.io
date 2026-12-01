@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v5 clearer READY banner. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v6 zero-hold tip in ready status. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -41,7 +41,7 @@
       st.style.padding = "4px 8px";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — waiting for STABLE (" + left + "s left). Hold steady. Do not call SH/SC yet. Parts LEFT.";
+      st.textContent = base + " — waiting for STABLE (" + left + "s left). Hold steady. Do not call SH/SC yet. Prove ZERO first: HOLD full green bar on both dials. Parts LEFT.";
       st.style.color = "#92400e";
       st.style.fontWeight = "bold";
       st.style.background = "#fef3c7";
