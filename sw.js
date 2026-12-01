@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1449: cache bust for v3.5.1192. Phone LEFT rail drag clarified. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1449";
+/* HVAC Allstars — offline cache (v1450: cache bust for v3.5.1193. STABLE status now shows countdown + clearer READY banner. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1450";
 const CORE = [
 "./",
 "./index.html",

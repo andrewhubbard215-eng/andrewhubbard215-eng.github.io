@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v4 tighter ready status + line feel first. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v5 clearer READY banner. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -26,6 +26,7 @@
       st.style.fontWeight = "";
       st.style.background = "";
       st.style.border = "";
+      st.style.padding = "";
       return;
     }
     if (!startAt) startAt = Date.now();
@@ -37,15 +38,18 @@
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
       st.style.border = "2px solid #059669";
+      st.style.padding = "4px 8px";
     } else {
-      st.textContent = base + " — wait 2:00 STABLE then SH/SC only. Parts LEFT.";
-      st.style.color = "";
-      st.style.fontWeight = "";
-      st.style.background = "";
-      st.style.border = "";
+      var left = Math.ceil((READY_MS - el) / 1000);
+      st.textContent = base + " — waiting for STABLE (" + left + "s left). Hold steady. Do not call SH/SC yet. Parts LEFT.";
+      st.style.color = "#92400e";
+      st.style.fontWeight = "bold";
+      st.style.background = "#fef3c7";
+      st.style.border = "1px solid #f59e0b";
+      st.style.padding = "2px 6px";
     }
   }
 
   setInterval(tick, 1000);
-  document.addEventListener("click", function () { setTimeout(tick, 100); }, true);
+  tick();
 })();
