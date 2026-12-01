@@ -78,13 +78,30 @@
           '<button type="button" class="btn" id="sat-floor" style="margin-top:12px">Shop floor</button>' +
           '</div>';
         var steps = root.querySelectorAll("#sat-steps li");
+        function updateSatStatus() {
+          var done = 0;
+          for (var j = 0; j < steps.length; j++) {
+            if (steps[j].style.textDecoration === "line-through") done++;
+          }
+          var st = document.getElementById("sat-status");
+          if (st) {
+            if (done === steps.length) {
+              st.textContent = "All steps metered. Proven OPEN (0 V or OL) where open. Never jump a safety. Now replace if needed.";
+              st.style.color = "#4caf50";
+            } else {
+              st.textContent = "Tap each step after you meter it green. " + done + "/" + steps.length + " proven.";
+            }
+          }
+        }
         for (var i = 0; i < steps.length; i++) {
           steps[i].onclick = function () {
             this.style.textDecoration = "line-through";
             this.style.color = "#4caf50";
             this.style.fontWeight = "bold";
+            updateSatStatus();
           };
         }
+        updateSatStatus();
         var bf = document.getElementById("sat-floor");
         if (bf) bf.onclick = function (e) { if (e) e.preventDefault(); goHub(); };
       }
