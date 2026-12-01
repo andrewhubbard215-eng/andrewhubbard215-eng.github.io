@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1452: cache bust for v3.5.1196. Phone first-year lock strip taller for more lock steps visible. Parts LEFT. No combat. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1452";
+/* HVAC Allstars — offline cache (v1453: cache bust for v3.5.1197. Phone DX diamond seats larger 52px hits. Parts LEFT. No combat. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1453";
 const CORE = [
 "./",
 "./index.html",

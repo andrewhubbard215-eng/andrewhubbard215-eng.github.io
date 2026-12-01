@@ -63,10 +63,10 @@
     overflow: visible !important;
   }
   #sandbox-root #sb-seats .sb-seat {
-    max-width: 48px !important;
-    max-height: 48px !important;
-    width: 46px !important;
-    height: 46px !important;
+    max-width: 54px !important;
+    max-height: 54px !important;
+    width: 52px !important;
+    height: 52px !important;
   }
   #sandbox-root .sb-gauges,
   #sandbox-root #sb-gauge-run,
