@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1458: include minisplit.js so Mini-split lab loads. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1458";
+/* HVAC Allstars — offline cache (v1459: HUB idle now guides seat+Start+2min STABLE + feel lines before SH/SC. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1459";
 const CORE = [
 "./",
 "./index.html",

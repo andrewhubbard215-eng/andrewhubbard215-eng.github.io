@@ -431,7 +431,7 @@
     if (isNaN(sh) || isNaN(sc)) {
       var kIdle = kind(fault);
       if (kIdle === "fan" || kIdle === "dirty") return;
-      var idle = "HUB: plant clear. Equalized pressure is not a reading. Start the compressor, then call SH/SC. Do not recover off a standing gauge.";
+      var idle = "HUB: plant clear. Seat 4 LEFT + Start, wait full 2 min STABLE. Feel lines first (liquid warm, suction cool/sweating), then call SH/SC. Equalized ≠ charge — do not recover.";
       if (fp.textContent !== idle) fp.textContent = idle;
       return;
     }
