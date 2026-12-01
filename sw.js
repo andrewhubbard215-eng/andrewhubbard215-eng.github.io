@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1457: cache bust after playtest. Sandbox gauges needles + digital live on start. Service ticket rail intact. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1457";
+/* HVAC Allstars — offline cache (v1458: include minisplit.js so Mini-split lab loads. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1458";
 const CORE = [
 "./",
 "./index.html",
@@ -19,6 +19,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./service.js?v=1",
+"./minisplit.js?v=1",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));

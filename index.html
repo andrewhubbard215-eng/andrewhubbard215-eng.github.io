@@ -96,6 +96,7 @@
   <script src="shop-labs-data.js?v=4"></script>
   <script src="shop-labs-floor.js?v=2"></script>
   <script src="service.js?v=1"></script>
+  <script src="minisplit.js?v=1"></script>
   <script>
     window.ltGo = function (id) {
       if ((id === "hub" || id === "shop" || id === "floor") && typeof window.ltGoHub === "function") {
@@ -127,7 +128,7 @@
         }
       }
     };
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1454").catch(function () {});
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1458").catch(function () {});
     if (!window.LtFilm) {
       var s = document.createElement("script");
       s.src = "film.js?v=7";
