@@ -33,7 +33,7 @@
     var el = Date.now() - startAt;
     var base = "Running " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " — STABLE READY — feel lines first (liquid warm, suction cool/sweating), then call SH/SC. Fingerprint: lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. Do not recover on equalized. Parts LEFT.";
+      st.textContent = base + " — STABLE READY — feel lines first (liquid warm, suction cool/sweating), then call SH/SC. Fingerprint: lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. Do not recover on equalized. Never jump a safety — prove OPEN (0 V or OL) first. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1453: cache bust for v3.5.1197. Phone DX diamond seats larger 52px hits. Parts LEFT. No combat. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1453";
+/* HVAC Allstars — offline cache (v1454: cache bust for v3.5.1198. STABLE READY adds never jump safety prove OPEN first. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1454";
 const CORE = [
 "./",
 "./index.html",
