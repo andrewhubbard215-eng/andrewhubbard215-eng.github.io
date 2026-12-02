@@ -964,7 +964,7 @@ input:focus, select:focus { outline: 2px solid var(--accent); border-color: tran
 .ph.lm { background: rgba(126,200,211,0.2); color: #7ec8d3; }
 .ph.lv { background: rgba(206,0,52,0.2); color: var(--accent); }
 .sb-status {
-  font-size: 12px; color: var(--gold); min-height: 36px; line-height: 1.4;
+  font-size: 14px; color: var(--gold); min-height: 40px; line-height: 1.45;
   margin: 8px 0 12px;
 }
 .manifold {
