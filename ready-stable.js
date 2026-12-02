@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v7: clearer LOOP OPEN seating tip when idle. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v8: stronger HOLD zero prove tip on LOOP OPEN. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -22,10 +22,9 @@
     if (!st || !document.getElementById("sandbox-root")) return;
     if (!isRunning()) {
       startAt = 0;
-      // Only set tip if currently looking like LOOP OPEN or emptyish, avoid fighting other modules
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — tap COMP · COND · TXV · EVAP LEFT (drag from LEFT rail) then Start. Prove ZERO: HOLD both dials full green 0.0 first. Equalized standing ≠ charge — do not recover. Parts LEFT.";
+        st.textContent = "LOOP OPEN — drag COMP · COND · TXV · EVAP from LEFT rail then Start. MUST HOLD both dials FULL green bar (~0.8s) until BOTH solid green 0.0 proven BEFORE any seat. Equalized standing ≠ charge — do not recover. Parts LEFT rail only.";
         st.style.color = "#1e3a8a";
         st.style.fontWeight = "bold";
         st.style.background = "#dbeafe";
