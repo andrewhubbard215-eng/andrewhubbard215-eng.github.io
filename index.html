@@ -29,8 +29,7 @@
         <img src="hub-portrait.jpg" alt="Professor HUB" class="title-hero-face" />
         <p class="eyebrow"><span class="lincoln-only">Lincoln Tech - HVAC</span><span class="store-only">Vocational HVAC trainer</span></p>
         <h1>HVAC <span class="lt-red">Allstars</span></h1>
-        <p class="lede">Clock In — shop floor.<br>FIRST YEAR LOCK (do not skip):<br>1. LOTO first (locks power — no tools until locked. Breaker OFF, lock on, tag on)<br>2. METER outdoor 24V R-C / Y BEFORE any hose<br>3. Hoses COMPLETELY OFF ports<br>4. HOLD each dial FULL green bar until BOTH read solid green 0.0 (proven ZERO — do not seat until both hold)<br>5. Seat LEFT only (drag from LEFT rail)
-6. EQUALIZED standing ≠ charge — DO NOT RECOVER. Seat 4 LEFT, Start, wait 2 min until STABLE (no SH/SC until steady) then only<br>Prove ZERO every hook-up. Hold full green 0.0 before seat LEFT. No-cool: prove OPEN (0 V or OL) on meter before touch or replace. Never jump a safety.</p>
+        <p class="lede">Clock In — shop floor.<br>FIRST YEAR LOCK (do not skip):<br>1. LOTO first (locks power — no tools until locked. Breaker OFF, lock on, tag on)<br>2. METER outdoor 24V R-C / Y BEFORE any hose<br>3. Hoses COMPLETELY OFF ports<br>4. HOLD each dial FULL green bar until BOTH read solid green 0.0 (proven ZERO — do not seat until both hold)<br>5. Seat LEFT only (drag from LEFT rail)<br>6. EQUALIZED standing ≠ charge — DO NOT RECOVER. Seat 4 LEFT, Start, wait 2 min until STABLE (no SH/SC until steady) then only<br>Prove ZERO every hook-up. Hold full green 0.0 before seat LEFT. No-cool: prove OPEN (0 V or OL) on meter before touch or replace. Never jump a safety.</p>
         <button class="btn primary btn-clock-hero" id="btn-start" type="button">Clock In</button>
       </div>
     </section>
@@ -49,7 +48,7 @@
         <button class="mode-card" data-mode="ps-prove" type="button"><h3>PS prove path</h3><p>Hose/trap → vent → inducer → switch LAST</p></button>
         <button class="mode-card" data-mode="inducer-prove" type="button"><h3>Inducer prove</h3><p>Call → motor → hose/trap/vent → 24V → vacuum → switch LAST</p></button>
       </div>
-      <p class="version-strip">HVAC Allstars - v3.5.1209 - shop floor · FIRST YEAR LOCK: 1 LOTO (Breaker OFF+lock+tag) → 2 meter 24V R-C/Y BEFORE hose → 3 hoses OFF → 4 HOLD BOTH dials FULL green bar until solid green 0.0 proven on BOTH → 5 seat LEFT only. EQUALIZED ≠ charge (DO NOT RECOVER). Seat 4, Start, 2 min STABLE then SH/SC. Liquid warm / suction cool. Parts LEFT rail only. Prove OPEN before touch. Never jump a safety. Vocational only — no combat.</p>
+      <p class="version-strip">HVAC Allstars - v3.5.1210 - shop floor · FIRST YEAR LOCK: 1 LOTO (Breaker OFF+lock+tag) → 2 meter 24V R-C/Y BEFORE hose → 3 hoses OFF → 4 HOLD BOTH dials FULL green bar until solid green 0.0 proven on BOTH → 5 seat LEFT only. EQUALIZED ≠ charge (DO NOT RECOVER). Seat 4, Start, 2 min STABLE then SH/SC. Liquid warm / suction cool. Parts LEFT rail only. Prove OPEN before touch. Never jump a safety. Vocational only — no combat.</p>
     </section>
     <section id="screen-sandbox" class="screen"><div id="sandbox-root"></div></section>
     <section id="screen-electrical" class="screen"><div id="electrical-root"></div></section>
@@ -130,7 +129,7 @@
         }
       }
     };
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1468").catch(function () {});
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1469").catch(function () {});
     if (!window.LtFilm) {
       var s = document.createElement("script");
       s.src = "film.js?v=7";
