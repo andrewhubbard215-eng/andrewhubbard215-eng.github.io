@@ -1,4 +1,4 @@
-/* HVAC Allstars — offline cache (v1475: cache bust for v3.5.1217. prioritize HOLD both dials ~1s proven ZERO first. Vocational only. Parts LEFT rail only. No combat. */
+/* HVAC Allstars — offline cache (v1476: cache bust for v3.5.1217. prioritize HOLD both dials ~1s proven ZERO first. Vocational only. Parts LEFT rail only. No combat. */
 const VER = "lt-allstars-v1476";
 const CORE = [
 "./",
