@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v8: stronger HOLD zero prove tip on LOOP OPEN. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v9: stronger HOLD both dials FULL green 0.0 proven tip. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -24,7 +24,7 @@
       startAt = 0;
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — drag COMP · COND · TXV · EVAP from LEFT rail then Start. MUST HOLD both dials FULL green bar (~0.8s) until BOTH solid green 0.0 proven BEFORE any seat. Equalized standing ≠ charge — do not recover. Parts LEFT rail only.";
+        st.textContent = "LOOP OPEN — drag COMP · COND · TXV · EVAP from LEFT rail then Start. MUST HOLD BOTH dials FULL green bar (~0.8s) until BOTH solid green 0.0 proven BEFORE any seat. Equalized standing ≠ charge — do not recover. Parts LEFT rail only.";
         st.style.color = "#1e3a8a";
         st.style.fontWeight = "bold";
         st.style.background = "#dbeafe";
@@ -51,7 +51,7 @@
       st.style.padding = "4px 8px";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — waiting for STABLE (" + left + "s left). Hold steady. Do not call SH/SC yet. Prove ZERO first: HOLD full green bar on both dials. Parts LEFT.";
+      st.textContent = base + " — waiting for STABLE (" + left + "s left). Hold steady. Do not call SH/SC yet. Prove ZERO first: HOLD full green bar on BOTH dials. Parts LEFT.";
       st.style.color = "#92400e";
       st.style.fontWeight = "bold";
       st.style.background = "#fef3c7";
