@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1466: cache bust for v3.5.1207. Clearer HOLD both dials. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1466";
+/* HVAC Allstars — offline cache (v1467: cache bust for v3.5.1208. Clearer HOLD both dials. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1467";
 const CORE = [
 "./",
 "./index.html",

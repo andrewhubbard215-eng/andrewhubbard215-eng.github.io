@@ -43,10 +43,10 @@
   }
   #sandbox-root #sb-canvas-wrap {
     order: -8 !important;
-    flex: 0 0 46vh !important;
-    height: 46vh !important;
+    flex: 0 0 42vh !important;
+    height: 42vh !important;
     min-height: 280px !important;
-    max-height: 50vh !important;
+    max-height: 46vh !important;
     position: relative !important;
     z-index: 3 !important;
     overflow: visible !important;
@@ -59,7 +59,7 @@
   }
   #sandbox-root #sb-seats {
     height: 100% !important;
-    max-height: 46vh !important;
+    max-height: 42vh !important;
     overflow: visible !important;
   }
   #sandbox-root #sb-seats .sb-seat {
