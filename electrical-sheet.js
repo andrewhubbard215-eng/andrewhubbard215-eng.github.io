@@ -1,4 +1,4 @@
-/* Shop-floor no-cool law on the ladder. Loads after electrical.js. v23 */
+/* Shop-floor no-cool law on the ladder. Loads after electrical.js. v24 higher-contrast yell for phone/shop lights. */
 (function () {
   var proved = {};
   var painting = false;
@@ -270,7 +270,7 @@
     if (!n) {
       n = document.createElement("p");
       n.id = "el-sheet-yell";
-      n.style.cssText = "margin:8px 12px;color:#f5c542;font:600 13px/1.35 sans-serif";
+      n.style.cssText = "margin:8px 12px;padding:8px 10px;background:#1a1200;color:#ffe566;border:1px solid #f5c542;border-radius:4px;font:700 14px/1.4 sans-serif";
       var host = document.querySelector("#el-replace") && document.querySelector("#el-replace").parentNode;
       if (host) host.appendChild(n);
       else {

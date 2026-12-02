@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1470: cache bust for v3.5.1211. clearer LEFT rail drag tip. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1470";
+/* HVAC Allstars — offline cache (v1471: cache bust for v3.5.1212. no-cool sheet yell higher contrast. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1471";
 const CORE = [
 "./",
 "./index.html",
