@@ -1,4 +1,4 @@
-/* Shop floor copy — vocational status tips (v77). Parts LEFT. No combat. Equalized standing ≠ charge = DO NOT RECOVER. Never jump a safety. BOTH gauges full green 0.0 proven BEFORE any seat LEFT. No-cool: prove OPEN (0 V or OL) first. LOTO: Breaker OFF, lock on, tag on before tools. After stable: liquid warm, suction cool/sweating. */
+/* Shop floor copy — vocational status tips (v78). Parts LEFT rail only. No combat. Equalized standing ≠ charge = DO NOT RECOVER. Never jump a safety. BOTH gauges full green 0.0 proven BEFORE any seat LEFT. No-cool: prove OPEN (0 V or OL) first. LOTO: Breaker OFF, lock on, tag on before tools. After stable: liquid warm, suction cool/sweating. */
 
 (function () {
   "use strict";
@@ -11,7 +11,7 @@
     if (!root) return;
     var st = document.getElementById("sb-status");
     if (st && /Standing pressures\s+-\s+Tech\s+-\s+seat the four LEFT/i.test(st.textContent || "")) {
-      setStatus("FIRST YEAR LOCK — do not skip: 1) LOTO (Breaker OFF, lock on, tag on — no tools until locked) 2) Meter outdoor 24V R-C / Y BEFORE any hose 3) Hoses COMPLETELY OFF ports 4) HOLD each dial solid FULL green bar ~0.8s until BOTH read 0.0 (full green = proven ZERO) 5) Seat LEFT only after BOTH proven (COMP · COND · TXV · EVAP). Parts LEFT. EQUALIZED/STANDING ≠ charge — DO NOT RECOVER. Seat 4 LEFT, Start, wait full 2 min until STABLE (no SH/SC until pressures hold), then fingerprint only. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under/leak. TXV by SC 8–14. Piston by chart SH. After stable: liquid warm, suction cool/sweating. Never jump a safety. No-cool: prove OPEN (0 V or OL) before touch. No skip.");
+      setStatus("FIRST YEAR LOCK — do not skip: 1) LOTO (Breaker OFF, lock on, tag on — no tools until locked) 2) Meter outdoor 24V R-C / Y BEFORE any hose 3) Hoses COMPLETELY OFF ports 4) HOLD each dial solid FULL green bar ~0.8s until BOTH read 0.0 (full green = proven ZERO) 5) Seat LEFT only after BOTH proven (COMP · COND · TXV · EVAP). Parts LEFT rail only — drag from left, never right. EQUALIZED/STANDING ≠ charge — DO NOT RECOVER. Seat 4 LEFT, Start, wait full 2 min until STABLE (no SH/SC until pressures hold), then fingerprint only. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under/leak. TXV by SC 8–14. Piston by chart SH. After stable: liquid warm, suction cool/sweating. Never jump a safety. No-cool: prove OPEN (0 V or OL) before touch. No skip.");
     }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
