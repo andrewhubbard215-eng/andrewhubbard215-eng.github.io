@@ -195,3 +195,22 @@ body:has(#screen-hub.active){overflow: hidden !important;height: 100dvh !importa
 .rc-scale.rc-stop,#rc-scale-read.rc-stop{color:#fca5a5;}
 .rc-status{margin:10px 0 0;font-size:12px;min-height:36px;}
 .rc-head{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+
+/* 2026-12-02 short: clearer LEFT part labels under 400px */
+@media (max-width: 400px) {
+  #sandbox-root .sb-palette [data-part],
+  #sandbox-root #sb-bin .sb-item {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.3px;
+    padding: 7px 2px !important;
+    min-height: 48px !important;
+  }
+  #sandbox-root .sb-palette [data-part]::after {
+    content: " L";
+    font-size: 9px;
+    opacity: 0.75;
+  }
+}
+
