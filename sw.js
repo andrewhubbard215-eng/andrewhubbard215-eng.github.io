@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1471: cache bust for v3.5.1212. no-cool sheet yell higher contrast. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1471";
+/* HVAC Allstars — offline cache (v1472: cache bust for v3.5.1213. phone rail more spacing between LEFT part buttons. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1472";
 const CORE = [
 "./",
 "./index.html",
@@ -14,7 +14,7 @@ const CORE = [
 "./phone-floor.css?v=58",
 "./phone-sandbox-fit.css?v=8",
 "./phone-p0.css?v=16",
-"./phone-rail.css?v=9",
+"./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",

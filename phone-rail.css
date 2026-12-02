@@ -105,3 +105,15 @@
   }
   #sandbox-root .sb-zone-b > * { scroll-snap-align: start; flex-shrink: 0; }
 }
+
+/* v3.5.1213 phone rail spacing: more room between LEFT part buttons so full names stay readable and tappable on small phones / with gloves. Parts LEFT only. */
+@media (max-width: 480px) {
+  #sandbox-root .sb-palette [data-part],
+  #sandbox-root .parts-tray [data-part],
+  #sandbox-root [data-parts-tray] [data-part] {
+    margin-bottom: 6px !important;
+    padding: 6px 4px !important;
+    min-height: 48px !important;
+    line-height: 1.2 !important;
+  }
+}
