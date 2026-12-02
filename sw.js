@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1479: cache bust for v3.5.1220. Status tip stresses liquid warm / suction cool only after full 2 min STABLE. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1479";
+/* HVAC Allstars — offline cache (v1480: cache bust for v3.5.1221. Status tip stresses HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1480";
 const CORE = [
 "./",
 "./index.html",
