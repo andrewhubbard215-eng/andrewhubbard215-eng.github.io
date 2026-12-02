@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1477: cache bust for v3.5.1218. larger status font for better floor readability. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1477";
+/* HVAC Allstars — offline cache (v1478: cache bust for v3.5.1219. Status tip stresses liquid warm / suction cool only after full 2 min STABLE. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1478";
 const CORE = [
 "./",
 "./index.html",
