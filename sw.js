@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1469: cache bust for v3.5.1210. FIRST YEAR LOCK step 5/6 line break. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1469";
+/* HVAC Allstars — offline cache (v1470: cache bust for v3.5.1211. clearer LEFT rail drag tip. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1470";
 const CORE = [
 "./",
 "./index.html",
