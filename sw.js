@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1474: cache bust for v3.5.1214. phone rail more spacing between LEFT part buttons. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1474";
+/* HVAC Allstars — offline cache (v1475: cache bust for v3.5.1216. EPA exam label clarity. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1475";
 const CORE = [
 "./",
 "./index.html",
