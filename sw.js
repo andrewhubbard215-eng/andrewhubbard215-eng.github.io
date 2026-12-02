@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1467: cache bust for v3.5.1208. Clearer HOLD both dials. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1467";
+/* HVAC Allstars — offline cache (v1468: cache bust for v3.5.1209. Meter school: COM on C, RED on R for 24 VAC R–C.  Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1468";
 const CORE = [
 "./",
 "./index.html",
