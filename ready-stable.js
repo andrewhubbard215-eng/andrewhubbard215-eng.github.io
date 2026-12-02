@@ -24,7 +24,7 @@
       startAt = 0;
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — drag COMP · COND · TXV · EVAP from LEFT rail then Start. MUST HOLD BOTH dials FULL green bar (hold ~0.8s until solid green 0.0 on BOTH) proven ZERO before any seat. Do not seat early. Equalized standing ≠ charge — do not recover. Parts LEFT rail only.";
+        st.textContent = "LOOP OPEN — drag COMP · COND · TXV · EVAP from LEFT rail then Start. MUST HOLD BOTH dials FULL green bar until solid green 0.0 on BOTH (~1s hold) proven ZERO before any seat. Do not seat early. Equalized standing ≠ charge — do not recover. Parts LEFT rail only.";
         st.style.color = "#1e3a8a";
         st.style.fontWeight = "bold";
         st.style.background = "#dbeafe";

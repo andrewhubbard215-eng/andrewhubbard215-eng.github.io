@@ -48,7 +48,7 @@
     if (!chip) {
       chip = document.createElement("div");
       chip.id = "sb-eq-chip";
-      chip.textContent = "EQUALIZED ≠ charge — DO NOT RECOVER. Hoses OFF. HOLD BOTH dials FULL green bar = proven 0.0. Then seat 4 LEFT only. Start → 2 min stable → SH/SC.";
+      chip.textContent = "EQUALIZED ≠ charge — DO NOT RECOVER. Hoses OFF. HOLD BOTH dials FULL green bar until solid green 0.0 on BOTH. Then seat 4 LEFT only. Start → 2 min stable → SH/SC.";
     }
     if (chip.parentNode !== box) box.insertBefore(chip, box.firstChild);
     if (wrap.parentNode !== box) box.insertBefore(wrap, chip.nextSibling);
@@ -136,7 +136,7 @@
     if (chip) {
       chip.style.display = on ? "none" : "block";
       if (!on && lo != null && hi != null && Math.abs(lo - hi) <= 8) {
-        chip.textContent = "EQUALIZED ≠ charge — DO NOT RECOVER. Hoses OFF. HOLD BOTH dials FULL green bar = proven 0.0. Then seat 4 LEFT only. Start → 2 min stable → SH/SC.";
+        chip.textContent = "EQUALIZED ≠ charge — DO NOT RECOVER. Hoses OFF. HOLD BOTH dials FULL green bar until solid green 0.0 on BOTH. Then seat 4 LEFT only. Start → 2 min stable → SH/SC.";
       } else if (!on) {
         chip.textContent = "STANDING — compressor off. No SH/SC until it runs.";
       }
