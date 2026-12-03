@@ -71,6 +71,17 @@
   .lt-hose, .lt-port { min-height: 44px; pointer-events: auto; position: relative; z-index: 7; }
 }
 
+/* v3.5.1227 phone: more clearance so hose/parts drop stays above dispatch bar on small screens. Parts LEFT. No combat. */
+@media (max-width: 480px) {
+  .lt-hose, .lt-port, #lt-hose, [data-hose-drop], .sb-drop-zone {
+    z-index: 12 !important;
+    margin-bottom: 12px !important;
+    position: relative;
+  }
+  #svc-system-host, #lt-ticket-bay { padding-bottom: 128px !important; }
+  #lt-dispatch, #sb-dispatch { max-height: 48px !important; }
+}
+
 /* v3.5.1136 phone: LEFT seat plates labels fully readable under 480px — wrap if needed, no ellipsis clip, 10px bold. Positions untouched. */
 @media (max-width: 480px) {
   #sb-seats .sb-seat:not(.on) span {

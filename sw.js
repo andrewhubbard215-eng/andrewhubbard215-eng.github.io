@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1485: cache bust for v3.5.1226. Hold-to-prove ZERO on dials ~1s. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1485";
+/* HVAC Allstars — offline cache (v1486: cache bust for v3.5.1227. Phone hose/parts drop more clearance above dispatch. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1486";
 const CORE = [
 "./",
 "./index.html",
