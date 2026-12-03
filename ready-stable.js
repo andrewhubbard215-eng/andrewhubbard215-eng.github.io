@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v10: clearer HOLD both dials FULL green ~0.8s until solid 0.0 proven before seat. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v9: status tip stresses PROVE ZERO FIRST — HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH before seat. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -24,12 +24,12 @@
       startAt = 0;
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH first. Then drag COMP · COND · TXV · EVAP from LEFT rail + Start. Do not seat early. Equalized ≠ charge — do not recover. Parts LEFT rail only.";
+        st.textContent = "LOOP OPEN — PROVE ZERO FIRST: HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH. Then seat COMP · COND · TXV · EVAP from LEFT rail + Start. Do not seat early. Equalized ≠ charge. Parts LEFT only.";
         st.style.color = "#1e3a8a";
         st.style.fontWeight = "bold";
         st.style.background = "#dbeafe";
         st.style.border = "1px solid #3b82f6";
-        st.style.padding = "2px 6px";
+        st.style.padding = "4px 8px";
       } else {
         st.style.color = "";
         st.style.fontWeight = "";
@@ -51,7 +51,7 @@
       st.style.padding = "4px 8px";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — waiting for STABLE (" + left + "s left). Hold steady. Do not call SH/SC yet. Prove ZERO first: HOLD full green bar on BOTH dials. Parts LEFT.";
+      st.textContent = base + " — waiting for STABLE (" + left + "s left). Hold steady. Do not call SH/SC yet. PROVE ZERO: HOLD full green bar on BOTH dials first. Parts LEFT.";
       st.style.color = "#92400e";
       st.style.fontWeight = "bold";
       st.style.background = "#fef3c7";
