@@ -1,4 +1,4 @@
-/* Analog manifold faces — both sides always visible, follow live LPC/HPC. v12: phone width bump. */
+/* Analog manifold faces — both sides always visible, follow live LPC/HPC. v13: phone dials larger (200px) for glove taps. */
 (function () {
   "use strict";
   function parsePsig(el) {
@@ -42,8 +42,8 @@
       "max-height:none!important;overflow:visible!important;visibility:visible!important;opacity:1!important;";
     var lowCv = wrap.querySelector("#sb-g-low");
     var highCv = wrap.querySelector("#sb-g-high");
-    if (lowCv) lowCv.style.cssText = "display:block!important;width:min(45vw,180px)!important;height:auto!important;max-height:none!important;";
-    if (highCv) highCv.style.cssText = "display:block!important;width:min(45vw,180px)!important;height:auto!important;max-height:none!important;";
+    if (lowCv) lowCv.style.cssText = "display:block!important;width:min(48vw,200px)!important;height:auto!important;max-height:none!important;";
+    if (highCv) highCv.style.cssText = "display:block!important;width:min(48vw,200px)!important;height:auto!important;max-height:none!important;";
     if (!wrap.parentNode) box.appendChild(wrap);
     return wrap;
   }
