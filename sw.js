@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1491: cache bust for v3.5.1232. Service calls template + starter. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1491";
+/* HVAC Allstars — offline cache (v1492: cache bust for v3.5.1233 clearer FIRST YEAR LOCK HOLD both dials. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1492";
 const CORE = [
 "./",
 "./index.html",
