@@ -73,6 +73,11 @@
     ctx.font = "11px system-ui,sans-serif";
     ctx.fillStyle = "#94a3b8";
     ctx.fillText(label, cx, cy + 16);
+    if (cv.dataset.proven === "1") {
+      ctx.fillStyle = "#22c55e";
+      ctx.font = "bold 12px system-ui,sans-serif";
+      ctx.fillText("ZERO OK", cx, cy + 32);
+    }
   }
   function first(ids) {
     for (var i = 0; i < ids.length; i++) {
@@ -137,7 +142,7 @@
   else window.addEventListener("load", function () { watch(); tick(); });
 })();
 
-/* v3.5.1224: hold-to-prove ZERO on dials. Vocational: HOLD ~1s on each canvas while standing. */
+/* v3.5.1231: hold-to-prove ZERO with ZERO OK label on dials. Vocational: HOLD ~1s on each canvas while standing. */
 (function () {
   "use strict";
   var holds = { low: 0, high: 0 };
@@ -145,7 +150,7 @@
   function prove(side) {
     holds[side] = 1;
     var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
-    if (cv) cv.style.boxShadow = "0 0 0 4px #22c55e";
+    if (cv) cv.style.boxShadow = "0 0 0 6px #22c55e"; cv.dataset.proven = "1";
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
       if (chip) chip.textContent = "ZERO PROVEN on BOTH — seat COMP · COND · TXV · EVAP from LEFT rail + Start. Equalized ≠ charge. Parts LEFT.";
