@@ -142,21 +142,35 @@
   else window.addEventListener("load", function () { watch(); tick(); });
 })();
 
-/* v3.5.1231: hold-to-prove ZERO with ZERO OK label on dials. Vocational: HOLD ~1s on each canvas while standing. */
+/* v3.5.1234: live HOLD feedback while proving ZERO. Vocational: HOLD ~1s FULL green bar on each dial. */
 (function () {
   "use strict";
   var holds = { low: 0, high: 0 };
   var timers = {};
-  function prove(side) {
-    holds[side] = 1;
-    var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
-    if (cv) cv.style.boxShadow = "0 0 0 6px #22c55e"; cv.dataset.proven = "1";
+  var progress = { low: 0, high: 0 };
+  function statusMsg() {
+    var st = document.getElementById("sb-status");
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
       if (chip) chip.textContent = "ZERO PROVEN on BOTH — seat COMP · COND · TXV · EVAP from LEFT rail + Start. Equalized ≠ charge. Parts LEFT.";
-      var st = document.getElementById("sb-status");
-      if (st && /PROVE ZERO|LOOP OPEN/i.test(st.textContent || "")) st.textContent = "ZERO PROVEN — seat 4 LEFT then Start. Wait 2 min STABLE before SH/SC. Parts LEFT only.";
+      if (st) st.textContent = "ZERO PROVEN — seat 4 LEFT then Start. Wait 2 min STABLE before SH/SC. Parts LEFT only.";
+      return;
     }
+    var parts = [];
+    if (holds.low) parts.push("LOW proven");
+    else if (progress.low > 0) parts.push("HOLDING LOW");
+    if (holds.high) parts.push("HIGH proven");
+    else if (progress.high > 0) parts.push("HOLDING HIGH");
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH";
+    if (chip) chip.textContent = msg;
+    if (st && /PROVE ZERO|LOOP OPEN|HOLD/i.test(st.textContent || "")) st.textContent = msg;
+  }
+  function prove(side) {
+    holds[side] = 1;
+    progress[side] = 0;
+    var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
+    if (cv) { cv.style.boxShadow = "0 0 0 6px #22c55e"; cv.dataset.proven = "1"; }
+    statusMsg();
   }
   function bind() {
     ["sb-g-low", "sb-g-high"].forEach(function (id) {
@@ -165,14 +179,18 @@
       cv.dataset.holdBound = "1";
       var side = id === "sb-g-low" ? "low" : "high";
       function start(e) {
-        if (running && running()) return; // only while standing
+        if (running && running()) return;
         e.preventDefault();
         clearTimeout(timers[side]);
+        progress[side] = 1;
+        statusMsg();
         timers[side] = setTimeout(function () { prove(side); }, 1000);
         cv.style.opacity = "0.85";
       }
       function end() {
         clearTimeout(timers[side]);
+        if (!holds[side]) progress[side] = 0;
+        statusMsg();
         cv.style.opacity = "1";
       }
       cv.addEventListener("pointerdown", start);
@@ -186,4 +204,5 @@
     var runBtn = document.getElementById("sb-run");
     return !!(runBtn && /stop/i.test(runBtn.textContent || ""));
   }
+  setTimeout(statusMsg, 800);
 })();
