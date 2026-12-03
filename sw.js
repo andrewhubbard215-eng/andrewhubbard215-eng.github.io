@@ -1,4 +1,4 @@
-/* HVAC Allstars — offline cache (v1497: HOLD progress glow on dials for glove use. Vocational only. Parts LEFT rail only. No combat. */
+/* HVAC Allstars — offline cache (v1497: HOLD ZERO glove-friendly (no pointerleave cancel, amber pulse). load shop-floor-copy.js first-year lock tip into sandbox status. Vocational only. Parts LEFT rail only. No combat. */
 const VER = "lt-allstars-v1497";
 const CORE = [
 "./",
