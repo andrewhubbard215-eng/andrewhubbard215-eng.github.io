@@ -152,8 +152,8 @@
     var st = document.getElementById("sb-status");
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
-      if (chip) chip.textContent = "ZERO PROVEN on BOTH — seat COMP · COND · TXV · EVAP from LEFT rail + Start. Equalized ≠ charge. Parts LEFT.";
-      if (st) st.textContent = "ZERO PROVEN — seat 4 LEFT then Start. Wait 2 min STABLE before SH/SC. Parts LEFT only.";
+      if (chip) chip.textContent = "BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover.";
+      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then SH/SC.";
       return;
     }
     var parts = [];

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1493: cache bust for v3.5.1234 live HOLD status while proving ZERO. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1493";
+/* HVAC Allstars — offline cache (v1494: cache bust for v3.5.1235 clearer BOTH PROVEN ZERO seat LEFT. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1494";
 const CORE = [
 "./",
 "./index.html",
