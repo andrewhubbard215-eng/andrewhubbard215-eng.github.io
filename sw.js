@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1494: cache bust for v3.5.1235 clearer BOTH PROVEN ZERO seat LEFT. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1494";
+/* HVAC Allstars — offline cache (v1495: load shop-floor-copy.js first-year lock tip into sandbox status. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1495";
 const CORE = [
 "./",
 "./index.html",
@@ -20,6 +20,7 @@ const CORE = [
 "./exam-epa.css?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=1",
+"./shop-floor-copy.js?v=81",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
