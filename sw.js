@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1496: phone dials larger for gloves. load shop-floor-copy.js first-year lock tip into sandbox status. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1496";
+/* HVAC Allstars — offline cache (v1497: HOLD progress glow on dials for glove use. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1497";
 const CORE = [
 "./",
 "./index.html",

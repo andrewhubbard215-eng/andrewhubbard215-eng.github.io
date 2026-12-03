@@ -1,4 +1,4 @@
-/* Analog manifold faces — both sides always visible, follow live LPC/HPC. v13: phone dials larger (200px) for glove taps. */
+/* Analog manifold faces — both sides always visible, follow live LPC/HPC. v14: HOLD progress glow + touch events for gloves. */
 (function () {
   "use strict";
   function parsePsig(el) {
@@ -142,7 +142,7 @@
   else window.addEventListener("load", function () { watch(); tick(); });
 })();
 
-/* v3.5.1234: live HOLD feedback while proving ZERO. Vocational: HOLD ~1s FULL green bar on each dial. */
+/* v3.5.1238: clearer HOLD progress on dials for glove use. Vocational only. */
 (function () {
   "use strict";
   var holds = { low: 0, high: 0 };
@@ -163,13 +163,13 @@
     else if (progress.high > 0) parts.push("HOLDING HIGH");
     var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH";
     if (chip) chip.textContent = msg;
-    if (st && /PROVE ZERO|LOOP OPEN|HOLD/i.test(st.textContent || "")) st.textContent = msg;
+    if (st && /PROVE ZERO|LOOP OPEN|HOLD|FIRST YEAR/i.test(st.textContent || "")) st.textContent = msg;
   }
   function prove(side) {
     holds[side] = 1;
     progress[side] = 0;
     var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
-    if (cv) { cv.style.boxShadow = "0 0 0 6px #22c55e"; cv.dataset.proven = "1"; }
+    if (cv) { cv.style.boxShadow = "0 0 0 6px #22c55e"; cv.dataset.proven = "1"; cv.style.opacity = "1"; }
     statusMsg();
   }
   function bind() {
@@ -180,23 +180,29 @@
       var side = id === "sb-g-low" ? "low" : "high";
       function start(e) {
         if (running && running()) return;
-        e.preventDefault();
+        if (e) e.preventDefault();
         clearTimeout(timers[side]);
         progress[side] = 1;
         statusMsg();
         timers[side] = setTimeout(function () { prove(side); }, 1000);
-        cv.style.opacity = "0.85";
+        cv.style.opacity = "0.75";
+        cv.style.boxShadow = "0 0 0 4px #fbbf24";
       }
       function end() {
         clearTimeout(timers[side]);
-        if (!holds[side]) progress[side] = 0;
+        if (!holds[side]) {
+          progress[side] = 0;
+          cv.style.opacity = "1";
+          cv.style.boxShadow = "none";
+        }
         statusMsg();
-        cv.style.opacity = "1";
       }
       cv.addEventListener("pointerdown", start);
       cv.addEventListener("pointerup", end);
       cv.addEventListener("pointercancel", end);
-      cv.addEventListener("pointerleave", end);
+      cv.addEventListener("touchstart", start, { passive: false });
+      cv.addEventListener("touchend", end);
+      cv.addEventListener("touchcancel", end);
     });
   }
   setInterval(bind, 500);
@@ -206,3 +212,4 @@
   }
   setTimeout(statusMsg, 800);
 })();
+
