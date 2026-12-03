@@ -1,1 +1,101 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="icon-192.png" type="image/png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>HVAC Allstars</title>
+  <script src="sku.js?v=17"></script>
+  <link rel="stylesheet" href="style.css?v=148" />
+  <link rel="stylesheet" href="svc-rail.css?v=1" />
+  <link rel="stylesheet" href="sandbox-layout.css?v=44" />
+  <link rel="stylesheet" href="sandbox-pc.css?v=12" />
+  <link rel="stylesheet" href="truck-pouch.css?v=8" />
+  <link rel="stylesheet" href="board-codes.css?v=4" />
+  <link rel="stylesheet" href="phone-floor.css?v=58" />
+  <link rel="stylesheet" href="phone-sandbox-fit.css?v=8" />
+  <link rel="stylesheet" href="phone-p0.css?v=16" />
+  <link rel="stylesheet" href="phone-rail.css?v=10" />
+  <link rel="stylesheet" href="saturday-phone.css?v=5" />
+  <link rel="stylesheet" href="theme-amber-bench.css?v=2" />
+  <link rel="stylesheet" href="exam-epa.css?v=2" />
+  <link rel="manifest" href="manifest.webmanifest" />
+</head>
+<body>
+  <div id="app">
+    <section id="screen-title" class="screen active">
+      <div class="bg-plate bg-lincoln" style="background-image:url(lincoln-tech.jpg)"></div>
+      <div class="title-hero">
+        <img src="hub-portrait.jpg" alt="Professor HUB" class="title-hero-face" />
+        <p class="eyebrow"><span class="lincoln-only">Lincoln Tech - HVAC</span><span class="store-only">Vocational HVAC trainer</span></p>
+        <h1>HVAC <span class="lt-red">Allstars</span></h1>
+        <p class="lede">Clock In — shop floor.<br>FIRST YEAR LOCK (do not skip):<br>1. LOTO first (locks power — no tools until locked. Breaker OFF, lock on, tag on)<br>2. METER outdoor 24V R-C / Y BEFORE any hose<br>3. Hoses COMPLETELY OFF ports<br>4. HOLD each dial FULL green bar until BOTH read solid green 0.0 (proven ZERO — do not seat until both hold)<br>5. Seat LEFT only (drag from LEFT rail)<br>6. EQUALIZED standing ≠ charge — DO NOT RECOVER. Seat 4 LEFT, Start, wait 2 min until STABLE (no SH/SC until steady) then only<br>Prove ZERO every hook-up. Hold full green 0.0 before seat LEFT. No-cool: prove OPEN (0 V or OL) on meter before touch or replace. Never jump a safety.</p>
+        <button class="btn primary btn-clock-hero" id="btn-start" type="button">Clock In</button>
+      </div>
+    </section>
+    <section id="screen-hub" class="screen">
+      <header class="hub-head">
+        <img src="hub-portrait.jpg" alt="Professor HUB" class="hub-face" />
+        <div>
+          <h2 id="hub-name">Tech</h2>
+          <p class="hub-wallet" id="hub-wallet"><span id="hub-rank">Helper</span> - <span id="hub-cash">0 sheets</span> - <span id="hub-jobs">0 calls</span> - <span id="hub-xp">0 hours</span></p>
+        </div>
+      </header>
+      <div class="mode-grid" id="mode-grid">
+        <button class="mode-card" data-mode="sandbox" type="button"><h3>System sandbox</h3><p>Real pressures · faults · parts LEFT</p></button>
+        <button class="mode-card" data-mode="electrical" type="button"><h3>Electrical</h3><p>Ladder · lugs · callback · no-cool</p></button>
+        <button class="mode-card" data-mode="exam" type="button"><h3>EPA exam</h3><p>EPA 608 practice bank</p></button>
+        <button class="mode-card" data-mode="service" type="button"><h3>Service calls</h3><p>Ticket · meter · close</p></button>
+        <button class="mode-card" data-mode="minisplit" type="button"><h3>Mini-split</h3><p>Line set · board · prove</p></button>
+        <button class="mode-card" data-mode="ps-prove" type="button"><h3>PS prove path</h3><p>Hose/trap → vent → inducer → switch LAST</p></button>
+        <button class="mode-card" data-mode="inducer-prove" type="button"><h3>Inducer prove</h3><p>Call → motor → hose/trap/vent → 24V → vacuum → switch LAST</p></button>
+      </div>
+      <p class="version-strip">HVAC Allstars - v3.5.1232 - shop floor · FIRST YEAR LOCK: 1 LOTO (Breaker OFF+lock+tag) → 2 meter 24V R-C/Y BEFORE hose → 3 hoses OFF → 4 HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH (do not seat until both hold) → 5 seat LEFT only (drag from LEFT rail, never right). EQUALIZED ≠ charge (DO NOT RECOVER). Seat 4, Start, 2 min STABLE then SH/SC. Liquid warm / suction cool. Parts LEFT rail only. Prove OPEN (0V/OL) before touch or replace. Never jump a safety. Vocational only — no combat.</p>
+    </section>
+    <section id="screen-sandbox" class="screen"><div id="sandbox-root"></div></section>
+    <section id="screen-electrical" class="screen"><div id="electrical-root"></div></section>
+    <section id="screen-service" class="screen"><div id="service-root">
+      <div class="svc-layout">
+        <header>
+          <p id="svc-eyebrow">Service call</p>
+          <h2 id="svc-title">On site</h2>
+          <span id="svc-avatar"></span>
+          <h3 id="svc-name"></h3>
+          <p id="svc-job"></p>
+          <blockquote id="svc-quote"></blockquote>
+          <p id="svc-vitals"></p>
+          <p id="svc-prompt"></p>
+        </header>
+        <div id="svc-choices"></div>
+        <div id="svc-feedback" class="svc-feedback"></div>
+        <p id="svc-score"></p>
+        <p id="svc-rating"></p>
+        <select id="svc-roast"><option value="0">Pro</option><option value="1">Spicy</option><option value="2">Extra</option></select>
+        <button id="btn-svc-hub" type="button" class="btn">Shop floor</button>
+      </div>
+    </div></section>
+    <section id="screen-epa608" class="screen"><div id="epa608-root"></div></section>
+    <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
+  </div>
+  <script src="analog-gauges.js?v=9"></script>
+  <script src="service.js"></script>
+  <script src="sandbox.js"></script>
+  <script src="sandbox-fp.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=1491").catch(function () {});
+    document.addEventListener("click", function(ev) {
+      var btn = ev.target.closest("[data-mode=service]");
+      if (btn && window.ServiceCalls && window.ServiceCalls.start) {
+        setTimeout(function() {
+          var root = document.getElementById("service-root");
+          if (root && !root.querySelector("#svc-title")?.textContent) {
+            window.ServiceCalls.start(root, { onHub: function(){ document.getElementById("screen-hub").classList.add("active"); } });
+          }
+        }, 100);
+      }
+    });
+  </script>
+  <script src="clock-in-fix.js"></script>
+  <script src="clock-fix.js"></script>
+</body>
+</html>
