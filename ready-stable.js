@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v9: status tip stresses PROVE ZERO FIRST — HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH before seat. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v10: status tip stresses PROVE ZERO FIRST — HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH before seat. Phone contrast higher. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -25,11 +25,12 @@
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
         st.textContent = "LOOP OPEN — PROVE ZERO FIRST: HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH. Then seat COMP · COND · TXV · EVAP from LEFT rail + Start. Do not seat early. Equalized ≠ charge. Parts LEFT only.";
-        st.style.color = "#1e3a8a";
+        st.style.color = "#0c1e4a";
         st.style.fontWeight = "bold";
-        st.style.background = "#dbeafe";
-        st.style.border = "1px solid #3b82f6";
-        st.style.padding = "4px 8px";
+        st.style.background = "#bfdbfe";
+        st.style.border = "2px solid #1d4ed8";
+        st.style.padding = "6px 10px";
+        st.style.fontSize = "15px";
       } else {
         st.style.color = "";
         st.style.fontWeight = "";

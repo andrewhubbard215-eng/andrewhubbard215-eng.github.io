@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1481: cache bust for v3.5.1222. Status tip stresses PROVE ZERO FIRST — HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1481";
+/* HVAC Allstars — offline cache (v1482: cache bust for v3.5.1223. Status tip higher contrast on phone — PROVE ZERO FIRST HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH. Vocational only. Parts LEFT rail only. No combat. */
+const VER = "lt-allstars-v1482";
 const CORE = [
 "./",
 "./index.html",
