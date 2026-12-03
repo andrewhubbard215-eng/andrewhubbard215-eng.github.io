@@ -40,58 +40,28 @@
 /* Phone: sheet scrolls inside 26vh so Hook gauges, preview, and hose drop stay on the glass. Choices stay tappable inside the sheet. */
 @media (max-width: 720px) {
   #screen-service .svc-rail,
-  #screen-service .svc-card {
-    position: relative !important;
-    z-index: 8 !important;
+  #screen-service .svc-sheet {
     max-height: 26vh !important;
-    overflow: auto !important;
+    overflow-y: auto !important;
   }
-  #screen-service .svc-choice { position: relative; z-index: 9; pointer-events: auto; }
-  #lt-g-low, #lt-g-high { pointer-events: none; max-height: 96px; }
-  #lt-ticket-bay { position: relative; z-index: 1; }
-  #lt-dispatch, #sb-dispatch {
-    position: relative !important;
-    bottom: auto !important;
-    top: auto !important;
-    max-height: 52px;
-    overflow: hidden;
-    width: auto !important;
-    pointer-events: auto;
-  }
-  #lt-quote { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 70vw; }
-  #lt-preview { position: sticky; top: 0; z-index: 5; }
-  .lt-floor { grid-template-columns: 92px minmax(0, 1fr) !important; }
-  .lt-palette {
-    position: relative !important;
-    left: 0 !important;
-    min-height: 148px;
-    z-index: 6;
-    pointer-events: auto;
-  }
-  .lt-hose, .lt-port { min-height: 44px; pointer-events: auto; position: relative; z-index: 7; }
 }
 
 /* v3.5.1227 phone: more clearance so hose/parts drop stays above dispatch bar on small screens. Parts LEFT. No combat. */
 @media (max-width: 480px) {
-  .lt-hose, .lt-port, #lt-hose, [data-hose-drop], .sb-drop-zone {
-    z-index: 12 !important;
+  .lt-hose, .lt-port, .sb-palette, .parts-tray {
     margin-bottom: 12px !important;
-    position: relative;
   }
   #svc-system-host, #lt-ticket-bay { padding-bottom: 128px !important; }
-  #lt-dispatch, #sb-dispatch { max-height: 48px !important; }
 }
 
-/* v3.5.1136 phone: LEFT seat plates labels fully readable under 480px — wrap if needed, no ellipsis clip, 10px bold. Positions untouched. */
-@media (max-width: 480px) {
-  #sb-seats .sb-seat:not(.on) span {
+/* Compact part labels on very small widths */
+@media (max-width: 380px) {
+  .sb-palette [data-part] span,
+  .parts-tray [data-part] span {
     display: block; max-width: 72px; margin: 0 auto;
     font: 700 10px/1.2 sans-serif !important; letter-spacing: 0;
-    white-space: normal; overflow: visible; text-overflow: clip;
     background: rgba(11,18,32,.92); border-radius: 4px; padding: 1px 3px;
   }
-  #sb-seats .sb-seat.on span { display: none; }
-  #sb-seats .sb-seat:focus, #sb-seats .sb-seat:hover { z-index: 3; }
 }
 
 /* v3.5.552 LEFT rail stays put when a part seats: same box before/after, scrollbar space reserved. */
@@ -118,13 +88,14 @@
 }
 
 /* v3.5.1213 phone rail spacing: more room between LEFT part buttons so full names stay readable and tappable on small phones / with gloves. Parts LEFT only. */
+/* v3.5.1229: LEFT rail min-height 52px + gap for glove taps on shop phones. Vocational only. */
 @media (max-width: 480px) {
   #sandbox-root .sb-palette [data-part],
   #sandbox-root .parts-tray [data-part],
   #sandbox-root [data-parts-tray] [data-part] {
-    margin-bottom: 6px !important;
-    padding: 6px 4px !important;
-    min-height: 48px !important;
+    margin-bottom: 8px !important;
+    padding: 8px 4px !important;
+    min-height: 52px !important;
     line-height: 1.2 !important;
   }
 }
