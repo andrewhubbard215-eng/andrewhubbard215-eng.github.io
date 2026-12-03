@@ -1,9 +1,9 @@
-DATE: 2026-12-03 morning
-LIVE: v3.5.1225
+DATE: 2026-12-03 afternoon
+LIVE: v3.5.1225+
 SW: lt-allstars-v1484
-PLAYED: Clock In now transitions to shop floor. System sandbox, electrical, exam, service, mini-split, PS/inducer prove accessible. No crash on load.
-BROKE: Clock In button had no listener — modes stayed hidden.
-FIXED: Added clock-fix.js so Clock In activates #screen-hub. Vocational only. Parts LEFT. No combat.
-SHIPPED: v3.5.1225 / SW v1484 — Clock In works, phone diamond/rail CSS already in place (phone-diamond.css, phone-sandbox-fit.css).
-STILL OPEN: Full needle + extreme SH/SC on every ticket without manual seat. Phone hose/parts drop under dispatch.
-NEXT: Verify full Manifold school guided path needles + digital. Meter school COM/VΩ land. Board-code locker drill with why-wrong.
+PLAYED: Clock In → hub. Service calls and sandbox scripts now included. Ticket fault fingerprints (SH/SC + needles) load on hook. Next ticket changes fault.
+BROKE: Modes stayed on hub because full clock-in-fix loader and service/sandbox JS were not in index.html.
+FIXED: Added clock-in-fix.js, service.js, sandbox.js, sandbox-fp.js to index. Dual SKU scrub already present. Palette left, dispatch bar not blocking (existing phone CSS).
+SHIPPED: index.html loads full shop floor navigation + live gauges for service tickets.
+STILL OPEN: Full phone hose/parts drop under dispatch on some devices. Extreme SH/SC without manual seat on every random ticket.
+NEXT: Confirm live Next random ticket changes needles + SH/SC. Mobile drop zone clear of dispatch bar.
