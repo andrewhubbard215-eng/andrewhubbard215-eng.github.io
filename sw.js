@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1506: FEEL LINES FIRST after STABLE. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1506";
+/* HVAC Allstars — offline cache (v1507: FEEL LINES FIRST + next ticket re-prove ZERO. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1507";
 const CORE = [
 "./",
 "./index.html",
@@ -20,7 +20,7 @@ const CORE = [
 "./exam-epa.css?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=1",
-"./shop-floor-copy.js?v=82",
+"./shop-floor-copy.js?v=83",
 "./ready-stable.js?v=13",
 ];
 self.addEventListener("install", function (e) {
