@@ -1,11 +1,11 @@
-/* HVAC Allstars — offline cache (v1507: FEEL LINES FIRST + next ticket re-prove ZERO. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1507";
+/* HVAC Allstars — offline cache (v1508: larger mode-card touch (glove) + FEEL LINES + next ticket re-prove ZERO. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1508";
 const CORE = [
 "./",
 "./index.html",
 "./icon-192.png",
 "./sku.js?v=17",
-"./style.css?v=148",
+"./style.css?v=149",
 "./svc-rail.css?v=1",
 "./sandbox-layout.css?v=44",
 "./sandbox-pc.css?v=12",
