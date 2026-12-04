@@ -109,7 +109,7 @@
     if (chip) {
       chip.style.display = on ? "none" : "block";
       if (!on && lo != null && hi != null && Math.abs(lo - hi) <= 8) {
-        chip.textContent = "EQUALIZED ≠ charge — DO NOT RECOVER. Hoses OFF. HOLD BOTH dials FULL green bar until solid green 0.0 on BOTH. Then seat 4 LEFT only. Start → 2 min stable → SH/SC.";
+        chip.textContent = "EQUALIZED ≠ charge — DO NOT RECOVER. Hoses OFF. HOLD BOTH dials FULL green bar until solid green 0.0 on BOTH. Then seat 4 LEFT only. Start → 2 min stable → SH/SC."; chip.style.background = "#8B0000"; chip.style.color = "#fff"; chip.style.fontWeight = "bold"; chip.style.padding = "8px 12px"; chip.style.borderRadius = "4px";
       } else if (!on) {
         chip.textContent = "STANDING — compressor off. No SH/SC until it runs.";
       }
