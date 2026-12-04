@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1508: larger mode-card touch (glove) + FEEL LINES + next ticket re-prove ZERO. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1508";
+/* HVAC Allstars — offline cache (v1509: phone status strip larger/higher contrast for glove readability. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1509";
 const CORE = [
 "./",
 "./index.html",
