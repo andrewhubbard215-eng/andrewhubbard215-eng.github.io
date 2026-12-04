@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1503: stronger equalized red banner style. Vocational only. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1504";
+/* HVAC Allstars — offline cache (v1505: feel-lines tip in status. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1505";
 const CORE = [
 "./",
 "./index.html",
@@ -20,7 +20,7 @@ const CORE = [
 "./exam-epa.css?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=1",
-"./shop-floor-copy.js?v=81",
+"./shop-floor-copy.js?v=82",
 "./ready-stable.js?v=11",
 ];
 self.addEventListener("install", function (e) {
