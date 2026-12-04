@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1509: phone status strip larger/higher contrast for glove readability. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1509";
+/* HVAC Allstars — offline cache (v1510: clearer PROVE ZERO status — HOLD EACH until BOTH solid green 0.0, do not seat early. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1510";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=83",
-"./ready-stable.js?v=13",
+"./ready-stable.js?v=14",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
