@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1497: HOLD ZERO glove-friendly (no pointerleave cancel, amber pulse). load shop-floor-copy.js first-year lock tip into sandbox status. Vocational only. Parts LEFT rail only. No combat. */
-const VER = "lt-allstars-v1497";
+/* HVAC Allstars — offline cache (v1498: ready-stable live countdown for 2-min STABLE. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1498";
 const CORE = [
 "./",
 "./index.html",
@@ -21,6 +21,7 @@ const CORE = [
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=81",
+"./ready-stable.js?v=11",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));

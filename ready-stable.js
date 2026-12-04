@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v10: status tip stresses PROVE ZERO FIRST — HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH before seat. Phone contrast higher. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v11: clearer shop-floor countdown — no SH/SC until pressures hold steady. Phone contrast. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -52,7 +52,7 @@
       st.style.padding = "4px 8px";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — waiting for STABLE (" + left + "s left). Hold steady. Do not call SH/SC yet. PROVE ZERO: HOLD full green bar on BOTH dials first. Parts LEFT.";
+      st.textContent = base + " — pressures settling, " + left + "s to STABLE. No SH/SC yet. Hold steady. Equalized ≠ charge. Parts LEFT.";
       st.style.color = "#92400e";
       st.style.fontWeight = "bold";
       st.style.background = "#fef3c7";
