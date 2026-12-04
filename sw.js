@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1498: ready-stable live countdown for 2-min STABLE. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1498";
+/* HVAC Allstars — offline cache (v1499: phone crowding fix on STABLE SH/SC cue — shorter text, higher contrast/font for gloves. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1499";
 const CORE = [
 "./",
 "./index.html",

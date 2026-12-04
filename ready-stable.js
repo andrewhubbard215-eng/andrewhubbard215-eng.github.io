@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v11: clearer shop-floor countdown — no SH/SC until pressures hold steady. Phone contrast. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v12: phone crowding fix — shorter STABLE text, bigger font/contrast for gloves/shop light. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -24,13 +24,13 @@
       startAt = 0;
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — PROVE ZERO FIRST: HOLD BOTH dials FULL green bar ~1s until solid green 0.0 on BOTH. Then seat COMP · COND · TXV · EVAP from LEFT rail + Start. Do not seat early. Equalized ≠ charge. Parts LEFT only.";
+        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD BOTH dials FULL green ~1s to 0.0 BOTH. Seat 4 LEFT + Start. Equalized ≠ charge. Parts LEFT.";
         st.style.color = "#0c1e4a";
         st.style.fontWeight = "bold";
         st.style.background = "#bfdbfe";
         st.style.border = "2px solid #1d4ed8";
-        st.style.padding = "6px 10px";
-        st.style.fontSize = "15px";
+        st.style.padding = "8px 10px";
+        st.style.fontSize = "16px";
       } else {
         st.style.color = "";
         st.style.fontWeight = "";
@@ -42,22 +42,24 @@
     }
     if (!startAt) startAt = Date.now();
     var el = Date.now() - startAt;
-    var base = "Running " + fmt(el);
+    var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " — STABLE READY — feel lines first (liquid warm, suction cool/sweating), then call SH/SC. Fingerprint: lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. Do not recover on equalized. Never jump a safety — prove OPEN (0 V or OL) first. Parts LEFT.";
+      st.textContent = base + " STABLE — feel lines (liq warm/suc cool) then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
-      st.style.border = "2px solid #059669";
-      st.style.padding = "4px 8px";
+      st.style.border = "3px solid #059669";
+      st.style.padding = "8px 10px";
+      st.style.fontSize = "16px";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — pressures settling, " + left + "s to STABLE. No SH/SC yet. Hold steady. Equalized ≠ charge. Parts LEFT.";
+      st.textContent = base + " — STABLE in " + left + "s. No SH/SC yet. Hold. Equalized ≠ charge. Parts LEFT.";
       st.style.color = "#92400e";
       st.style.fontWeight = "bold";
       st.style.background = "#fef3c7";
-      st.style.border = "1px solid #f59e0b";
-      st.style.padding = "2px 6px";
+      st.style.border = "2px solid #f59e0b";
+      st.style.padding = "6px 8px";
+      st.style.fontSize = "15px";
     }
   }
 
