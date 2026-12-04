@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1501: phone DX diamond fully visible, left rail drag clear, HUB not covering labs. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1501";
+/* HVAC Allstars — offline cache (v1502: SW register match, version strip bump. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1502";
 const CORE = [
 "./",
 "./index.html",
