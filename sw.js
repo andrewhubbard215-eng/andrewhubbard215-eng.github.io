@@ -1,5 +1,5 @@
 /* HVAC Allstars — offline cache (v1499: phone crowding fix on STABLE SH/SC cue — shorter text, higher contrast/font for gloves. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1499";
+const VER = "lt-allstars-v1500";
 const CORE = [
 "./",
 "./index.html",

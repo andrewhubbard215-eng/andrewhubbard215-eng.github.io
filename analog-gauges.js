@@ -142,7 +142,7 @@
   else window.addEventListener("load", function () { watch(); tick(); });
 })();
 
-/* v3.5.1238: clearer HOLD progress on dials for glove use. Vocational only. */
+/* v3.5.1241: stronger HOLD visual for gloves — thicker amber while holding, do not release early. Vocational only. */
 (function () {
   "use strict";
   var holds = { low: 0, high: 0 };
@@ -158,10 +158,10 @@
     }
     var parts = [];
     if (holds.low) parts.push("LOW proven");
-    else if (progress.low > 0) parts.push("HOLDING LOW");
+    else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
     if (holds.high) parts.push("HIGH proven");
-    else if (progress.high > 0) parts.push("HOLDING HIGH");
-    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH";
+    else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH (do not release early)";
     if (chip) chip.textContent = msg;
     if (st && /PROVE ZERO|LOOP OPEN|HOLD|FIRST YEAR/i.test(st.textContent || "")) st.textContent = msg;
   }
@@ -169,7 +169,7 @@
     holds[side] = 1;
     progress[side] = 0;
     var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
-    if (cv) { cv.style.boxShadow = "0 0 0 6px #22c55e"; cv.dataset.proven = "1"; cv.style.opacity = "1"; }
+    if (cv) { cv.style.boxShadow = "0 0 0 8px #22c55e"; cv.dataset.proven = "1"; cv.style.opacity = "1"; }
     statusMsg();
   }
   function bind() {
@@ -185,8 +185,8 @@
         progress[side] = 1;
         statusMsg();
         timers[side] = setTimeout(function () { prove(side); }, 1000);
-        cv.style.opacity = "0.75";
-        cv.style.boxShadow = "0 0 0 4px #fbbf24";
+        cv.style.opacity = "0.7";
+        cv.style.boxShadow = "0 0 0 6px #fbbf24";
       }
       function end() {
         clearTimeout(timers[side]);
