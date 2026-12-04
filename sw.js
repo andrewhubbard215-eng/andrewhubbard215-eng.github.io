@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1505: feel-lines tip in status. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1505";
+/* HVAC Allstars — offline cache (v1506: FEEL LINES FIRST after STABLE. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1506";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=82",
-"./ready-stable.js?v=11",
+"./ready-stable.js?v=13",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
