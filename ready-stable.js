@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v12: phone crowding fix — shorter STABLE text, bigger font/contrast for gloves/shop light. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v13: FEEL LINES FIRST (liq warm / suc cool) before any SH/SC. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -44,7 +44,7 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — feel lines (liq warm/suc cool) then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool/sweating) then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
