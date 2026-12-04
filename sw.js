@@ -1,5 +1,5 @@
 /* HVAC Allstars — offline cache (v1503: stronger equalized red banner style. Vocational only. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1503";
+const VER = "lt-allstars-v1504";
 const CORE = [
 "./",
 "./index.html",
