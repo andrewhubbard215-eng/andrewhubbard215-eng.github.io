@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1516: ensure EQUALIZED banner chip always mounts when standing. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1516";
+/* HVAC Allstars — offline cache (v1517: higher-contrast PROVE ZERO + STABLE (22px bold, 4px amber) for glove readability. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1517";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=83",
-"./ready-stable.js?v=15",
+"./ready-stable.js?v=16",
 "./sandbox-eq.js?v=2",
 ];
 self.addEventListener("install", function (e) {

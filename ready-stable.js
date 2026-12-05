@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v16: higher-contrast STABLE countdown for glove readability on shop floor — larger bold type, amber border. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v17: even higher-contrast PROVE ZERO + STABLE countdown for glove shop floor — 22px bold, 4px amber border. */
 
 (function () {
   if (window.__ltReadyStable) return;
@@ -29,16 +29,19 @@
         st.style.color = "#ffffff";
         st.style.fontWeight = "bold";
         st.style.background = "#1e3a8a";
-        st.style.border = "3px solid #fbbf24";
-        st.style.padding = "10px 12px";
-        st.style.fontSize = "18px";
-        st.style.lineHeight = "1.3";
+        st.style.border = "4px solid #fbbf24";
+        st.style.padding = "12px 14px";
+        st.style.fontSize = "22px";
+        st.style.lineHeight = "1.25";
+        st.style.textShadow = "0 1px 2px #000";
       } else {
         st.style.color = "";
         st.style.fontWeight = "";
         st.style.background = "";
         st.style.border = "";
         st.style.padding = "";
+        st.style.fontSize = "";
+        st.style.textShadow = "";
       }
       return;
     }
@@ -50,19 +53,21 @@
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
-      st.style.border = "3px solid #059669";
-      st.style.padding = "8px 10px";
-      st.style.fontSize = "16px";
+      st.style.border = "4px solid #059669";
+      st.style.padding = "10px 12px";
+      st.style.fontSize = "18px";
+      st.style.textShadow = "none";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
       st.textContent = base + " — STABLE in " + left + "s. No SH/SC yet. Hold. Equalized ≠ charge — DO NOT RECOVER. FEEL LINES FIRST after STABLE. Parts LEFT.";
       st.style.color = "#ffffff";
       st.style.fontWeight = "bold";
       st.style.background = "#b45309";
-      st.style.border = "3px solid #fbbf24";
-      st.style.padding = "10px 12px";
-      st.style.fontSize = "18px";
-      st.style.lineHeight = "1.3";
+      st.style.border = "4px solid #fbbf24";
+      st.style.padding = "12px 14px";
+      st.style.fontSize = "22px";
+      st.style.lineHeight = "1.25";
+      st.style.textShadow = "0 1px 2px #000";
     }
   }
 
