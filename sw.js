@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1514: phone left-rail diamond full view + drag. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1514";
+/* HVAC Allstars — offline cache (v1515: clearer FEEL LINES FIRST flow in HUB idle. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1515";
 const CORE = [
 "./",
 "./index.html",

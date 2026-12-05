@@ -431,7 +431,7 @@
     if (isNaN(sh) || isNaN(sc)) {
       var kIdle = kind(fault);
       if (kIdle === "fan" || kIdle === "dirty") return;
-      var idle = "HUB: plant clear. Seat 4 LEFT + Start, wait full 2 min STABLE. Feel lines first (liquid warm, suction cool/sweating), then call SH/SC. Equalized ≠ charge — do not recover.";
+      var idle = "HUB: plant clear. Seat 4 LEFT + Start → wait full 2 min STABLE → FEEL LINES FIRST (liq warm / suc cool/sweating) → then SH/SC. Equalized ≠ charge — do not recover.";
       if (fp.textContent !== idle) fp.textContent = idle;
       return;
     }
