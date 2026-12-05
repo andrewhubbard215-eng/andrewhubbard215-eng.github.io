@@ -1,4 +1,5 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v18: dedicated high-contrast FEEL LINES banner after STABLE for glove shop floor. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v19: high-contrast LOTO banner on loop open. */
+
 
 (function () {
   if (window.__ltReadyStable) return;
@@ -16,6 +17,23 @@
     var m = Math.floor(s / 60);
     s = s % 60;
     return m + ":" + (s < 10 ? "0" : "") + s;
+  }
+
+  function ensureLotoBanner() {
+    var root = document.getElementById("sandbox-root");
+    if (!root) return null;
+    var ban = document.getElementById("loto-banner");
+    if (!ban) {
+      ban = document.createElement("div");
+      ban.id = "loto-banner";
+      ban.setAttribute("role", "status");
+      ban.style.cssText = "display:none;margin:8px 0;padding:14px 16px;background:#7f1d1d;color:#fef2f2;font-weight:bold;font-size:20px;line-height:1.3;border:4px solid #f87171;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
+      ban.textContent = "LOTO FIRST — Breaker OFF, lock on, tag on. No tools or parts until locked. Prove OPEN before touch.";
+      var st = document.getElementById("sb-status");
+      if (st && st.parentNode) st.parentNode.insertBefore(ban, st);
+      else root.insertBefore(ban, root.firstChild);
+    }
+    return ban;
   }
 
   function ensureFeelBanner() {
@@ -38,10 +56,12 @@
   function tick() {
     var st = document.getElementById("sb-status");
     var ban = ensureFeelBanner();
+    var loto = ensureLotoBanner();
     if (!st || !document.getElementById("sandbox-root")) return;
     if (!isRunning()) {
       startAt = 0;
       if (ban) ban.style.display = "none";
+      if (loto) loto.style.display = "block";
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
         st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s until BOTH solid green 0.0 (do not seat early). Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT rail only.";
@@ -64,6 +84,7 @@
       }
       return;
     }
+    if (loto) loto.style.display = "none";
     if (!startAt) startAt = Date.now();
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
