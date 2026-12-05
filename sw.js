@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1518: hub mode cards painted for Clock In shop floor. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1518";
+/* HVAC Allstars — offline cache (v1519: Electrical Ladder mode card opens lugs/callback via land-lugs-route. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1519";
 const CORE = [
 "./",
 "./index.html",
@@ -23,6 +23,8 @@ const CORE = [
 "./shop-floor-copy.js?v=83",
 "./ready-stable.js?v=16",
 "./sandbox-eq.js?v=2",
+"./land-lugs-route.js",
+"./electrical-phone.js",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
