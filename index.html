@@ -33,8 +33,32 @@
         <button class="btn primary btn-clock-hero" id="btn-start" type="button">Clock In</button>
       </div>
     </section>
-    <!-- remainder of body preserved from live tree; only version + sandbox-eq script bumped in this deploy -->
+    <section id="screen-hub" class="screen"><div id="hub-root"></div></section>
+    <section id="screen-sandbox" class="screen"><div id="sandbox-root"></div></section>
+    <section id="screen-electrical" class="screen"><div id="electrical-root"></div></section>
+    <section id="screen-exam" class="screen"><div id="exam-root"></div></section>
+    <section id="screen-service" class="screen"><div class="svc-wrap">
+      <div class="svc-card">
+        <header>
+          <span class="svc-tag" id="svc-tag"></span>
+          <h3 id="svc-name"></h3>
+          <p id="svc-job"></p>
+          <blockquote id="svc-quote"></blockquote>
+          <p id="svc-vitals"></p>
+          <p id="svc-prompt"></p>
+        </header>
+        <div id="svc-choices"></div>
+        <div id="svc-feedback" class="svc-feedback"></div>
+        <p id="svc-score"></p>
+        <p id="svc-rating"></p>
+        <select id="svc-roast"><option value="0">Pro</option><option value="1">Spicy</option><option value="2">Extra</option></select>
+        <button id="btn-svc-hub" type="button" class="btn">Shop floor</button>
+      </div>
+    </div></section>
+    <section id="screen-epa608" class="screen"><div id="epa608-root"></div></section>
+    <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
   </div>
+  <p class="version-strip">HVAC Allstars - v3.5.1255 - shop floor · FIRST YEAR LOCK: 1 LOTO (Breaker OFF+lock+tag) → 2 meter 24V R-C/Y BEFORE hose → 3 hoses OFF → 4 HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH (do not seat early — both must hold solid green) → 5 seat LEFT only (drag from LEFT rail, never right). EQUALIZED ≠ charge (DO NOT RECOVER). Seat 4, Start, 2 min STABLE then FEEL LINES FIRST (liq warm / suc cool/sweating) then SH/SC. Next ticket = different fault — re-prove ZERO. Parts LEFT rail only. Prove OPEN (0V/OL) before touch or replace. Never jump a safety. Vocational only — no combat.</p>
   <script src="analog-gauges.js?v=12"></script>
   <script src="service.js"></script>
   <script src="route-ticket-gauges.js"></script>
