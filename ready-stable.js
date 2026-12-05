@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v14: clearer PROVE ZERO — HOLD EACH until BOTH solid green 0.0, do not seat early (liq warm / suc cool) before any SH/SC. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v15: higher-contrast PROVE ZERO status for glove readability on shop floor — larger bold type, darker blue bg. */
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -25,12 +25,13 @@
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
         st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s until BOTH solid green 0.0 (do not seat early). Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT rail only.";
-        st.style.color = "#0c1e4a";
+        st.style.color = "#ffffff";
         st.style.fontWeight = "bold";
-        st.style.background = "#bfdbfe";
-        st.style.border = "2px solid #1d4ed8";
-        st.style.padding = "8px 10px";
-        st.style.fontSize = "16px";
+        st.style.background = "#1e3a8a";
+        st.style.border = "3px solid #fbbf24";
+        st.style.padding = "10px 12px";
+        st.style.fontSize = "18px";
+        st.style.lineHeight = "1.3";
       } else {
         st.style.color = "";
         st.style.fontWeight = "";
