@@ -186,7 +186,7 @@
     if (!el) {
       el = document.createElement("div");
       el.id = id;
-      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:18px;padding:2px 8px;border-radius:4px;border:2px solid #fbbf24;pointer-events:none;z-index:5;min-width:70px;text-align:center;";
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:22px;padding:4px 10px;border-radius:4px;border:2px solid #fbbf24;pointer-events:none;z-index:5;min-width:70px;text-align:center;";
       el.textContent = "";
       cv.style.position = "relative";
       cv.parentNode.style.position = "relative";
@@ -203,7 +203,7 @@
       cv.classList.remove("holding-zero"); 
       cv.dataset.proven = "1"; 
       cv.style.opacity = "1"; 
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN ✓"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e";
     }
     statusMsg();
   }
