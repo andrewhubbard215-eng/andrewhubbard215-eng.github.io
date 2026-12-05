@@ -3732,3 +3732,64 @@ body.lab-open .version-strip { display: none; }
 
 
 
+
+/* Morning shift phone: whole DX diamond visible, left rail drag */
+@media (max-width: 800px) {
+  #screen-sandbox.screen.active #sandbox-root .sb-layout {
+    display: grid !important;
+    grid-template-columns: 92px minmax(0, 1fr) !important;
+    grid-template-rows: minmax(0, 1fr) !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+  }
+  #sandbox-root .sb-palette {
+    order: 0 !important;
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    width: 92px !important;
+    max-width: 92px !important;
+    min-width: 92px !important;
+    height: 100% !important;
+    max-height: none !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    border-right: 3px solid #CE0034 !important;
+    padding: 6px 4px !important;
+  }
+  #sandbox-root .sb-main {
+    order: 0 !important;
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    min-height: 0 !important;
+    height: 100% !important;
+  }
+  #sandbox-root .sb-stage-wrap {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: 100% !important;
+    max-height: none !important;
+  }
+  #sandbox-root .sb-items {
+    flex-direction: column !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    gap: 6px !important;
+  }
+  #sandbox-root .sb-item {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 6px 2px !important;
+  }
+  #sandbox-root .sb-item strong { font-size: 9px !important; }
+  #sandbox-root .sb-gauges {
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    max-height: 40dvh !important;
+    transform: translateY(100%) !important;
+    z-index: 50;
+  }
+  #sandbox-root .sb-gauges.drawer-open { transform: none !important; }
+  body.lab-open .hub-ai-fab, body.lab-open .hub-ai-panel { display: none !important; }
+}

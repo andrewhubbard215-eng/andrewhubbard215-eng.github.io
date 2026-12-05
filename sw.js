@@ -1,11 +1,11 @@
-/* HVAC Allstars — offline cache (v1513: pulse amber HOLD glow on dials for glove visibility. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1513";
+/* HVAC Allstars — offline cache (v1514: phone left-rail diamond full view + drag. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1514";
 const CORE = [
 "./",
 "./index.html",
 "./icon-192.png",
 "./sku.js?v=17",
-"./style.css?v=149",
+"./style.css?v=150",
 "./svc-rail.css?v=1",
 "./sandbox-layout.css?v=44",
 "./sandbox-pc.css?v=12",
