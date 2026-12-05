@@ -1,4 +1,5 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v15: higher-contrast PROVE ZERO status for glove readability on shop floor — larger bold type, darker blue bg. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v16: higher-contrast STABLE countdown for glove readability on shop floor — larger bold type, amber border. */
+
 (function () {
   if (window.__ltReadyStable) return;
   window.__ltReadyStable = 1;
@@ -54,13 +55,14 @@
       st.style.fontSize = "16px";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — STABLE in " + left + "s. No SH/SC yet. Hold. Equalized ≠ charge. Parts LEFT.";
-      st.style.color = "#92400e";
+      st.textContent = base + " — STABLE in " + left + "s. No SH/SC yet. Hold. Equalized ≠ charge — DO NOT RECOVER. FEEL LINES FIRST after STABLE. Parts LEFT.";
+      st.style.color = "#ffffff";
       st.style.fontWeight = "bold";
-      st.style.background = "#fef3c7";
-      st.style.border = "2px solid #f59e0b";
-      st.style.padding = "6px 8px";
-      st.style.fontSize = "15px";
+      st.style.background = "#b45309";
+      st.style.border = "3px solid #fbbf24";
+      st.style.padding = "10px 12px";
+      st.style.fontSize = "18px";
+      st.style.lineHeight = "1.3";
     }
   }
 

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1515: clearer FEEL LINES FIRST flow in HUB idle. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1515";
+/* HVAC Allstars — offline cache (v1516: higher-contrast STABLE countdown for glove shop floor. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1516";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=83",
-"./ready-stable.js?v=15",
+"./ready-stable.js?v=16",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
