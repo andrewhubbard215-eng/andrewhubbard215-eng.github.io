@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1521: high-contrast LOTO banner on loop open in sandbox. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1521";
+/* HVAC Allstars — offline cache (v1522: shorter high-contrast shop-floor strip. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1522";
 const CORE = [
 "./",
 "./index.html",
