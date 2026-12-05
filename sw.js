@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1524: larger higher-contrast sb-status + hold progress labels for glove readability. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1524";
+/* HVAC Allstars — offline cache (v1525: clearer next-ticket re-prove ZERO on lock and strip. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1525";
 const CORE = [
 "./",
 "./index.html",
