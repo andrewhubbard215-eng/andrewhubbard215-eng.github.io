@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1510: clearer PROVE ZERO status — HOLD EACH until BOTH solid green 0.0, do not seat early. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1510";
+/* HVAC Allstars — offline cache (v1511: evening playtest — phone+desktop sandbox runs, real SH/SC, no crash. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1511";
 const CORE = [
 "./",
 "./index.html",
