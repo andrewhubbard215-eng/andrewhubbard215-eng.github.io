@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1519: Electrical Ladder mode card opens lugs/callback via land-lugs-route. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1519";
+/* HVAC Allstars — offline cache (v1520: dedicated FEEL LINES banner after 2 min STABLE in sandbox. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1520";
 const CORE = [
 "./",
 "./index.html",
@@ -18,10 +18,10 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
+"./ready-stable.js?v=18",
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=83",
-"./ready-stable.js?v=16",
 "./sandbox-eq.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",

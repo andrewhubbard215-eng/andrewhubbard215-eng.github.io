@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v17: even higher-contrast PROVE ZERO + STABLE countdown for glove shop floor — 22px bold, 4px amber border. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v18: dedicated high-contrast FEEL LINES banner after STABLE for glove shop floor. */
 
 (function () {
   if (window.__ltReadyStable) return;
@@ -18,11 +18,30 @@
     return m + ":" + (s < 10 ? "0" : "") + s;
   }
 
+  function ensureFeelBanner() {
+    var root = document.getElementById("sandbox-root");
+    if (!root) return null;
+    var ban = document.getElementById("feel-lines-banner");
+    if (!ban) {
+      ban = document.createElement("div");
+      ban.id = "feel-lines-banner";
+      ban.setAttribute("role", "status");
+      ban.style.cssText = "display:none;margin:8px 0;padding:14px 16px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:20px;line-height:1.3;border:4px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
+      ban.textContent = "FEEL LINES FIRST — liquid warm / suction cool or sweating. THEN read SH/SC. Do not call charge on first glass. Parts LEFT.";
+      var st = document.getElementById("sb-status");
+      if (st && st.parentNode) st.parentNode.insertBefore(ban, st.nextSibling);
+      else root.insertBefore(ban, root.firstChild);
+    }
+    return ban;
+  }
+
   function tick() {
     var st = document.getElementById("sb-status");
+    var ban = ensureFeelBanner();
     if (!st || !document.getElementById("sandbox-root")) return;
     if (!isRunning()) {
       startAt = 0;
+      if (ban) ban.style.display = "none";
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
         st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s until BOTH solid green 0.0 (do not seat early). Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT rail only.";
@@ -49,7 +68,7 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool/sweating) then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
@@ -57,6 +76,7 @@
       st.style.padding = "10px 12px";
       st.style.fontSize = "18px";
       st.style.textShadow = "none";
+      if (ban) ban.style.display = "block";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
       st.textContent = base + " — STABLE in " + left + "s. No SH/SC yet. Hold. Equalized ≠ charge — DO NOT RECOVER. FEEL LINES FIRST after STABLE. Parts LEFT.";
@@ -68,6 +88,7 @@
       st.style.fontSize = "22px";
       st.style.lineHeight = "1.25";
       st.style.textShadow = "0 1px 2px #000";
+      if (ban) ban.style.display = "none";
     }
   }
 
