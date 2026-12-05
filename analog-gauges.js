@@ -143,6 +143,21 @@
 })();
 
 /* v3.5.1241: stronger HOLD visual for gloves — thicker amber while holding, do not release early. Vocational only. */
+
+/* v3.5.1252: pulse amber glow while HOLDING zero for glove visibility. Vocational only. */
+(function(){
+  var style = document.createElement('style');
+  style.textContent = `
+    @keyframes hold-pulse {
+      0% { box-shadow: 0 0 0 4px #fbbf24; }
+      50% { box-shadow: 0 0 0 12px #f59e0b; }
+      100% { box-shadow: 0 0 0 4px #fbbf24; }
+    }
+    .holding-zero { animation: hold-pulse 0.6s ease-in-out infinite; }
+  `;
+  document.head.appendChild(style);
+})();
+
 (function () {
   "use strict";
   var holds = { low: 0, high: 0 };
@@ -169,7 +184,7 @@
     holds[side] = 1;
     progress[side] = 0;
     var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
-    if (cv) { cv.style.boxShadow = "0 0 0 8px #22c55e"; cv.dataset.proven = "1"; cv.style.opacity = "1"; }
+    if (cv) { cv.style.boxShadow = "0 0 0 8px #22c55e"; cv.classList.remove("holding-zero"); cv.dataset.proven = "1"; cv.style.opacity = "1"; }
     statusMsg();
   }
   function bind() {
@@ -185,7 +200,8 @@
         progress[side] = 1;
         statusMsg();
         timers[side] = setTimeout(function () { prove(side); }, 1000);
-        cv.style.opacity = "0.7";
+        cv.style.opacity = "0.85";
+        cv.classList.add("holding-zero");
         cv.style.boxShadow = "0 0 0 6px #fbbf24";
       }
       function end() {
@@ -193,6 +209,7 @@
         if (!holds[side]) {
           progress[side] = 0;
           cv.style.opacity = "1";
+          cv.classList.remove("holding-zero");
           cv.style.boxShadow = "none";
         }
         statusMsg();

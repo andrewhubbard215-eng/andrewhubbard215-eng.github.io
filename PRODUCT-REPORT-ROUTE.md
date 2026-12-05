@@ -1,5 +1,5 @@
 DATE: 2026-12-04 playtest (Lane C-plus)
-LIVE: v3.5.1251 / SW v1512
+LIVE: v3.5.1252 / SW v1513
 PLAYED: Clock In PASS (live fetch confirms button and hub). Versions match index/sw. Vocational only.
 BROKE: none this shift.
 FIXED: PRODUCT-REPORT updated to current live.

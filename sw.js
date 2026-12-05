@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1512: higher-contrast PROVE ZERO status for glove readability. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1512";
+/* HVAC Allstars — offline cache (v1513: pulse amber HOLD glow on dials for glove visibility. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1513";
 const CORE = [
 "./",
 "./index.html",
