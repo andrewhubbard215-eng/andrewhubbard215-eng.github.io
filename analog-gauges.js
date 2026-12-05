@@ -1,4 +1,4 @@
-/* Analog manifold faces — both sides always visible, follow live LPC/HPC. v14: HOLD progress glow + touch events for gloves. */
+/* Analog manifold faces — both sides always visible, follow live LPC/HPC. v15: HOLD live timer label for gloves + touch events for gloves. */
 (function () {
   "use strict";
   function parsePsig(el) {
@@ -180,11 +180,31 @@
     if (chip) chip.textContent = msg;
     if (st && /PROVE ZERO|LOOP OPEN|HOLD|FIRST YEAR/i.test(st.textContent || "")) st.textContent = msg;
   }
+  function ensureProg(cv) {
+    var id = cv.id + "-prog";
+    var el = document.getElementById(id);
+    if (!el) {
+      el = document.createElement("div");
+      el.id = id;
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:18px;padding:2px 8px;border-radius:4px;border:2px solid #fbbf24;pointer-events:none;z-index:5;min-width:70px;text-align:center;";
+      el.textContent = "";
+      cv.style.position = "relative";
+      cv.parentNode.style.position = "relative";
+      cv.parentNode.appendChild(el);
+    }
+    return el;
+  }
   function prove(side) {
     holds[side] = 1;
     progress[side] = 0;
     var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
-    if (cv) { cv.style.boxShadow = "0 0 0 8px #22c55e"; cv.classList.remove("holding-zero"); cv.dataset.proven = "1"; cv.style.opacity = "1"; }
+    if (cv) { 
+      cv.style.boxShadow = "0 0 0 8px #22c55e"; 
+      cv.classList.remove("holding-zero"); 
+      cv.dataset.proven = "1"; 
+      cv.style.opacity = "1"; 
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e";
+    }
     statusMsg();
   }
   function bind() {
@@ -199,18 +219,35 @@
         clearTimeout(timers[side]);
         progress[side] = 1;
         statusMsg();
+        var startT = Date.now();
+        var progEl = ensureProg(cv);
+        progEl.style.background = "#7c2d12";
+        progEl.style.color = "#fff";
+        progEl.style.borderColor = "#fbbf24";
+        function tickProg() {
+          if (!progress[side] || holds[side]) return;
+          var elapsed = Date.now() - startT;
+          var pct = Math.min(100, Math.round(elapsed / 10));
+          progEl.textContent = "HOLD " + (elapsed/1000).toFixed(1) + "s";
+          if (elapsed < 1000) timers[side + "raf"] = requestAnimationFrame(tickProg);
+          else prove(side);
+        }
         timers[side] = setTimeout(function () { prove(side); }, 1000);
+        tickProg();
         cv.style.opacity = "0.85";
         cv.classList.add("holding-zero");
         cv.style.boxShadow = "0 0 0 6px #fbbf24";
       }
       function end() {
         clearTimeout(timers[side]);
+        if (timers[side + "raf"]) cancelAnimationFrame(timers[side + "raf"]);
         if (!holds[side]) {
           progress[side] = 0;
           cv.style.opacity = "1";
           cv.classList.remove("holding-zero");
           cv.style.boxShadow = "none";
+          var p = document.getElementById(cv.id + "-prog");
+          if (p) p.textContent = "";
         }
         statusMsg();
       }

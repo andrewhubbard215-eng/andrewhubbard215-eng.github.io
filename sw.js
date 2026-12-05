@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1522: shorter high-contrast shop-floor strip. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1522";
+/* HVAC Allstars — offline cache (v1523: hold-to-zero live timer on gauges for phone/gloves. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1523";
 const CORE = [
 "./",
 "./index.html",
