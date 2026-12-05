@@ -1,4 +1,4 @@
-/* HVAC Allstars — offline cache (v1516: higher-contrast STABLE countdown for glove shop floor. Vocational only. Parts LEFT. No combat. */
+/* HVAC Allstars — offline cache (v1516: ensure EQUALIZED banner chip always mounts when standing. Vocational only. Parts LEFT. No combat. */
 const VER = "lt-allstars-v1516";
 const CORE = [
 "./",
@@ -21,7 +21,8 @@ const CORE = [
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=83",
-"./ready-stable.js?v=16",
+"./ready-stable.js?v=15",
+"./sandbox-eq.js?v=2",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
@@ -32,14 +33,5 @@ self.addEventListener("activate", function (e) {
   }).then(function () { return self.clients.claim(); }));
 });
 self.addEventListener("fetch", function (e) {
-  var req = e.request;
-  if (req.method !== "GET") return;
-  e.respondWith(caches.match(req).then(function (hit) {
-    return hit || fetch(req).then(function (res) {
-      if (!res || res.status !== 200 || res.type !== "basic") return res;
-      var copy = res.clone();
-      caches.open(VER).then(function (c) { c.put(req, copy); });
-      return res;
-    }).catch(function () { return caches.match("./index.html"); });
-  }));
+  e.respondWith(caches.match(e.request).then(function (r) { return r || fetch(e.request); }));
 });

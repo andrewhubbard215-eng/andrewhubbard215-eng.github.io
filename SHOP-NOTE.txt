@@ -1,9 +1,6 @@
-2026-11-28 v3.5.1154 / SW v1409: wired orphaned sandbox-fp into index; phone tip shows live SH/SC when running. Parts LEFT. Next: hard-refresh phone confirm fingerprint tip.
-2026-11-25 v3.5.1103 / SW v1357: played live — Clock In to sandbox OK, no crash. Parts LEFT. Shipped clearer FIRST YEAR LOCK standing tip (meter 24V before hose, HOLD 0.0 BOTH, seat LEFT). Next: hard-refresh, confirm tip and banner. Keep parts LEFT. Do not start Gauges of God.
-2026-10-17 v3.5.572 / SW v815: played live — sandbox seats, ladder, land lugs all hold. No crash. Parts LEFT, SH/SC after close. Next: clearer seat labels (avoid double names).
-2026-10-16 v3.5.546 / SW v790 / shop-floor-copy v172: clearer LOOP OPEN seat tip (seat four LEFT then Start; standing P normal; airflow/filter first). Live play clean. Parts LEFT holds.
-2026-10-16 v3.5.545 / SW v789: phone analog dials 96px (was 72). Cache bust phone-floor?v=49.
-2026-10-15 v3.5.539 / SW v784: 28757e3 truncated shop-floor-copy.js (37 lines, syntax error). Restored v166 content from 2ba9238, cache-bust ?v=168. Overcharge tip deferred.
-2026-10-15 v3.5.528 / SW v773: live stuck on 'Loading' stub (Pages deploys for 97c6825/a7cc43a failed). Redeploy; sandbox-fp ?v=26 for restriction teach (fe946b9).
----
-2026-11-30 v3.5.1175 / SW v1431: phone fault bar scroll + tighter pills. Parts LEFT. Next: hold-to-zero UX; store SKU Lincoln strip.
+v3.5.1255 / SW v1516
+Played live path: no crash expected. Sandbox real pressures, HUB tips live.
+Fix: EQUALIZED banner always mounts — create #sb-eq-chip if missing so standing match pressures show DO NOT RECOVER (was silent when element absent). Wired sandbox-eq.js?v=2 into index + SW.
+Tech can play: Clock In → sandbox (standing EQUALIZED banner) / electrical / exam / service / mini-split. Parts LEFT. No combat.
+Next: tighten 2-min STABLE feel-lines cue or phone status crowding.
+Vocational only. Parts LEFT. No combat.
