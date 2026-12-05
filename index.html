@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="icon-192.png" type="image/png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>HVAC Allstars</title>
+  <script src="sku.js?v=17"></script>
+  <link rel="stylesheet" href="style.css?v=150" />
+  <link rel="stylesheet" href="svc-rail.css?v=1" />
+  <link rel="stylesheet" href="sandbox-layout.css?v=44" />
+  <link rel="stylesheet" href="sandbox-pc.css?v=12" />
+  <link rel="stylesheet" href="truck-pouch.css?v=8" />
+  <link rel="stylesheet" href="board-codes.css?v=4" />
+  <link rel="stylesheet" href="phone-floor.css?v=58" />
+  <link rel="stylesheet" href="phone-sandbox-fit.css?v=9" />
+  <link rel="stylesheet" href="phone-p0.css?v=16" />
+  <link rel="stylesheet" href="phone-rail.css?v=10" />
+  <link rel="stylesheet" href="saturday-phone.css?v=5" />
+  <link rel="stylesheet" href="theme-amber-bench.css?v=2" />
+  <link rel="stylesheet" href="exam-epa.css?v=2" />
+  <link rel="manifest" href="manifest.webmanifest" />
+</head>
+<body>
+  <div id="app">
+    <section id="screen-title" class="screen active">
+      <div class="bg-plate bg-lincoln" style="background-image:url(lincoln-tech.jpg)"></div>
+      <div class="title-hero">
+        <img src="hub-portrait.jpg" alt="Professor HUB" class="title-hero-face" />
+        <p class="eyebrow"><span class="lincoln-only">Lincoln Tech - HVAC</span><span class="store-only">Vocational HVAC trainer</span></p>
+        <h1>HVAC <span class="lt-red">Allstars</span></h1>
+        <p class="lede">Clock In — shop floor.<br>FIRST YEAR LOCK (do not skip):<br>1. LOTO first (locks power — no tools until locked. Breaker OFF, lock on, tag on)<br>2. METER outdoor 24V R-C / Y BEFORE any hose<br>3. Hoses COMPLETELY OFF ports<br>4. HOLD each dial FULL green bar ~1s until BOTH read solid green 0.0 (proven ZERO — do not seat early, both must hold)<br>5. Seat LEFT only (drag from LEFT rail)<br>6. EQUALIZED standing ≠ charge — DO NOT RECOVER. Seat 4 LEFT, Start, wait 2 min until STABLE (no SH/SC until steady) then only<br>Prove ZERO every hook-up. Hold full green 0.0 before seat LEFT. No-cool: prove OPEN (0 V or OL) on meter before touch or replace. Never jump a safety.</p>
+        <button class="btn primary btn-clock-hero" id="btn-start" type="button">Clock In</button>
+      </div>
+    </section>
+    <section id="screen-hub" class="screen"><div id="hub-root">
+      <div class="hub-cards" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px;justify-content:center;">
+        <div class="mode-card" data-mode="sandbox" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">System Sandbox<br><small>Pressures / Faults</small></div>
+        <div class="mode-card" data-mode="electrical" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Electrical Ladder<br><small>Lugs / Callback</small></div>
+        <div class="mode-card" data-mode="service" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Service Calls<br><small>No-cool tickets</small></div>
+        <div class="mode-card" data-mode="exam" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">All-Star Exam<br><small>EPA / Charge</small></div>
+        <div class="mode-card" data-mode="minisplit" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Mini-Split<br><small>Ductless</small></div>
+        <div class="mode-card" data-mode="saturday" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">No-Cool Sheet<br><small>Saturday callback</small></div>
+      </div>
+    </div></section>
+    <section id="screen-sandbox" class="screen"><div id="sandbox-root"></div></section>
+    <section id="screen-electrical" class="screen"><div id="electrical-root"></div></section>
+    <section id="screen-exam" class="screen"><div id="exam-root"></div></section>
+    <section id="screen-service" class="screen"><div class="svc-wrap">
+      <div class="svc-card">
+        <header>
+          <span class="svc-tag" id="svc-tag"></span>
+          <h3 id="svc-name"></h3>
+          <p id="svc-job"></p>
+          <blockquote id="svc-quote"></blockquote>
+          <p id="svc-vitals"></p>
+          <p id="svc-prompt"></p>
+        </header>
+        <div id="svc-choices"></div>
+        <div id="svc-feedback" class="svc-feedback"></div>
+        <p id="svc-score"></p>
+        <p id="svc-rating"></p>
+        <select id="svc-roast"><option value="0">Pro</option><option value="1">Spicy</option><option value="2">Extra</option></select>
+        <button id="btn-svc-hub" type="button" class="btn">Shop floor</button>
+      </div>
+    </div></section>
+    <section id="screen-epa608" class="screen"><div id="epa608-root"></div></section>
+    <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
+  </div>
+  <p class="version-strip">HVAC Allstars - v3.5.1257 - shop floor · FIRST YEAR LOCK: 1 LOTO (Breaker OFF+lock+tag) → 2 meter 24V R-C/Y BEFORE hose → 3 hoses OFF → 4 HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH (do not seat early — both must hold solid green) → 5 seat LEFT only (drag from LEFT rail, never right). EQUALIZED ≠ charge (DO NOT RECOVER). Seat 4, Start, 2 min STABLE then FEEL LINES FIRST (liq warm / suc cool/sweating) then SH/SC. Next ticket = different fault — re-prove ZERO. Parts LEFT rail only. Prove OPEN (0V/OL) before touch or replace. Never jump a safety. Vocational only — no combat.</p>
+  <script src="analog-gauges.js?v=12"></script>
+  <script src="service.js"></script>
+  <script src="route-ticket-gauges.js"></script>
+  <script src="clock-in-floor.js"></script>
+  <script src="route-floor.js"></script>
+  <script src="sandbox.js"></script>
+  <script src="sandbox-fp.js"></script>
+  <script src="sandbox-eq.js?v=2"></script>
+  <script src="shop-floor-copy.js?v=83"></script>
+  <script src="ready-stable.js?v=16"></script>
+  <script src="clock-in-fix.js"></script>
+  <script src="clock-fix.js"></script>
+</body>
+</html>
