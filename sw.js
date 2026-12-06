@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1527: clearer next-ticket re-prove ZERO on status. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1527";
+/* HVAC Allstars — offline cache (v1528: larger phone seat targets + gauge contrast. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1528";
 const CORE = [
 "./",
 "./index.html",
@@ -12,7 +12,7 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=58",
-"./phone-sandbox-fit.css?v=9",
+"./phone-sandbox-fit.css?v=10",
 "./phone-p0.css?v=16",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",

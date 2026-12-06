@@ -1,0 +1,27 @@
+/* Phone sandbox fit — glove targets + gauge readability. v10 */
+@media (max-width: 900px) {
+  #sandbox-root .sb-palette button,
+  #sandbox-root aside.sb-palette .btn,
+  #sandbox-root [data-part] {
+    min-height: 48px !important;
+    min-width: 72px !important;
+    font-size: 13px !important;
+    padding: 8px 4px !important;
+    touch-action: manipulation;
+  }
+  #sandbox-root .sb-gauges,
+  #sb-gauge-run {
+    font-size: 14px !important;
+  }
+  #sandbox-root .sb-gauges canvas,
+  #sb-analog canvas {
+    width: 96px !important;
+    height: 96px !important;
+  }
+  #sandbox-root .sb-status,
+  #sandbox-root #sb-status {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #e2e8f0 !important;
+  }
+}
