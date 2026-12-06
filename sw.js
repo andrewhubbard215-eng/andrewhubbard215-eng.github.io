@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1533: cache bust for seat-nudge load. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1533";
+/* HVAC Allstars — offline cache (v1534: cache bust for lede complete. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1534";
 const CORE = [
 "./",
 "./index.html",
