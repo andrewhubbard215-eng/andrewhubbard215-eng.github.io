@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1530: cache bust for shop commits. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1530";
+/* HVAC Allstars — offline cache (v1531: cache bust for shop commits. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1531";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./ready-stable.js?v=19",
 "./service.js?v=1",
 "./minisplit.js?v=1",
-"./shop-floor-copy.js?v=85",
+"./shop-floor-copy.js?v=86",
 "./sandbox-eq.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
