@@ -67,7 +67,7 @@
     <section id="screen-epa608" class="screen"><div id="epa608-root"></div></section>
     <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
   </div>
-  <p class="version-strip">HVAC Allstars - v3.5.1267 · LOTO (OFF+lock+tag) → meter 24V before hose → HOLD both FULL green 0.0 → seat LEFT → 2 min STABLE → FEEL LINES then SH/SC. Next ticket different fault — re-prove ZERO. Parts LEFT. Prove OPEN. No combat.</p>
+  <p class="version-strip">HVAC Allstars - v3.5.1268 · LOTO (OFF+lock+tag) → meter 24V before hose → HOLD both FULL green 0.0 → seat LEFT → 2 min STABLE → FEEL LINES then SH/SC. Next ticket different fault — re-prove ZERO. Parts LEFT. Prove OPEN. No combat.</p>
   <script src="analog-gauges.js?v=13"></script>
   <script src="service.js"></script>
   <script src="route-ticket-gauges.js"></script>
@@ -82,5 +82,10 @@
   <script src="ready-stable.js?v=19"></script>
   <script src="clock-in-fix.js"></script>
   <script src="clock-fix.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js?v=1529');
+    }
+  </script>
 </body>
 </html>
