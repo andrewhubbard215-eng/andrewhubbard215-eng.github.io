@@ -1,11 +1,11 @@
-/* HVAC Allstars — offline cache (v1535: cache bust for lede complete. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1535";
+/* HVAC Allstars — offline cache (v1536: cache bust for lede complete. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1536";
 const CORE = [
 "./",
 "./index.html",
 "./icon-192.png",
 "./sku.js?v=17",
-"./style.css?v=150",
+"./style.css?v=151",
 "./svc-rail.css?v=1",
 "./sandbox-layout.css?v=44",
 "./sandbox-pc.css?v=12",
