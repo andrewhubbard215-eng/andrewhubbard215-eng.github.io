@@ -70,7 +70,7 @@
         st.style.background = "#1e3a8a";
         st.style.border = "4px solid #fbbf24";
         st.style.padding = "12px 14px";
-        st.style.fontSize = "22px";
+        st.style.fontSize = "16px";
         st.style.lineHeight = "1.25";
         st.style.textShadow = "0 1px 2px #000";
       } else {
@@ -95,7 +95,7 @@
       st.style.background = "#d1fae5";
       st.style.border = "4px solid #059669";
       st.style.padding = "10px 12px";
-      st.style.fontSize = "18px";
+      st.style.fontSize = "15px";
       st.style.textShadow = "none";
       if (ban) ban.style.display = "block";
     } else {
@@ -106,7 +106,7 @@
       st.style.background = "#b45309";
       st.style.border = "4px solid #fbbf24";
       st.style.padding = "12px 14px";
-      st.style.fontSize = "22px";
+      st.style.fontSize = "16px";
       st.style.lineHeight = "1.25";
       st.style.textShadow = "0 1px 2px #000";
       if (ban) ban.style.display = "none";

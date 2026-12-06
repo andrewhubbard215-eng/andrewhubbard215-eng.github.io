@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1539: ZERO hold clarity. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1539";
+/* HVAC Allstars — offline cache (v1540: phone status fonts tighter + EQUALIZED cue. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1540";
 const CORE = [
 "./",
 "./index.html",
