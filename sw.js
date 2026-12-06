@@ -1,4 +1,4 @@
-/* HVAC Allstars — offline cache (v1538: tighter STABLE countdown + FEEL LINES cue. Vocational only. Parts LEFT. No combat. */
+/* HVAC Allstars — offline cache (v1538: SW register synced. Vocational only. Parts LEFT. No combat. */
 const VER = "lt-allstars-v1538";
 const CORE = [
 "./",
