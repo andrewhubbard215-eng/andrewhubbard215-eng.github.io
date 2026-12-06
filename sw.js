@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1538: SW register synced. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1538";
+/* HVAC Allstars — offline cache (v1539: ZERO hold clarity. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1539";
 const CORE = [
 "./",
 "./index.html",
