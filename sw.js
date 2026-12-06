@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1540: phone status fonts tighter + EQUALIZED cue. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1540";
+/* HVAC Allstars — offline cache (v1541: status tip — both hot/cold = STOP, equalized no add gas. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1541";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./ready-stable.js?v=20",
 "./service.js?v=1",
 "./minisplit.js?v=1",
-"./shop-floor-copy.js?v=87",
+"./shop-floor-copy.js?v=88",
 "./sandbox-seat-nudge.js?v=1",
 "./land-lugs-route.js",
 "./electrical-phone.js",
