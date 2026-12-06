@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v19: high-contrast LOTO banner on loop open. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v20: tighter STABLE countdown + FEEL LINES stays until stop. Vocational only. */
 
 
 (function () {
@@ -89,7 +89,7 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — FEEL LINES FIRST then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool) then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
@@ -100,7 +100,7 @@
       if (ban) ban.style.display = "block";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — STABLE in " + left + "s. No SH/SC yet. Hold. Equalized ≠ charge — DO NOT RECOVER. FEEL LINES FIRST after STABLE. Parts LEFT.";
+      st.textContent = base + " — STABLE in " + left + "s. No numbers yet — wait STABLE then FEEL LINES. Equalized ≠ charge — DO NOT RECOVER. FEEL LINES FIRST after STABLE. Parts LEFT.";
       st.style.color = "#ffffff";
       st.style.fontWeight = "bold";
       st.style.background = "#b45309";

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1537: clearer STABLE then FEEL LINES. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1537";
+/* HVAC Allstars — offline cache (v1538: tighter STABLE countdown + FEEL LINES cue. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1538";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=19",
+"./ready-stable.js?v=20",
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=87",
