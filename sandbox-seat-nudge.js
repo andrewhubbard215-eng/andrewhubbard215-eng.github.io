@@ -86,9 +86,10 @@
     need.forEach(function(id){
       var btn = document.querySelector('#sandbox-root [data-part="'+id+'"]');
       if (!btn) return;
-      btn.style.outline = "2px solid #fbbf24";
-      btn.style.outlineOffset = "2px";
-      setTimeout(function(){ btn.style.outline = ""; btn.style.outlineOffset = ""; }, 900);
+      btn.style.outline = "3px solid #fbbf24";
+      btn.style.outlineOffset = "3px";
+      btn.style.boxShadow = "0 0 8px #fbbf24";
+      setTimeout(function(){ btn.style.outline = ""; btn.style.outlineOffset = ""; btn.style.boxShadow = ""; }, 1200);
     });
     var st = document.getElementById("sb-status");
     if (st) st.textContent = "Don't jump the compressor. Tap LEFT rail: " + need.join(" · ") + ".";
