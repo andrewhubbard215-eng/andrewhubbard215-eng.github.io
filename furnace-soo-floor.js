@@ -108,3 +108,32 @@
   }, 400);
   document.addEventListener("DOMContentLoaded", deepen);
 })();
+
+  // Morning shift upgrade: explicit prove-path checklist for first-year techs
+  function mountProvePath(wrap) {
+    if (!wrap || wrap.getAttribute("data-provepath") === "1") return;
+    wrap.setAttribute("data-provepath", "1");
+    var box = document.createElement("div");
+    box.className = "el-locker-opts";
+    box.style.marginTop = "12px";
+    box.innerHTML = `
+      <p class="eyebrow">11 · Pressure-switch prove path (door sticker law)</p>
+      <ol style="text-align:left;padding-left:20px;font-size:14px;">
+        <li>Hose clear? (no kink, no water)</li>
+        <li>Trap dumped? (wet trap keeps switch open)</li>
+        <li>Vent free? (birds, snow, debris)</li>
+        <li>Meter 24V across switch terminals (open = 24V sitting)</li>
+        <li>Manometer on inducer tap vs switch rating (must beat rating)</li>
+        <li>Switch LAST — never first</li>
+      </ol>
+      <p class="hub-chip">Prove the path. Don't buy the switch until the path is clean and the vacuum is real.</p>
+    `;
+    wrap.appendChild(box);
+  }
+
+  // Hook into mountDrill
+  var origMount = mountDrill;
+  mountDrill = function(wrap) {
+    origMount(wrap);
+    mountProvePath(wrap);
+  };
