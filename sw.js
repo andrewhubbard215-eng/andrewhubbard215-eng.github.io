@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1550: 18px status font + clearer next-ticket re-prove ZERO for glove shop floor. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1550";
+/* HVAC Allstars — offline cache (v1552: clearer every-new-ticket re-prove ZERO reminder in version strip. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1552";
 const CORE = [
 "./",
 "./index.html",
