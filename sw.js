@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1543: phone LEFT rail 84→96px for better drag hits. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1543";
+/* HVAC Allstars — offline cache (v1544: phone LEFT rail drag hits + clearer first-year lock cues. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1544";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./ready-stable.js?v=22",
 "./service.js?v=1",
 "./minisplit.js?v=1",
-"./shop-floor-copy.js?v=88",
+"./shop-floor-copy.js?v=89",
 "./sandbox-seat-nudge.js?v=1",
 "./land-lugs-route.js",
 "./electrical-phone.js",
