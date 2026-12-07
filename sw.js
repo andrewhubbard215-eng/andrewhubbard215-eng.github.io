@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1549: version strip adds Replace that part only. Do not shotgun. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1549";
+/* HVAC Allstars — offline cache (v1550: 18px status font + clearer next-ticket re-prove ZERO for glove shop floor. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1550";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=23",
+"./ready-stable.js?v=24",
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=89",
