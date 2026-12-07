@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1548: tighter Saturday no-cool open-proven status. Replace that part only. LOTO stays on. Do not shotgun. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1548";
+/* HVAC Allstars — offline cache (v1549: version strip adds Replace that part only. Do not shotgun. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1549";
 const CORE = [
 "./",
 "./index.html",
