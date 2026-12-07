@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1556: clearer HOLD full green ~1s cue in version strip. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1556";
+/* HVAC Allstars — offline cache (v1557: forced status always shows HOLD progress for gloves. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1557";
 const CORE = [
 "./",
 "./index.html",

@@ -144,7 +144,7 @@
 
 /* v3.5.1241: stronger HOLD visual for gloves — thicker amber while holding, do not release early. Vocational only. */
 
-/* v3.5.1252: pulse amber glow while HOLDING zero for glove visibility. Vocational only. */
+/* v3.5.1296: force status always shows HOLD progress (gloves). Vocational only. */
 (function(){
   var style = document.createElement('style');
   style.textContent = `
@@ -178,7 +178,7 @@
     else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
     var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH (do not release early)";
     if (chip) chip.textContent = msg;
-    if (st && /PROVE ZERO|LOOP OPEN|HOLD|FIRST YEAR/i.test(st.textContent || "")) st.textContent = msg;
+    if (st) st.textContent = msg;
   }
   function ensureProg(cv) {
     var id = cv.id + "-prog";
