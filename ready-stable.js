@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v21: FEEL LINES banner adds both-hot/cold=STOP + equalized no-add-gas. Vocational only. + FEEL LINES stays until stop. Vocational only. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v22: thicker LOTO banner + prove OPEN before tools. Vocational only. */
 
 
 (function () {
@@ -27,8 +27,8 @@
       ban = document.createElement("div");
       ban.id = "loto-banner";
       ban.setAttribute("role", "status");
-      ban.style.cssText = "display:none;margin:8px 0;padding:14px 16px;background:#7f1d1d;color:#fef2f2;font-weight:bold;font-size:20px;line-height:1.3;border:4px solid #f87171;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
-      ban.textContent = "LOTO FIRST — Breaker OFF, lock on, tag on. No tools or parts until locked. Prove OPEN before touch.";
+      ban.style.cssText = "display:none;margin:8px 0;padding:16px 18px;background:#7f1d1d;color:#fef2f2;font-weight:bold;font-size:22px;line-height:1.3;border:5px solid #f87171;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
+      ban.textContent = "LOTO FIRST — Breaker OFF, lock on, tag on. Prove OPEN (0 V or OL) before any tool or part. No tools until locked.";
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st);
       else root.insertBefore(ban, root.firstChild);
