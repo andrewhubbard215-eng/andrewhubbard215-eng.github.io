@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1542: FEEL LINES banner adds both-hot/cold=STOP + no-add-gas on equalized. Vocational only. Parts LEFT. No combat. — both hot/cold = STOP, equalized no add gas. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1542";
+/* HVAC Allstars — offline cache (v1543: phone LEFT rail 84→96px for better drag hits. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1543";
 const CORE = [
 "./",
 "./index.html",
@@ -11,7 +11,7 @@ const CORE = [
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
-"./phone-floor.css?v=58",
+"./phone-floor.css?v=59",
 "./phone-sandbox-fit.css?v=11",
 "./phone-p0.css?v=16",
 "./phone-rail.css?v=10",
