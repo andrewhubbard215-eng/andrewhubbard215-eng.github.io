@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v22: thicker LOTO banner + prove OPEN before tools. Vocational only. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v23: 18px status + next-ticket re-prove ZERO. Vocational only. */
 
 
 (function () {
@@ -64,13 +64,13 @@
       if (loto) loto.style.display = "block";
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s until BOTH solid green 0.0 (do not seat early). Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT rail only.";
+        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s until BOTH solid green 0.0 (do not seat early). Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Next ticket different fault — re-prove ZERO. Parts LEFT rail only.";
         st.style.color = "#ffffff";
         st.style.fontWeight = "bold";
         st.style.background = "#1e3a8a";
         st.style.border = "4px solid #fbbf24";
         st.style.padding = "12px 14px";
-        st.style.fontSize = "16px";
+        st.style.fontSize = "18px";
         st.style.lineHeight = "1.25";
         st.style.textShadow = "0 1px 2px #000";
       } else {
@@ -89,24 +89,24 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool) then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool) then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
       st.style.border = "4px solid #059669";
       st.style.padding = "10px 12px";
-      st.style.fontSize = "15px";
+      st.style.fontSize = "18px";
       st.style.textShadow = "none";
       if (ban) ban.style.display = "block";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — STABLE in " + left + "s. No numbers yet — wait STABLE then FEEL LINES. Equalized ≠ charge — DO NOT RECOVER. FEEL LINES FIRST after STABLE. Parts LEFT.";
+      st.textContent = base + " — STABLE in " + left + "s. No numbers yet — wait STABLE then FEEL LINES. Equalized ≠ charge — DO NOT RECOVER. FEEL LINES FIRST after STABLE. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#ffffff";
       st.style.fontWeight = "bold";
       st.style.background = "#b45309";
       st.style.border = "4px solid #fbbf24";
       st.style.padding = "12px 14px";
-      st.style.fontSize = "16px";
+      st.style.fontSize = "18px";
       st.style.lineHeight = "1.25";
       st.style.textShadow = "0 1px 2px #000";
       if (ban) ban.style.display = "none";
