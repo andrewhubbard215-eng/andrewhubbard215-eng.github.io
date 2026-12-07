@@ -42,7 +42,7 @@ body:has(#screen-hub.active){overflow: hidden !important;height: 100dvh !importa
 #sandbox-root [data-sb-gauges]{flex: 1 1 auto !important;min-width: 0 !important;max-height: 32vh !important;min-height: 0 !important;height: auto !important;margin: 0 !important;padding: 0 !important;overflow: hidden !important;order: unset !important;display: grid !important;grid-template-columns: 1fr 1fr !important;grid-template-rows: auto auto !important;align-items: start !important;gap: 2px !important;position: relative !important;left: auto !important;right: auto !important;bottom: auto !important;top: auto !important;transform: none !important;grid-column: unset !important;grid-row: unset !important;}
 #sb-analog{grid-column: 1 / -1 !important;display: grid !important;grid-template-columns: 1fr 1fr !important;justify-items: center !important;align-content: start !important;gap: 2px !important;padding: 0 !important;margin: 0 !important;max-height: 92px !important;height: auto !important;flex: 0 0 auto !important;}
 #sb-analog canvas,
-#sb-gauge-run #sb-analog canvas{width: 84px !important;height: 84px !important;max-width: 24vw !important;max-height: 84px !important;}
+#sb-gauge-run #sb-analog canvas{width: 110px !important;height: 110px !important;max-width: 28vw !important;max-height: 110px !important;touch-action: manipulation;}
 #sandbox-root .sb-gauges .panel,
 #sb-gauge-run .sb-gauges .panel,
 #sandbox-root .panel{margin: 0 !important;padding: 3px 5px !important;max-width: none !important;max-height: 11vh !important;overflow: hidden !important;border-radius: 8px !important;font-size: 11px !important;line-height: 1.2 !important;}
@@ -66,7 +66,7 @@ body:has(#screen-hub.active){overflow: hidden !important;height: 100dvh !importa
 #sandbox-root #sb-howto,
 #sandbox-root .sb-labboard{display: none !important;max-height: 0 !important;height: 0 !important;margin: 0 !important;padding: 0 !important;overflow: hidden !important;}
 #sandbox-root #sb-status,
-#sandbox-root #sb-fault{flex: 0 0 auto !important;order: 6 !important;max-height: 22px !important;overflow: hidden !important;font-size: 10px !important;margin: 0 !important;}}
+#sandbox-root #sb-fault{flex: 0 0 auto !important;order: 6 !important;max-height: 48px !important;overflow: hidden !important;font-size: 17px !important;margin: 0 !important;}}
 #sb-seats .sb-seat.on,
 #sb-seats .sb-seat.on:focus,
 #sb-seats .sb-seat.on:active{background: transparent !important;border: 0 !important;border-color: transparent !important;box-shadow: none !important;outline: none !important;filter: none !important;opacity: 1 !important;min-width: 0 !important;min-height: 0 !important;width: auto !important;height: auto !important;max-width: none !important;max-height: none !important;padding: 0 !important;border-radius: 0 !important;}

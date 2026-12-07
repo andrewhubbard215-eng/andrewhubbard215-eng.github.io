@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1554: tighter FEEL LINES cue after STABLE before SH/SC in version strip. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1554";
+/* HVAC Allstars — offline cache (v1555: phone larger dials 110px + 17px status for glove HOLD full green 0.0. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1555";
 const CORE = [
 "./",
 "./index.html",
