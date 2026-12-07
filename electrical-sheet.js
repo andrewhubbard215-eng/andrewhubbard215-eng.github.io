@@ -251,7 +251,7 @@
       }
       var who = partName(box);
       lockReplace();
-      yell("Open proven" + (who ? " — " + who : "") + ". Cut that part." + glassCite());
+      yell("Open proven" + (who ? " — " + who : "") + ". Replace that part only. LOTO stays on. Do not shotgun." + glassCite());
       paint();
       return;
     }

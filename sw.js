@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1547: feel-lines banner clearer STOP + re-prove ZERO. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1547";
+/* HVAC Allstars — offline cache (v1548: tighter Saturday no-cool open-proven status. Replace that part only. LOTO stays on. Do not shotgun. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1548";
 const CORE = [
 "./",
 "./index.html",
