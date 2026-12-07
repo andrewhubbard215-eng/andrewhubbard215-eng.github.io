@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1552: clearer every-new-ticket re-prove ZERO reminder in version strip. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1552";
+/* HVAC Allstars — offline cache (v1553: clearer PROVE ZERO both dials full green 0.0 hold before seat LEFT in status. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1553";
 const CORE = [
 "./",
 "./index.html",

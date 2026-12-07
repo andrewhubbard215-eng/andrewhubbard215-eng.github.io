@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v23: 18px status + next-ticket re-prove ZERO. Vocational only. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v24: 18px status + clearer both-must-hold + next-ticket re-prove ZERO. Vocational only. */
 
 
 (function () {
@@ -64,7 +64,7 @@
       if (loto) loto.style.display = "block";
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s until BOTH solid green 0.0 (do not seat early). Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Next ticket different fault — re-prove ZERO. Parts LEFT rail only.";
+        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s until BOTH solid green 0.0 (do not seat early — both must hold). Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Next ticket different fault — re-prove ZERO. Parts LEFT rail only.";
         st.style.color = "#ffffff";
         st.style.fontWeight = "bold";
         st.style.background = "#1e3a8a";
