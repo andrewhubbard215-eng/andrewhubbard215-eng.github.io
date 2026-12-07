@@ -45,7 +45,7 @@
       ban.id = "feel-lines-banner";
       ban.setAttribute("role", "status");
       ban.style.cssText = "display:none;margin:8px 0;padding:14px 16px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:20px;line-height:1.3;border:4px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
-      ban.textContent = "FEEL LINES FIRST — liquid warm / suction cool or sweating. Both hot or both cold = STOP. THEN SH/SC. Equalized ≠ charge — do not add gas. Parts LEFT.";
+      ban.textContent = "FEEL LINES FIRST — liquid warm / suction cool or sweating. Both hot or both cold = STOP (bad). THEN SH/SC only. Equalized ≠ charge — do not add or recover. Parts LEFT. Next ticket re-prove ZERO.";
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st.nextSibling);
       else root.insertBefore(ban, root.firstChild);
