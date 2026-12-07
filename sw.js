@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1555: phone larger dials 110px + 17px status for glove HOLD full green 0.0. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1555";
+/* HVAC Allstars — offline cache (v1556: clearer HOLD full green ~1s cue in version strip. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1556";
 const CORE = [
 "./",
 "./index.html",
