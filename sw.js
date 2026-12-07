@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1545: phone LEFT rail drag hits + clearer first-year lock cues. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1545";
+/* HVAC Allstars — offline cache (v1546: thicker LOTO banner + prove OPEN cue for glove shop floor. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1546";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=22",
+"./ready-stable.js?v=23",
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=89",
