@@ -36,6 +36,8 @@
     <section id="screen-hub" class="screen"><div id="hub-root">
       <div class="hub-cards" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px;justify-content:center;">
         <div class="mode-card" data-mode="sandbox" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">System Sandbox<br><small>Pressures / Faults</small></div>
+        <div class="mode-card" data-mode="manifold" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Manifold School<br><small>Gauges guided</small></div>
+        <div class="mode-card" data-mode="voltmeter" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Meter School<br><small>24V / 240V</small></div>
         <div class="mode-card" data-mode="electrical" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Electrical Ladder<br><small>Lugs / Callback</small></div>
         <div class="mode-card" data-mode="service" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Service Calls<br><small>No-cool tickets</small></div>
         <div class="mode-card" data-mode="exam" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">All-Star Exam<br><small>EPA / Charge</small></div>
@@ -67,7 +69,7 @@
     <section id="screen-epa608" class="screen"><div id="epa608-root"></div></section>
     <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
   </div>
-  <p class="version-strip">HVAC Allstars - v3.5.1289 · LOTO first. HOLD both dials solid green 0.0 (full bar ~1s) before seat LEFT. Parts LEFT. EQUALIZED ≠ charge — DO NOT RECOVER. Prove OPEN. Replace that part only. Do not shotgun. Next ticket re-prove ZERO. No combat. Tech: LOTO → prove ZERO both dials full green 0.0 → seat LEFT only.</p>
+  <p class="version-strip">HVAC Allstars - v3.5.1290 · LOTO first. HOLD both dials solid green 0.0 (full bar ~1s) before seat LEFT. Parts LEFT. EQUALIZED ≠ charge — DO NOT RECOVER. Prove OPEN. Replace that part only. Do not shotgun. Next ticket re-prove ZERO. No combat. Tech: LOTO → prove ZERO both dials full green 0.0 → seat LEFT only.</p>
   <script src="analog-gauges.js?v=13"></script>
   <script src="service.js"></script>
   <script src="route-ticket-gauges.js"></script>
@@ -83,9 +85,10 @@
   <script src="clock-in-fix.js"></script>
   <script src="clock-fix.js"></script>
   <script src="sandbox-seat-nudge.js?v=1"></script>
+  <script src="voltmeter-school.js"></script>
   <script>
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('sw.js?v=1550');
+      navigator.serviceWorker.register('sw.js?v=1551');
     }
   </script>
 </body>
