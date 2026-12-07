@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1541: status tip — both hot/cold = STOP, equalized no add gas. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1541";
+/* HVAC Allstars — offline cache (v1542: FEEL LINES banner adds both-hot/cold=STOP + no-add-gas on equalized. Vocational only. Parts LEFT. No combat. — both hot/cold = STOP, equalized no add gas. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1542";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=20",
+"./ready-stable.js?v=22",
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=88",
