@@ -1,4 +1,4 @@
-/* HVAC Allstars — offline cache (v1570: STABLE Prove OPEN reminds meter before hose. Vocational only. Parts LEFT. No combat. */
+/* HVAC Allstars — offline cache (v1571: STABLE reminds do not shotgun. Vocational only. Parts LEFT. No combat. */
 const VER = "lt-allstars-v1570";
 const CORE = [
 "./",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=26",
+"./ready-stable.js?v=28",
 "./no-cool-prove-sheet.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",
