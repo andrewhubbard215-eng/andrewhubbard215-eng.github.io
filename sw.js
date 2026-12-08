@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1566: STOP cue — both hot/cold = do not add gas. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1566";
+/* HVAC Allstars — offline cache (v1567: STABLE status adds both hot/cold = STOP — do not add gas. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1567";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=25",
+"./ready-stable.js?v=26",
 "./no-cool-prove-sheet.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",

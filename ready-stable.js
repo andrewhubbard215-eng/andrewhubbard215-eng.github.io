@@ -1,5 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v25: clearer FEEL LINES banner (warm/cool/STOP) + 18px status + clearer both-must-hold + next-ticket re-prove ZERO. Vocational only. */
-
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v26: STABLE status adds both hot/cold = STOP — do not add gas. Vocational only. */
 
 (function () {
   if (window.__ltReadyStable) return;
@@ -89,7 +88,7 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool) then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Next ticket re-prove ZERO. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool). Both hot or both cold = STOP — do not add gas. Then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
@@ -100,7 +99,7 @@
       if (ban) ban.style.display = "block";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — STABLE in " + left + "s. No numbers yet — wait STABLE then FEEL LINES. Equalized ≠ charge — DO NOT RECOVER. FEEL LINES FIRST after STABLE. Next ticket re-prove ZERO. Parts LEFT.";
+      st.textContent = base + " — STABLE in " + left + "s. No numbers yet — wait STABLE then FEEL LINES. Both hot or both cold = STOP — do not add gas. Equalized ≠ charge — DO NOT RECOVER. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#ffffff";
       st.style.fontWeight = "bold";
       st.style.background = "#b45309";
