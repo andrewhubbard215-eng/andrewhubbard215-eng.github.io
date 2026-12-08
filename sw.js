@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1569: Manifold + Meter schools on hub. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1569";
+/* HVAC Allstars — offline cache (v1570: STABLE Prove OPEN reminds meter before hose. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1570";
 const CORE = [
 "./",
 "./index.html",
