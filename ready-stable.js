@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v24: 18px status + clearer both-must-hold + next-ticket re-prove ZERO. Vocational only. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v25: clearer FEEL LINES banner (warm/cool/STOP) + 18px status + clearer both-must-hold + next-ticket re-prove ZERO. Vocational only. */
 
 
 (function () {
@@ -45,7 +45,7 @@
       ban.id = "feel-lines-banner";
       ban.setAttribute("role", "status");
       ban.style.cssText = "display:none;margin:8px 0;padding:14px 16px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:20px;line-height:1.3;border:4px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
-      ban.textContent = "FEEL LINES FIRST — liquid warm / suction cool or sweating. Both hot or both cold = STOP (bad). THEN SH/SC only. Equalized ≠ charge — do not add or recover. Parts LEFT. Next ticket re-prove ZERO.";
+      ban.textContent = "FEEL LINES FIRST — liquid line warm to touch. Suction line cool or sweating. Both hot or both cold = STOP. Do not trust numbers until you feel them. Then SH/SC. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT. Next ticket re-prove ZERO.";
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st.nextSibling);
       else root.insertBefore(ban, root.firstChild);
@@ -55,9 +55,9 @@
 
   function tick() {
     var st = document.getElementById("sb-status");
-    var ban = ensureFeelBanner();
+    if (!st) return;
     var loto = ensureLotoBanner();
-    if (!st || !document.getElementById("sandbox-root")) return;
+    var ban = ensureFeelBanner();
     if (!isRunning()) {
       startAt = 0;
       if (ban) ban.style.display = "none";
