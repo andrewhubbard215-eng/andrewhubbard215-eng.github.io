@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1568: Manifold + Meter schools on hub. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1568";
+/* HVAC Allstars — offline cache (v1569: Manifold + Meter schools on hub. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1569";
 const CORE = [
 "./",
 "./index.html",

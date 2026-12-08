@@ -88,7 +88,7 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool). Both hot or both cold = STOP — do not add gas. Then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Next ticket re-prove ZERO. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool). Both hot or both cold = STOP — do not add gas. Then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN. Door sticker is law — never invent OEM codes. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
