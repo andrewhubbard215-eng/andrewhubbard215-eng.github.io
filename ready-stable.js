@@ -63,7 +63,7 @@
       if (loto) loto.style.display = "block";
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s until BOTH solid green 0.0 (do not seat early — both must hold). Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Next ticket different fault — re-prove ZERO. Parts LEFT rail only.";
+        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s (do not release early) until BOTH solid green 0.0. Banner green = proven. Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Next ticket different fault — re-prove ZERO. Parts LEFT rail only.";
         st.style.color = "#ffffff";
         st.style.fontWeight = "bold";
         st.style.background = "#1e3a8a";
