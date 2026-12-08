@@ -178,7 +178,7 @@
     else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
     if (holds.high) parts.push("HIGH proven");
     else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
-    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until solid green 0.0 proven on BOTH (do not release early)";
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must hold.";
     if (chip) chip.textContent = msg;
     if (st) st.textContent = msg;
   }
