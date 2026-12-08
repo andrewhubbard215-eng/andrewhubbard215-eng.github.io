@@ -1,5 +1,5 @@
 /* HVAC Allstars — offline cache (v1562: no-cool prove sheet drill (call→240→R-C→Y→HPC→LPC→float→coil→T1). Vocational only. Parts LEFT. No combat. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1562";
+const VER = "lt-allstars-v1563";
 const CORE = [
 "./",
 "./index.html",

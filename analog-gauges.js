@@ -196,6 +196,15 @@
   }
   function prove(side) {
     holds[side] = 1;
+    if (holds.low && holds.high) {
+      var ban = document.getElementById("loto-banner");
+      if (ban) {
+        ban.textContent = "LOTO + ZERO PROVEN — Breaker locked. Seat 4 LEFT only then Start. Equalized ≠ charge. Do not recover.";
+        ban.style.background = "#166534";
+        ban.style.color = "#ecfdf5";
+        ban.style.borderColor = "#22c55e";
+      }
+    }
     progress[side] = 0;
     var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
     if (cv) { 
