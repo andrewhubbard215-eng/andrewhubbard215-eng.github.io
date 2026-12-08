@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1558: clearer FEEL LINES banner after STABLE (liquid warm / suction cool or STOP if both same). Forced HOLD status for gloves. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1558";
+/* HVAC Allstars — offline cache (v1559: clearer FEEL LINES banner after STABLE (liquid warm / suction cool or STOP if both same). Forced HOLD status for gloves. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1559";
 const CORE = [
 "./",
 "./index.html",
