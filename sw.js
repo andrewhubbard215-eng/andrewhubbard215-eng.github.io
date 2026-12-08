@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1565: seat locked until both dials proven ZERO / LOTO banner green. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1565";
+/* HVAC Allstars — offline cache (v1566: STOP cue — both hot/cold = do not add gas. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1566";
 const CORE = [
 "./",
 "./index.html",
@@ -22,7 +22,7 @@ const CORE = [
 "./no-cool-prove-sheet.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",
-"./shop-floor-copy.js?v=89",
+"./shop-floor-copy.js?v=90",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
