@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1567: STABLE status adds both hot/cold = STOP — do not add gas. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1567";
+/* HVAC Allstars — offline cache (v1568: Manifold + Meter schools on hub. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1568";
 const CORE = [
 "./",
 "./index.html",
