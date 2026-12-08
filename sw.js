@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1564: seat locked until both dials proven ZERO / LOTO banner green. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1564";
+/* HVAC Allstars — offline cache (v1565: seat locked until both dials proven ZERO / LOTO banner green. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1565";
 const CORE = [
 "./",
 "./index.html",
