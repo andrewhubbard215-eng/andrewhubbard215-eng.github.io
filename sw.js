@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1561: version strip clarify HOLD ~1s must hold solid. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1561";
+/* HVAC Allstars — offline cache (v1562: no-cool prove sheet drill (call→240→R-C→Y→HPC→LPC→float→coil→T1). Vocational only. Parts LEFT. No combat. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1562";
 const CORE = [
 "./",
 "./index.html",
@@ -19,6 +19,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=25",
+"./no-cool-prove-sheet.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=89",

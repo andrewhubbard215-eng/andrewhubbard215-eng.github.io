@@ -1,0 +1,74 @@
+/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float → coil → T1 → compressor. Door sticker is law. */
+(function () {
+  "use strict";
+  var STEPS = [
+    { ask: "Customer says no cool. First prove before any panel?", good: "Confirm the call on the stat and outdoor 240 V at the disconnect. No call or no 240 = stop.", bad: "Open the unit and start swapping capacitors.", why: "No call or dead 240 wastes the whole path. Prove power and demand first." },
+    { ask: "240 is there. Disconnect is on. Next?", good: "Meter R–C at the outdoor board or contactor coil. 24 V means the call reached the unit.", bad: "Jump Y to R and force it on.", why: "Forcing the call hides an open thermostat or broken wire. Prove the 24 V call arrived." },
+    { ask: "R–C is 24 V. Contactor not pulled. Next probe?", good: "Meter Y to C. 24 V on Y means the call is asking for cool. Then walk the safety string.", bad: "Replace the contactor coil now.", why: "Coil may be fine. The open is often HPC, LPC, float, or a wire before the coil." },
+    { ask: "Y has 24 V. Where does the call die?", good: "Walk HPC → LPC → float → coil. First 0 V after a live node is the open. Do not jump any safety.", bad: "Jump every safety to get it running.", why: "Jumping a safety hides the real open and can damage the compressor. Meter the path." },
+    { ask: "Call is made all the way to the contactor. Still no cool. Last electrical?", good: "Meter T1 to compressor common and run. 0 V on a terminal means the contactor or wire is open. Then the compressor itself.", bad: "Condemn the compressor without metering T1–T2.", why: "Dead contactor or open wire looks exactly like a dead compressor until you meter the terminals." }
+  ];
+  var i = 0, score = 0, tried = 0, whyMsg = "";
+
+  function mount() {
+    var root = document.getElementById("electrical-root") || document.getElementById("screen-electrical");
+    if (!root || document.getElementById("no-cool-prove-btn")) return;
+    var btn = document.createElement("button");
+    btn.id = "no-cool-prove-btn";
+    btn.className = "btn";
+    btn.textContent = "No-Cool Prove Sheet";
+    btn.style.margin = "8px";
+    btn.onclick = openSheet;
+    var modes = root.querySelector(".el-modes, .modes, header") || root;
+    modes.appendChild(btn);
+  }
+
+  function openSheet() {
+    var old = document.getElementById("no-cool-prove-wrap");
+    if (old) old.remove();
+    i = 0; score = 0; tried = 0; whyMsg = "";
+    var wrap = document.createElement("div");
+    wrap.id = "no-cool-prove-wrap";
+    wrap.className = "el-locker-wrap";
+    wrap.style.cssText = "position:fixed;inset:0;background:#0f172a;color:#fff;z-index:9000;padding:16px;overflow:auto;";
+    document.body.appendChild(wrap);
+    draw(wrap);
+  }
+
+  function draw(wrap) {
+    var step = STEPS[i];
+    if (!step) {
+      wrap.innerHTML = "<header class='sb-toolbar'><strong>No-Cool Prove Path complete</strong></header><p>Score " + score + "/" + tried + ". A first-year tech follows the meter, never the jump.</p><button class='btn' id='nc-close'>Close</button>";
+      wrap.querySelector("#nc-close").onclick = function () { wrap.remove(); };
+      return;
+    }
+    wrap.innerHTML =
+      "<header class='sb-toolbar'><strong>No-Cool Prove Path</strong><span class='muted'> call → 240 → disconnect → R–C → Y → HPC → LPC → float → coil → T1 → compressor</span><button class='btn' id='nc-close' style='margin-left:auto'>Close</button></header>" +
+      "<p class='eyebrow'>" + (i + 1) + " of " + STEPS.length + "</p>" +
+      "<p>" + step.ask + "</p>" +
+      "<div class='el-locker-opts'>" +
+      "<button class='btn' data-ok='1'>" + step.good + "</button>" +
+      "<button class='btn' data-ok='0'>" + step.bad + "</button>" +
+      "</div>" +
+      "<p class='hub-chip' style='margin-top:12px'>" + (whyMsg || "Meter the path. Never jump a safety.") + "</p>" +
+      "<p class='muted'>Score " + score + "/" + tried + "</p>";
+    wrap.querySelector("#nc-close").onclick = function () { wrap.remove(); };
+    wrap.querySelectorAll("[data-ok]").forEach(function (b) {
+      b.onclick = function () {
+        tried++;
+        var ok = b.getAttribute("data-ok") === "1";
+        if (ok) score++;
+        whyMsg = ok ? "RIGHT — " + step.good : "WRONG — " + step.why + " Right path: " + step.good;
+        i++;
+        draw(wrap);
+      };
+    });
+  }
+
+  var n = 0;
+  var t = setInterval(function () {
+    mount();
+    if (++n > 30) clearInterval(t);
+  }, 400);
+  document.addEventListener("DOMContentLoaded", mount);
+})();
