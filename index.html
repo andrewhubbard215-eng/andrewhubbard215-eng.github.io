@@ -30,21 +30,10 @@
         <p class="eyebrow"><span class="lincoln-only">Lincoln Tech - HVAC</span><span class="store-only">Vocational HVAC trainer</span></p>
         <h1>HVAC <span class="lt-red">Allstars</span></h1>
         <p class="lede">Clock In — shop floor.<br>FIRST YEAR LOCK (do not skip):<br>1. LOTO first (locks power — no tools until locked. Breaker OFF, lock on, tag on)<br>2. METER outdoor 24V R-C / Y BEFORE any hose<br>3. Hoses COMPLETELY OFF ports<br>4. HOLD each dial FULL green bar ~1s until BOTH read solid green 0.0 (proven ZERO — do not seat early, both must hold)<br>5. Seat LEFT only (drag from LEFT rail)<br>6. EQUALIZED standing ≠ charge — DO NOT RECOVER. Seat 4 LEFT, Start, wait 2 min until STABLE (no SH/SC until steady) then FEEL LINES FIRST (liq warm / suc cool/sweating) before any SH/SC numbers.<br>Prove ZERO every hook-up. Hold full green 0.0 before seat LEFT. Next ticket = different fault — re-prove ZERO. No-cool: prove OPEN (0 V or OL) on meter before touch or replace. Never jump a safety. Pressure-switch: hose/trap/vent → 24V → vacuum vs rating → switch LAST.</p>
-        <button class="btn primary btn-clock-hero" id="btn-start" type="button">Clock In</button>
+        <button class="btn primary btn-clock" id="btn-clock-in" type="button">Clock In</button>
       </div>
     </section>
-    <section id="screen-hub" class="screen"><div id="hub-root">
-      <div class="hub-cards" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px;justify-content:center;">
-        <div class="mode-card" data-mode="sandbox" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">System Sandbox<br><small>Pressures / Faults</small></div>
-        <div class="mode-card" data-mode="manifold" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Manifold School<br><small>Gauges guided</small></div>
-        <div class="mode-card" data-mode="voltmeter" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Meter School<br><small>24V / 240V</small></div>
-        <div class="mode-card" data-mode="electrical" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Electrical Ladder<br><small>Lugs / Callback</small></div>
-        <div class="mode-card" data-mode="service" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Service Calls<br><small>No-cool tickets</small></div>
-        <div class="mode-card" data-mode="exam" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">All-Star Exam<br><small>EPA / Charge</small></div>
-        <div class="mode-card" data-mode="minisplit" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">Mini-Split<br><small>Ductless</small></div>
-        <div class="mode-card" data-mode="saturday" style="padding:16px;background:#222;border:1px solid #555;border-radius:8px;min-width:140px;text-align:center;cursor:pointer;">No-Cool Sheet<br><small>Saturday callback</small></div>
-      </div>
-    </div></section>
+    <section id="screen-hub" class="screen"></section>
     <section id="screen-sandbox" class="screen"><div id="sandbox-root"></div></section>
     <section id="screen-electrical" class="screen"><div id="electrical-root"></div></section>
     <section id="screen-exam" class="screen"><div id="exam-root"></div></section>
@@ -69,7 +58,7 @@
     <section id="screen-epa608" class="screen"><div id="epa608-root"></div></section>
     <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
   </div>
-  <p class="version-strip">HVAC Allstars - v3.5.1296 · LOTO first. HOLD both dials FULL green bar ~1s until solid 0.0 before seat LEFT. After STABLE: FEEL LINES (liq warm/suc cool) before SH/SC. Parts LEFT. EQUALIZED ≠ charge — DO NOT RECOVER. Prove OPEN. Replace that part only. Do not shotgun. Every new ticket: re-prove ZERO both dials full green 0.0 before seat LEFT. No combat. Tech: LOTO → prove ZERO both dials full green 0.0 → seat LEFT only.</p>
+  <p class="version-strip">HVAC Allstars - v3.5.1297 · LOTO first. HOLD both dials FULL green bar ~1s until solid 0.0 before seat LEFT. After STABLE: FEEL LINES (liq warm/suc cool) before SH/SC. Parts LEFT. EQUALIZED ≠ charge — DO NOT RECOVER. Prove OPEN. Replace that part only. Do not shotgun. Every new ticket: re-prove ZERO both dials full green 0.0 before seat LEFT. No combat. Tech: LOTO → prove ZERO both dials full green 0.0 → seat LEFT only.</p>
   <script src="analog-gauges.js?v=14"></script>
   <script src="service.js"></script>
   <script src="route-ticket-gauges.js"></script>
@@ -81,14 +70,14 @@
   <script src="sandbox-fp.js"></script>
   <script src="sandbox-eq.js?v=2"></script>
   <script src="shop-floor-copy.js?v=89"></script>
-  <script src="ready-stable.js?v=24"></script>
+  <script src="ready-stable.js?v=25"></script>
   <script src="clock-in-fix.js"></script>
   <script src="clock-fix.js"></script>
   <script src="sandbox-seat-nudge.js?v=1"></script>
   <script src="voltmeter-school.js"></script>
   <script>
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('sw.js?v=1557');
+      navigator.serviceWorker.register('sw.js?v=1558');
     }
   </script>
 </body>
