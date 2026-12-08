@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1562: no-cool prove sheet drill (call→240→R-C→Y→HPC→LPC→float→coil→T1). Vocational only. Parts LEFT. No combat. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1563";
+/* HVAC Allstars — offline cache (v1564: seat locked until both dials proven ZERO / LOTO banner green. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1564";
 const CORE = [
 "./",
 "./index.html",
@@ -23,7 +23,7 @@ const CORE = [
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=89",
-"./sandbox-seat-nudge.js?v=1",
+"./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
 ];

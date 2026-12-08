@@ -169,8 +169,10 @@
     if (holds.low && holds.high) {
       if (chip) chip.textContent = "BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover.";
       if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then SH/SC.";
+      window.LTBothZeroProven = true;
       return;
     }
+    window.LTBothZeroProven = false;
     var parts = [];
     if (holds.low) parts.push("LOW proven");
     else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
@@ -204,6 +206,7 @@
         ban.style.color = "#ecfdf5";
         ban.style.borderColor = "#22c55e";
       }
+      window.LTBothZeroProven = true;
     }
     progress[side] = 0;
     var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");

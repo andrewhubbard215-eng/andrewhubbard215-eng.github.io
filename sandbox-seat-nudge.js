@@ -78,6 +78,15 @@
       runStartedAt = 0;
       return;
     }
+    if (!window.LTBothZeroProven) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      var st = document.getElementById("sb-status");
+      if (st) st.textContent = "LOTO + PROVE ZERO first. HOLD both dials FULL green bar ~1s until solid green 0.0 on BOTH. Banner turns green. Then seat LEFT. No tools until locked.";
+      var ban = document.getElementById("loto-banner");
+      if (ban) ban.style.animation = "hold-pulse 0.4s 3";
+      return;
+    }
     var need = ["compressor", "condenser", "metering", "evaporator"].filter(function(id){ return !isSeated(id); });
     if (!need.length) {
       runStartedAt = Date.now();
@@ -93,5 +102,15 @@
     });
     var st = document.getElementById("sb-status");
     if (st) st.textContent = "Don't jump the compressor. Tap LEFT rail: " + need.join(" · ") + ".";
+  }, true);
+
+  // Block seating until both dials proven ZERO
+  document.addEventListener("click", function(ev){
+    var seatBtn = ev.target.closest && ev.target.closest(".sb-seat, [data-part], #sb-seats button");
+    if (!seatBtn || window.LTBothZeroProven) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    var st = document.getElementById("sb-status");
+    if (st) st.textContent = "PROVE ZERO both dials FULL green ~1s first (banner green). LOTO locked. Then seat LEFT only. Equalized ≠ charge.";
   }, true);
 })();
