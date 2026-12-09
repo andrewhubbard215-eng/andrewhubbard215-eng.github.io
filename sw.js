@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1577: Board-code drill — door sticker is law. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1577";
+/* HVAC Allstars — offline cache (v1578: Feel-lines reminder. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1578";
 const CORE = [
 "./",
 "./index.html",
