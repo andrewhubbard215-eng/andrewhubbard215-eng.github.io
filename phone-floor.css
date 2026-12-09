@@ -1,1 +1,106 @@
-/* full content will be inserted */
+.mode-card-hero{padding: 16px 20px;gap: 14px;}
+.mode-card-hero h3,
+.mode-card-hero p{margin: 0;}
+@media (max-width: 900px){.hub-ai-dock, #hub-ai, .hub-chat, [data-hub-dock]{position: fixed;right: 8px;bottom: 8px;left: auto;width: min(280px, 46vw);max-height: 28vh;z-index: 8;}
+body.lab-open .hub-ai-dock,
+body.lab-open #hub-ai,
+body.lab-open .ask-hub{transform: scale(0.82);transform-origin: bottom right;opacity: 0.85;}
+#sandbox-root, #electrical-root, #quiz-root{padding-bottom: 8px;}
+.sb-layout{display: grid !important;grid-template-columns: 96px minmax(0, 1fr) !important;grid-template-rows: minmax(0, 1fr) !important;height: 100%;max-height: 100dvh;}
+.sb-palette, .parts-tray, .sb-tray, [data-parts-tray]{grid-column: 1 !important;grid-row: 1 !important;width: 96px;max-width: 96px;overflow-y: auto;-webkit-overflow-scrolling: touch;order: 0 !important;position: relative !important;transform: none !important;border-right: 1px solid rgba(42, 54, 68, 0.9);border-top: none !important;}
+.sb-main{grid-column: 2 !important;grid-row: 1 !important;order: 0 !important;min-height: 0;min-width: 0;}
+.sb-gauges{order: unset !important;max-height: 32vh;border-left: none !important;border-top: none !important;}
+.dx-diamond, .sb-diamond, [data-dx-diamond], .sb-stage-wrap{min-height: 0;max-height: 36vh;width: 100%;}
+.el-ladder, .ladder, #ladder{font-size: 13px;line-height: 1.25;overflow: auto;max-height: 70vh;}
+#screen-hub.screen.active{overflow-y: auto;-webkit-overflow-scrolling: touch;}
+#hub-options, .hub-nav{padding-bottom: 64px;}
+.hub-nav .mode-card{min-height: 48px;}
+.hub-nav .mode-card:last-child{margin-bottom: 12px;}}
+@media (max-width: 480px){#sandbox-root #sb-faults{position: relative !important;z-index: 6 !important;order: 1 !important;flex: 0 0 auto !important;max-height: none !important;min-height: 44px !important;overflow-x: auto !important;overflow-y: visible !important;white-space: nowrap !important;flex-wrap: nowrap !important;display: flex !important;pointer-events: auto;background: rgba(11, 18, 32, 0.98);margin: 0 !important;width: 100% !important;max-width: 100% !important;-webkit-overflow-scrolling: touch;}
+#sandbox-root #sb-faults .btn{display: inline-flex;align-items: center;flex: 0 0 auto !important;margin: 2px 3px;font-size: 11px;padding: 7px 9px;min-height: 40px;white-space: nowrap;}
+#sandbox-root #sb-canvas,
+#sandbox-root #sb-canvas-wrap{position: relative !important;z-index: 1 !important;order: 3 !important;min-height: 0 !important;max-height: 36vh !important;height: 36vh !important;flex: 0 0 auto !important;}
+#sandbox-root .sb-gauges{position: relative !important;z-index: 3 !important;max-height: 32vh !important;min-height: 0 !important;overflow-x: auto;}
+body.lab-open .hub-ai-fab,
+body.lab-open #hub-ai-fab,
+body.lab-open .ask-hub,
+body.lab-open [data-hub-fab],
+body.lab-open .hub-ai-dock,
+body.lab-open #hub-ai,
+body.lab-open .hub-chat,
+body.lab-open .hub-ai-panel,
+body.lab-open [data-hub-dock],
+#screen-sandbox.active ~ .hub-ai-dock,
+#app:has(#screen-sandbox.active) .hub-ai-dock,
+#app:has(#screen-sandbox.active) #hub-ai,
+.mode-card-hero{padding: 16px 20px;gap: 14px;}
+.mode-card-hero h3,
+.mode-card-hero p{margin: 0;}
+@media (max-width: 900px){.hub-ai-dock, #hub-ai, .hub-chat, [data-hub-dock]{position: fixed;right: 8px;bottom: 8px;left: auto;width: min(280px, 46vw);max-height: 28vh;z-index: 8;}
+body.lab-open .hub-ai-dock,
+body.lab-open #hub-ai,
+body.lab-open .ask-hub{transform: scale(0.82);transform-origin: bottom right;opacity: 0.85;}
+#sandbox-root, #electrical-root, #quiz-root{padding-bottom: 8px;}
+.sb-layout{display: grid !important;grid-template-columns: 96px minmax(0, 1fr) !important;grid-template-rows: minmax(0, 1fr) !important;height: 100%;max-height: 100dvh;}
+.sb-palette, .parts-tray, .sb-tray, [data-parts-tray]{grid-column: 1 !important;grid-row: 1 !important;width: 96px;max-width: 96px;overflow-y: auto;-webkit-overflow-scrolling: touch;order: 0 !important;position: relative !important;transform: none !important;border-right: 1px solid rgba(42, 54, 68, 0.9);border-top: none !important;}
+.sb-main{grid-column: 2 !important;grid-row: 1 !important;order: 0 !important;min-height: 0;min-width: 0;}
+.sb-gauges{order: unset !important;max-height: 32vh;border-left: none !important;border-top: none !important;}
+.dx-diamond, .sb-diamond, [data-dx-diamond], .sb-stage-wrap{min-height: 0;max-height: 36vh;width: 100%;}
+.el-ladder, .ladder, #ladder{font-size: 13px;line-height: 1.25;overflow: auto;max-height: 70vh;}
+#screen-hub.screen.active{overflow-y: auto;-webkit-overflow-scrolling: touch;}
+#hub-options, .hub-nav{padding-bottom: 64px;}
+.hub-nav .mode-card{min-height: 48px;}
+.hub-nav .mode-card:last-child{margin-bottom: 12px;}}
+@media (max-width: 480px){#sandbox-root #sb-faults{position: relative !important;z-index: 6 !important;order: 1 !important;flex: 0 0 auto !important;max-height: none !important;min-height: 44px !important;overflow-x: auto !important;overflow-y: visible !important;white-space: nowrap !important;flex-wrap: nowrap !important;display: flex !important;pointer-events: auto;background: rgba(11, 18, 32, 0.98);margin: 0 !important;width: 100% !important;max-width: 100% !important;-webkit-overflow-scrolling: touch;}
+#sandbox-root #sb-faults .btn{display: inline-flex;align-items: center;flex: 0 0 auto !important;margin: 2px 3px;font-size: 11px;padding: 7px 9px;min-height: 40px;white-space: nowrap;}
+#sandbox-root #sb-canvas,
+#sandbox-root #sb-canvas-wrap{position: relative !important;z-index: 1 !important;order: 3 !important;min-height: 0 !important;max-height: 36vh !important;height: 36vh !important;flex: 0 0 auto !important;}
+#sandbox-root .sb-gauges{position: relative !important;z-index: 3 !important;max-height: 32vh !important;min-height: 0 !important;overflow-x: auto;}
+#sb-analog canvas { width: 96px !important; height: 96px !important; }}
+@media (max-width: 900px) {
+  #sandbox-root #sb-canvas-wrap,
+  #sandbox-root #sb-canvas {
+    max-height: none !important;
+    height: auto !important;
+    min-height: 52vh !important;
+    flex: 1 1 auto !important;
+  }
+  #sandbox-root #sb-seats { min-height: 52vh !important; }
+  .el-ladder, .ladder, #ladder, .el-ladder-wrap {
+    font-size: 15px !important;
+    line-height: 1.35 !important;
+    max-height: 72vh !important;
+  }
+  body.lab-open .hub-ai-dock,
+  body.lab-open #hub-ai,
+  body.lab-open .ask-hub,
+  #screen-sandbox.active ~ #hub-ai,
+  .screen.active .hub-ai-dock {
+    display: none !important;
+  }
+}
+
+/* Phone first-year lock tightness — status strip less crowded (v1323) */
+@media (max-width: 480px) {
+  .version-strip {
+    font-size: 7px;
+    left: 2px;
+    right: 2px;
+    bottom: 2px;
+    max-height: 56px;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: normal;
+    line-height: 1.1;
+    padding: 3px 6px;
+    background: rgba(10, 14, 20, 0.88);
+    border-radius: 6px;
+    z-index: 20;
+    pointer-events: auto;
+  }
+  #app .screen.active,
+  #sandbox-root,
+  #electrical-root {
+    padding-bottom: 64px !important;
+  }
+}

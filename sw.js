@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1582: shop floor .btn min-height 48px. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1582";
+/* HVAC Allstars — offline cache (v1583: shop floor .btn min-height 48px. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1583";
 const CORE = [
 "./",
 "./index.html",
@@ -11,7 +11,7 @@ const CORE = [
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
-"./phone-floor.css?v=59",
+"./phone-floor.css?v=60",
 "./phone-sandbox-fit.css?v=12",
 "./phone-p0.css?v=17",
 "./phone-rail.css?v=10",
