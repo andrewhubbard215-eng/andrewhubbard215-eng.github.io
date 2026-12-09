@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v28: STABLE reminds replace that part only — do not shotgun. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v29: stronger FEEL LINES banner (22px / 5px border). */
 
 (function () {
   if (window.__ltReadyStable) return;
@@ -43,7 +43,7 @@
       ban = document.createElement("div");
       ban.id = "feel-lines-banner";
       ban.setAttribute("role", "status");
-      ban.style.cssText = "display:none;margin:8px 0;padding:14px 16px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:20px;line-height:1.3;border:4px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
+      ban.style.cssText = "display:none;margin:8px 0;padding:16px 18px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:22px;line-height:1.3;border:5px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
       ban.textContent = "FEEL LINES FIRST — liquid line warm to touch. Suction line cool or sweating. Both hot or both cold = STOP. Do not trust numbers until you feel them. Then SH/SC. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT. Next ticket re-prove ZERO.";
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st.nextSibling);
@@ -102,16 +102,15 @@
       st.textContent = base + " — STABLE in " + left + "s. No numbers yet — wait STABLE then FEEL LINES. Both hot or both cold = STOP — do not add gas. Equalized ≠ charge — DO NOT RECOVER. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#ffffff";
       st.style.fontWeight = "bold";
-      st.style.background = "#b45309";
+      st.style.background = "#1e3a8a";
       st.style.border = "4px solid #fbbf24";
-      st.style.padding = "12px 14px";
+      st.style.padding = "10px 12px";
       st.style.fontSize = "18px";
-      st.style.lineHeight = "1.25";
       st.style.textShadow = "0 1px 2px #000";
       if (ban) ban.style.display = "none";
     }
   }
 
-  setInterval(tick, 1000);
-  tick();
+  setInterval(tick, 250);
+  document.addEventListener("DOMContentLoaded", tick);
 })();
