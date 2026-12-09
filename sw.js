@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1579: stronger FEEL LINES banner. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1579";
+/* HVAC Allstars — offline cache (v1580: stronger TOUCH LINES reminder. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1580";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=29",
+"./ready-stable.js?v=30",
 "./no-cool-prove-sheet.js?v=1",
 "./board-codes-drill.js?v=1",
 "./service.js?v=1",
