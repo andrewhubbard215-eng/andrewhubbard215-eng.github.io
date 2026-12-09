@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1586: fault buttons min 48px touch. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1586";
+/* HVAC Allstars — offline cache (v1587: clearer STABLE timer banner (20px). Parts LEFT. No combat. */
+const VER = "lt-allstars-v1587";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=30",
+"./ready-stable.js?v=31",
 "./no-cool-prove-sheet.js?v=2",
 "./board-codes-drill.js?v=2",
 "./service.js?v=1",
