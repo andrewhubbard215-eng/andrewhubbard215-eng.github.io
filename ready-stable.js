@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v29: stronger FEEL LINES banner (22px / 5px border). */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v30: touch-lines reminder stronger in banner. */
 
 (function () {
   if (window.__ltReadyStable) return;
@@ -44,7 +44,7 @@
       ban.id = "feel-lines-banner";
       ban.setAttribute("role", "status");
       ban.style.cssText = "display:none;margin:8px 0;padding:16px 18px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:22px;line-height:1.3;border:5px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
-      ban.textContent = "FEEL LINES FIRST — liquid line warm to touch. Suction line cool or sweating. Both hot or both cold = STOP. Do not trust numbers until you feel them. Then SH/SC. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT. Next ticket re-prove ZERO.";
+      ban.textContent = "FEEL LINES FIRST — TOUCH the lines. Liquid warm. Suction cool or sweating. Both hot or both cold = STOP. Numbers only after you feel them. Then SH/SC. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT. Next ticket re-prove ZERO.";
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st.nextSibling);
       else root.insertBefore(ban, root.firstChild);
@@ -88,7 +88,7 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — FEEL LINES FIRST (liq warm / suc cool). Both hot or both cold = STOP — do not add gas. Then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN (meter before hose). Door sticker is law — never invent OEM codes. Replace that part only — do not shotgun. Next ticket re-prove ZERO. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST (TOUCH: liq warm / suc cool). Both hot or both cold = STOP — do not add gas. Then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN (meter before hose). Door sticker is law — never invent OEM codes. Replace that part only — do not shotgun. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
