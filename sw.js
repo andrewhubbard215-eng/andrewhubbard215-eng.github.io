@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1581: larger drill buttons (48px min). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1581";
+/* HVAC Allstars — offline cache (v1582: shop floor .btn min-height 48px. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1582";
 const CORE = [
 "./",
 "./index.html",
