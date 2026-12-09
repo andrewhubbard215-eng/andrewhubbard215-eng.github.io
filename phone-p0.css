@@ -24,8 +24,8 @@ body:has(#screen-hub.active){overflow: hidden !important;height: 100dvh !importa
 #sandbox-root .sb-palette [data-part]:not(.primary){display: flex !important;opacity: 1 !important;visibility: visible !important;}
 #sandbox-root .sb-main,
 #sandbox-root .sb-layout > .sb-main{grid-column: 2 !important;grid-row: 1 !important;order: 0 !important;display: flex !important;flex-direction: column !important;justify-content: flex-start !important;align-content: flex-start !important;min-height: 0 !important;max-height: 100dvh !important;height: 100% !important;overflow: hidden !important;gap: 0 !important;padding: 0 2px !important;margin: 0 !important;}
-#sandbox-root #sb-faults{flex: 0 0 auto !important;max-height: 32px !important;overflow-x: auto !important;overflow-y: hidden !important;flex-wrap: nowrap !important;white-space: nowrap !important;padding: 1px 0 !important;margin: 0 !important;order: 1 !important;}
-#sandbox-root #sb-faults .btn{font-size: 10px !important;padding: 3px 6px !important;min-height: 26px !important;}
+#sandbox-root #sb-faults{flex: 0 0 auto !important;max-height: 40px !important;overflow-x: auto !important;overflow-y: hidden !important;flex-wrap: nowrap !important;white-space: nowrap !important;padding: 1px 0 !important;margin: 0 !important;order: 1 !important;}
+#sandbox-root #sb-faults .btn{font-size: 11px !important;padding: 4px 6px !important;min-height: 36px !important;}
 #sandbox-root #sb-phone-tip,
 #sandbox-root #sb-left-strip{flex: 0 0 auto !important;max-height: 16px !important;overflow: hidden !important;white-space: nowrap !important;font-size: 10px !important;margin: 0 !important;order: 2 !important;}
 #sandbox-root #sb-canvas-wrap,
