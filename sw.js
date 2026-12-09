@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1584: Parts LEFT rail only reminder. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1584";
+/* HVAC Allstars — offline cache (v1585: stronger Parts LEFT ONLY reminder. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1585";
 const CORE = [
 "./",
 "./index.html",
