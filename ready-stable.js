@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v31: clearer STABLE timer banner (larger type). */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v32: both-hot STOP reminder on loop-open. Vocational only. */
 
 (function () {
   if (window.__ltReadyStable) return;
@@ -63,7 +63,7 @@
       if (loto) loto.style.display = "block";
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s (do not release early) until BOTH solid green 0.0. Banner green = proven. Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Next ticket different fault — re-prove ZERO. Parts LEFT rail only.";
+        st.textContent = "LOOP OPEN — PROVE ZERO: HOLD EACH dial FULL green bar ~1s (do not release early) until BOTH solid green 0.0. Banner green = proven. Then Seat 4 LEFT + Start. Equalized ≠ charge — DO NOT RECOVER. Next ticket different fault — re-prove ZERO. Both hot or both cold = STOP — do not add gas. Parts LEFT rail only.";
         st.style.color = "#ffffff";
         st.style.fontWeight = "bold";
         st.style.background = "#1e3a8a";
