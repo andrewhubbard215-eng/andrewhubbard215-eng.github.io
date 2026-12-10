@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1599: STOP rule leads FEEL LINES banner so techs cannot miss both-hot/cold. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1599";
+/* HVAC Allstars — offline cache (v1600: phone fault buttons min 56px height / 72px width for glove taps. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1600";
 const CORE = [
 "./",
 "./index.html",
@@ -11,7 +11,7 @@ const CORE = [
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
-"./phone-floor.css?v=60",
+"./phone-floor.css?v=61",
 "./phone-sandbox-fit.css?v=12",
 "./phone-p0.css?v=17",
 "./phone-rail.css?v=10",
