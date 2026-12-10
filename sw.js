@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1596: shop-floor buttons min 56px for gloves. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1596";
+/* HVAC Allstars — offline cache (v1597: no-cool prove sheet buttons min 56px for gloves. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1597";
 const CORE = [
 "./",
 "./index.html",
@@ -19,7 +19,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=34",
-"./no-cool-prove-sheet.js?v=4",
+"./no-cool-prove-sheet.js?v=5",
 "./board-codes-drill.js?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=1",
