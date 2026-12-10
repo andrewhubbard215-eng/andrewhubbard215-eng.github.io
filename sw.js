@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1590: fixed no-cool prove sheet quote crash. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1590";
+/* HVAC Allstars — offline cache (v1591: sync ready-stable v33 + no-cool-prove v4 so latest STOP + quote-fix load. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1591";
 const CORE = [
 "./",
 "./index.html",
@@ -19,7 +19,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=33",
-"./no-cool-prove-sheet.js?v=2",
+"./no-cool-prove-sheet.js?v=4",
 "./board-codes-drill.js?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=1",
