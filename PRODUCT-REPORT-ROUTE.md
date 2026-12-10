@@ -21,3 +21,11 @@ BROKE: ready-stable.js ?v=32 stale vs content v33; no-cool-prove-sheet.js ?v=3 s
 FIXED: Bumped ready-stable to v33, no-cool-prove to v4 in index + CORE; SW VER to lt-allstars-v1591; register to sw.js?v=1591; version-strip to 3.5.1331. sku.js branding-only. Vocational only. Parts LEFT. No combat.
 STILL OPEN: Full guided manifold path not verified. Meter school equip ground. Some dry labs.
 TOMORROW: Confirm Clock In + latest STOP/quote-fix load after hard refresh. Keep vocational only. No combat.
+
+DATE: 2026-12-10 playtest
+LIVE: v3.5.1338 / SW v1597
+PLAYED: Clock In PASS. Manifold School guided loads (hang→seat→hook text visible, pressures show). Meter School: direction bar BLACK→COM RED→VΩ at top, equip ground chip noted. Sandbox seats. No crash, no leftover boxes, layout fills PC. Service/HUB reachable.
+BROKE: SW register ?v=1596 lagged VER v1597.
+FIXED: Synced register to sw.js?v=1597, version-strip to 3.5.1338. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full end-to-end guided manifold (purge→start→wait→read→clamp→math) not timed. Meter land Equip ground chip vanish confirm. Next ticket fault change on service.
+TOMORROW: Finish full manifold sequence verification. Confirm meter probe R-C 24VAC. Keep vocational only. No combat.
