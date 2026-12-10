@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1591: sync ready-stable v33 + no-cool-prove v4 so latest STOP + quote-fix load. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1591";
+/* HVAC Allstars — offline cache (v1592: LOTO pulse banner + ready-stable v34 + no-cool-prove v4 so latest STOP + quote-fix load. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1592";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=33",
+"./ready-stable.js?v=34",
 "./no-cool-prove-sheet.js?v=4",
 "./board-codes-drill.js?v=2",
 "./service.js?v=1",
