@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1589: STOP reminder first on loop-open status. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1589";
+/* HVAC Allstars — offline cache (v1590: fixed no-cool prove sheet quote crash. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1590";
 const CORE = [
 "./",
 "./index.html",

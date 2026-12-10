@@ -47,8 +47,8 @@
       "<p class='eyebrow'>" + (i + 1) + " of " + STEPS.length + "</p>" +
       "<p>" + step.ask + "</p>" +
       "<div class='el-locker-opts'>" +
-      "<button class='btn' style="min-height:48px;padding:12px 16px;font-size:16px;" data-ok='1'>" + step.good + "</button>" +
-      "<button class='btn' style="min-height:48px;padding:12px 16px;font-size:16px;" data-ok='0'>" + step.bad + "</button>" +
+      "<button class='btn' style='min-height:48px;padding:12px 16px;font-size:16px;' data-ok='1'>" + step.good + "</button>" +
+      "<button class='btn' style='min-height:48px;padding:12px 16px;font-size:16px;' data-ok='0'>" + step.bad + "</button>" +
       "</div>" +
       "<p class='hub-chip' style='margin-top:12px'>" + (whyMsg || "Meter the path. Never jump a safety.") + "</p>" +
       "<p class='muted'>Score " + score + "/" + tried + "</p>";
