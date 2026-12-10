@@ -97,7 +97,7 @@ h3 { font-family: var(--display); font-size: 26px; font-weight: 400; }
   appearance: none; border: 1px solid var(--border);
   background: var(--surface-2); color: var(--fg);
   font-family: var(--font); font-weight: 600; font-size: 14px;
-  padding: 12px 20px; border-radius: 10px; cursor: pointer; min-height: 48px;
+  padding: 12px 20px; border-radius: 10px; cursor: pointer; min-height: 56px;
   transition: border-color 0.15s, background 0.15s, transform 0.1s;
 }
 .btn:hover { border-color: var(--accent); }
@@ -3204,7 +3204,7 @@ select:focus-visible {
 #screen-quiz .qa-next {
   display: flex;
   width: 100%;
-  min-height: 48px;
+  min-height: 56px;
   margin: 0;
   align-items: center;
   justify-content: center;

@@ -1,11 +1,11 @@
-/* HVAC Allstars — offline cache (v1595: tighter shop-floor status + RE-PROVE ZERO. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1595";
+/* HVAC Allstars — offline cache (v1596: shop-floor buttons min 56px for gloves. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1596";
 const CORE = [
 "./",
 "./index.html",
 "./icon-192.png",
 "./sku.js?v=17",
-"./style.css?v=152",
+"./style.css?v=153",
 "./svc-rail.css?v=1",
 "./sandbox-layout.css?v=45",
 "./sandbox-pc.css?v=12",
