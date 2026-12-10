@@ -34,3 +34,13 @@ position:relative !important; z-index:10 !important; background:rgba(11,18,32,0.
 @media (max-width:900px){
 #sandbox-root .sb-layout{grid-template-columns:84px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;}
 #sandbox-root #sb-canvas,#sb-canvas-wrap{max-height:22vh!important;height:22vh!important;flex:0 0 auto!important;min-height:0!important;}}
+
+@media (max-width:480px){
+  #sandbox-root #sb-faults .btn{
+    min-height:56px !important;
+    min-width:72px !important;
+    padding:10px 12px !important;
+    font-size:15px !important;
+    margin:3px !important;
+  }
+}

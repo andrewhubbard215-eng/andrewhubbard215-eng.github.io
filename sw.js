@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1593: RE-PROVE ZERO stronger + shop-floor-copy v92. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1593";
+/* HVAC Allstars — offline cache (v1594: RE-PROVE ZERO stronger + shop-floor-copy v92. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1594";
 const CORE = [
 "./",
 "./index.html",
@@ -7,7 +7,7 @@ const CORE = [
 "./sku.js?v=17",
 "./style.css?v=152",
 "./svc-rail.css?v=1",
-"./sandbox-layout.css?v=44",
+"./sandbox-layout.css?v=45",
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
