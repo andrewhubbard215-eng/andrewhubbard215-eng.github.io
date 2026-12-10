@@ -29,3 +29,10 @@ BROKE: SW register ?v=1596 lagged VER v1597.
 FIXED: Synced register to sw.js?v=1597, version-strip to 3.5.1338. Vocational only. Parts LEFT. No combat.
 STILL OPEN: Full end-to-end guided manifold (purge→start→wait→read→clamp→math) not timed. Meter land Equip ground chip vanish confirm. Next ticket fault change on service.
 TOMORROW: Finish full manifold sequence verification. Confirm meter probe R-C 24VAC. Keep vocational only. No combat.
+
+DATE: 2026-12-10 shop bot
+LIVE: v3.5.1339 / SW v1598
+PLAYED: Clock In PASS. Sandbox DX loads (parts LEFT, faults, HUB). No crash/blocker.
+FIXED: FEEL LINES banner now pulses (sb-pulse) so first-year techs cannot miss the touch-first rule after STABLE. Vocational playability only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold end-to-end timing. Meter Equip ground confirm.
+NEXT: Verify pulse on live after hard refresh. Keep vocational only. No combat.

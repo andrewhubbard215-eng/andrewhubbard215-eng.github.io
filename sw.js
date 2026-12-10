@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1597: no-cool prove sheet buttons min 56px for gloves. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1597";
+/* HVAC Allstars — offline cache (v1598: FEEL LINES banner pulses so glove techs cannot miss the touch-first rule. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1598";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=34",
+"./ready-stable.js?v=35",
 "./no-cool-prove-sheet.js?v=5",
 "./board-codes-drill.js?v=2",
 "./service.js?v=1",

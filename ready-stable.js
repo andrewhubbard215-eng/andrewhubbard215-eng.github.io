@@ -49,7 +49,7 @@
       ban = document.createElement("div");
       ban.id = "feel-lines-banner";
       ban.setAttribute("role", "status");
-      ban.style.cssText = "display:none;margin:8px 0;padding:16px 18px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:22px;line-height:1.3;border:5px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;";
+      ban.style.cssText = "display:none;margin:8px 0;padding:16px 18px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:22px;line-height:1.3;border:5px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;animation:sb-pulse 1.2s ease-in-out infinite;";
       ban.textContent = "FEEL LINES FIRST — TOUCH the lines. Liquid warm. Suction cool or sweating. Both hot or both cold = STOP. Numbers only after you feel them. Then SH/SC. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT. Next ticket re-prove ZERO.";
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st.nextSibling);
