@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1600: phone fault buttons min 56px height / 72px width for glove taps. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1600";
+/* HVAC Allstars — offline cache (v1601: LOTO banner clearer "NO TOOLS UNTIL LOCKED" for first-year. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1601";
 const CORE = [
 "./",
 "./index.html",

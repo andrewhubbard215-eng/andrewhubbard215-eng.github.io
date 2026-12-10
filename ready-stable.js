@@ -33,7 +33,7 @@
       ban.id = "loto-banner";
       ban.setAttribute("role", "status");
       ban.style.cssText = "display:none;margin:8px 0;padding:16px 18px;background:#7f1d1d;color:#fef2f2;font-weight:bold;font-size:22px;line-height:1.3;border:5px solid #f87171;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;animation:lotoPulse 1.6s ease-in-out infinite;";
-      ban.textContent = "LOTO FIRST — Breaker OFF · LOCK ON · TAG ON. Prove OPEN (0 V or OL) before any tool or part. NO TOOLS UNTIL LOCKED.";
+      ban.textContent = "LOTO FIRST — NO TOOLS UNTIL LOCKED. Breaker OFF · LOCK ON · TAG ON. Prove OPEN (0 V or OL) before any tool or part.";
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st);
       else root.insertBefore(ban, root.firstChild);
