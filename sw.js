@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1613: clearer RE-PROVE hold reminder (both must hold solid green).. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1613";
+/* HVAC Allstars — offline cache (v1614: tighter RE-PROVE — release early = start over. Both must hold solid green. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1614";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./ready-stable.js?v=36",
 "./no-cool-prove-sheet.js?v=5",
 "./board-codes-drill.js?v=2",
-  "./loto-lock.js?v=4",
+  "./loto-lock.js?v=5",
   "./furnace-soo-prove.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",
