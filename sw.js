@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1614: tighter RE-PROVE — release early = start over. Both must hold solid green. Pressure-switch: hose/trap/vent → 24V → vacuum vs rating → switch LAST. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1615";
+/* HVAC Allstars — offline cache (v1616: tighter RE-PROVE status (PS hose/trap/vent → 24V → vacuum vs rating → switch LAST). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1616";
 const CORE = [
 "./",
 "./index.html",
