@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1609: LOTO toggle for next ticket + better status. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1609";
+/* HVAC Allstars — offline cache (v1610: stronger LOTO guard on seat/start/parts until locked. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1610";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./ready-stable.js?v=36",
 "./no-cool-prove-sheet.js?v=5",
 "./board-codes-drill.js?v=2",
-  "./loto-lock.js?v=1",
+  "./loto-lock.js?v=2",
   "./furnace-soo-prove.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",

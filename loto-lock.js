@@ -49,7 +49,11 @@
     if (window.ltLotoLocked) return;
     var t = ev.target;
     if (!t || !t.closest) return;
-    var seat = t.closest(".sb-seat, [data-seat]");
+    var seat = t.closest(".sb-seat, [data-seat], #sb-run, #sb-seats button, .sb-toolbar button");
+    // also catch common part/start buttons in sandbox when not locked
+    if (!seat && t.closest("#sandbox-root") && t.tagName === "BUTTON" && /Seat|Start|COMP|COND|TXV|EVAP|Healthy|Leak/i.test(t.textContent || "")) {
+      seat = t;
+    }
     if (seat) {
       ev.preventDefault();
       ev.stopPropagation();
