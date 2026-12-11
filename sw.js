@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1611: LOTO buttons 64px + status bar. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1611";
+/* HVAC Allstars — offline cache (v1612: clearer RE-PROVE hold reminder. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1612";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./ready-stable.js?v=36",
 "./no-cool-prove-sheet.js?v=5",
 "./board-codes-drill.js?v=2",
-  "./loto-lock.js?v=3",
+  "./loto-lock.js?v=4",
   "./furnace-soo-prove.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",
