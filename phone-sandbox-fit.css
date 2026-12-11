@@ -1,9 +1,9 @@
-/* Phone sandbox fit — glove targets + gauge readability. v12: larger dials for HOLD full green 0.0 on small screens. */
+/* Phone sandbox fit — glove targets + gauge readability. v13: 56px min-height touch (gloves). */
 @media (max-width: 900px) {
   #sandbox-root .sb-palette button,
   #sandbox-root aside.sb-palette .btn,
   #sandbox-root [data-part] {
-    min-height: 48px !important;
+    min-height: 56px !important;
     min-width: 72px !important;
     font-size: 13px !important;
     padding: 8px 4px !important;
