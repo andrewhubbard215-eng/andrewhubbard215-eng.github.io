@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1607: version strip notes HVAC Jesus work clothes. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1607";
+/* HVAC Allstars — offline cache (v1608: LOTO persists + RE-PROVE ZERO button. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1608";
 const CORE = [
 "./",
 "./index.html",
