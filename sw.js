@@ -1,4 +1,4 @@
-/* HVAC Allstars — offline cache (v1604: version bump + phone glove targets 56px. Vocational only. Parts LEFT. No combat. */
+/* HVAC Allstars — offline cache (v1604: LOTO lock live. Vocational only. Parts LEFT. No combat. */
 const VER = "lt-allstars-v1604";
 const CORE = [
 "./",
@@ -12,7 +12,7 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=61",
-"./phone-sandbox-fit.css?v=13",
+"./phone-sandbox-fit.css?v=12",
 "./phone-p0.css?v=17",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
@@ -21,6 +21,7 @@ const CORE = [
 "./ready-stable.js?v=36",
 "./no-cool-prove-sheet.js?v=5",
 "./board-codes-drill.js?v=2",
+  "./loto-lock.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",
 "./shop-floor-copy.js?v=94",
@@ -37,5 +38,15 @@ self.addEventListener("activate", function (e) {
   }).then(function () { return self.clients.claim(); }));
 });
 self.addEventListener("fetch", function (e) {
-  e.respondWith(caches.match(e.request).then(function (r) { return r || fetch(e.request); }));
+  var url = new URL(e.request.url);
+  if (url.origin !== location.origin) return;
+  e.respondWith(caches.match(e.request).then(function (hit) {
+    return hit || fetch(e.request).then(function (res) {
+      if (res.ok && e.request.method === "GET") {
+        var copy = res.clone();
+        caches.open(VER).then(function (c) { c.put(e.request, copy); });
+      }
+      return res;
+    }).catch(function () { return caches.match("./index.html"); });
+  }));
 });
