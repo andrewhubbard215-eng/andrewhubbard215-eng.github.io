@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1603: version bump + feel-lines reminder live. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1603";
+/* HVAC Allstars — offline cache (v1604: version bump + phone glove targets 56px. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1604";
 const CORE = [
 "./",
 "./index.html",
@@ -12,7 +12,7 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=61",
-"./phone-sandbox-fit.css?v=12",
+"./phone-sandbox-fit.css?v=13",
 "./phone-p0.css?v=17",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
