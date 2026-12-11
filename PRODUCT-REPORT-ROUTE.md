@@ -36,3 +36,11 @@ PLAYED: Clock In PASS. Sandbox DX loads (parts LEFT, faults, HUB). No crash/bloc
 FIXED: FEEL LINES banner now pulses (sb-pulse) so first-year techs cannot miss the touch-first rule after STABLE. Vocational playability only. Parts LEFT. No combat.
 STILL OPEN: Full guided manifold end-to-end timing. Meter Equip ground confirm.
 NEXT: Verify pulse on live after hard refresh. Keep vocational only. No combat.
+
+DATE: 2026-12-11 playtest
+LIVE: v3.5.1351 / SW v1611
+PLAYED: Clock In PASS. Sandbox DX loads (parts LEFT, LOTO LOCK, RE-PROVE ZERO, HUB, gauges equalized 218/218, faults). No crash. Layout fills viewport. Service calls loads (Hook gauges / Next random ticket). Electrical has No-Cool Prove + Furnace SOO. No leftover drag boxes. PC layout ok.
+BROKE: None (no crash, no leftover box, directions visible, layout full, drops not blocked in test).
+FIXED: None this run.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
+TOMORROW: Complete full Manifold guided + Meter school path verification. Keep vocational only. Parts LEFT. No combat.
