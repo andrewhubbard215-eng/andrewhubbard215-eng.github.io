@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1616: tighter RE-PROVE status (PS hose/trap/vent → 24V → vacuum vs rating → switch LAST). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1616";
+/* HVAC Allstars — offline cache (v1617: tighter hold-both reminder on status (release early = start over. Both must hold). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1617";
 const CORE = [
 "./",
 "./index.html",
@@ -25,7 +25,7 @@ const CORE = [
   "./furnace-soo-prove.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=1",
-"./shop-floor-copy.js?v=94",
+"./shop-floor-copy.js?v=95",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
