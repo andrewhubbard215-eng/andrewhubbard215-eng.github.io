@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1608: LOTO persists + RE-PROVE ZERO button. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1608";
+/* HVAC Allstars — offline cache (v1609: LOTO toggle for next ticket + better status. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1609";
 const CORE = [
 "./",
 "./index.html",
