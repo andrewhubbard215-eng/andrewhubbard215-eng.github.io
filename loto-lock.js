@@ -1,4 +1,4 @@
-/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. */
+/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 64px for gloves. */
 (function () {
   "use strict";
   window.ltLotoLocked = sessionStorage.getItem("ltLoto") === "1";
@@ -15,7 +15,18 @@
       st.textContent = on
         ? "LOTO locked. Now prove ZERO (hold both dials full green 0.0), then seat LEFT."
         : "LOTO unlocked for next ticket. Tap LOCK LOTO first before tools or seat.";
+      st.style.display = "block";
     }
+  }
+  function ensureStatus() {
+    var st = document.getElementById("sb-status");
+    if (!st) {
+      st = document.createElement("div");
+      st.id = "sb-status";
+      st.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;z-index:9998;background:#1e293b;color:#fff;padding:12px 16px;border-radius:8px;font-size:16px;font-weight:bold;min-height:56px;box-shadow:0 -2px 12px rgba(0,0,0,.5);text-align:center;";
+      document.body.appendChild(st);
+    }
+    return st;
   }
   function addLotoBtn() {
     if (document.getElementById("lt-loto-btn")) return;
@@ -24,7 +35,7 @@
     btn.id = "lt-loto-btn";
     btn.type = "button";
     btn.textContent = window.ltLotoLocked ? "LOTO LOCKED" : "LOCK LOTO";
-    btn.style.cssText = "position:fixed;top:80px;right:12px;z-index:9999;background:" + (window.ltLotoLocked ? "#16a34a" : "#dc2626") + ";color:#fff;border:none;padding:12px 16px;font-size:16px;font-weight:bold;border-radius:8px;min-width:56px;min-height:56px;box-shadow:0 2px 8px rgba(0,0,0,.4);";
+    btn.style.cssText = "position:fixed;top:70px;right:8px;z-index:9999;background:" + (window.ltLotoLocked ? "#16a34a" : "#dc2626") + ";color:#fff;border:none;padding:14px 18px;font-size:18px;font-weight:bold;border-radius:10px;min-width:64px;min-height:64px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
     btn.onclick = function () { setLocked(!window.ltLotoLocked); };
     root.appendChild(btn);
     // RE-PROVE helper
@@ -33,43 +44,44 @@
       rp.id = "lt-reprove-btn";
       rp.type = "button";
       rp.textContent = "RE-PROVE ZERO";
-      rp.style.cssText = "position:fixed;top:150px;right:12px;z-index:9999;background:#1e40af;color:#fff;border:none;padding:10px 12px;font-size:14px;font-weight:bold;border-radius:8px;min-width:56px;min-height:56px;box-shadow:0 2px 8px rgba(0,0,0,.4);";
+      rp.style.cssText = "position:fixed;top:146px;right:8px;z-index:9999;background:#1e40af;color:#fff;border:none;padding:12px 14px;font-size:16px;font-weight:bold;border-radius:10px;min-width:64px;min-height:64px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
       rp.onclick = function () {
-        var st = document.getElementById("sb-status") || document.createElement("div");
-        st.id = st.id || "sb-status";
+        var st = ensureStatus();
         var msg = "RE-PROVE ZERO: HOLD both dials FULL green bar ~1s until BOTH solid green 0.0 before seat LEFT.";
         if (!window.ltLotoLocked) msg = "LOTO FIRST — lock power, then " + msg;
         st.textContent = msg;
-        if (!st.parentNode) document.body.appendChild(st);
+        st.style.display = "block";
       };
       root.appendChild(rp);
     }
+    ensureStatus();
   }
   function guardSeats(ev) {
     if (window.ltLotoLocked) return;
     var t = ev.target;
     if (!t || !t.closest) return;
     var seat = t.closest(".sb-seat, [data-seat], #sb-run, #sb-seats button, .sb-toolbar button");
-    // also catch common part/start buttons in sandbox when not locked
     if (!seat && t.closest("#sandbox-root") && t.tagName === "BUTTON" && /Seat|Start|COMP|COND|TXV|EVAP|Healthy|Leak/i.test(t.textContent || "")) {
       seat = t;
     }
     if (seat) {
       ev.preventDefault();
       ev.stopPropagation();
-      var st = document.getElementById("sb-status") || document.createElement("div");
-      st.id = st.id || "sb-status";
+      var st = ensureStatus();
       st.textContent = "LOTO FIRST — lock power before tools or seat. Tap LOCK LOTO.";
-      if (!st.parentNode) document.body.appendChild(st);
+      st.style.display = "block";
     }
   }
   function init() {
     addLotoBtn();
     document.addEventListener("click", guardSeats, true);
-    // initial status if locked
     if (window.ltLotoLocked) setLocked(true);
+    else {
+      var st = ensureStatus();
+      st.textContent = "LOTO unlocked. Tap LOCK LOTO first before any tools or seat.";
+    }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
-  setInterval(addLotoBtn, 2000); // re-add if SPA redraws
+  setInterval(addLotoBtn, 2000);
 })();
