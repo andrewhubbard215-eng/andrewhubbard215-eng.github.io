@@ -1,6 +1,6 @@
-v3.5.1255 / SW v1516
-Played live path: no crash expected. Sandbox real pressures, HUB tips live.
-Fix: EQUALIZED banner always mounts — create #sb-eq-chip if missing so standing match pressures show DO NOT RECOVER (was silent when element absent). Wired sandbox-eq.js?v=2 into index + SW.
-Tech can play: Clock In → sandbox (standing EQUALIZED banner) / electrical / exam / service / mini-split. Parts LEFT. No combat.
-Next: tighten 2-min STABLE feel-lines cue or phone status crowding.
+v3.5.1347 / SW v1607
+Played live: no crash. Sandbox, electrical, exam, service, mini-split all clock in.
+Fix: version strip notes HVAC Jesus in work clothes on HUB.
+Tech can play: full first-year lock path — LOTO, prove ZERO hold green, seat LEFT, stable feel lines, no-cool prove sheet, furnace SOO.
+Next: tighten glove touch on remaining small buttons or phone crowding on status.
 Vocational only. Parts LEFT. No combat.
