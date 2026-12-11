@@ -47,7 +47,7 @@
       rp.style.cssText = "position:fixed;top:146px;right:8px;z-index:9999;background:#1e40af;color:#fff;border:none;padding:12px 14px;font-size:16px;font-weight:bold;border-radius:10px;min-width:64px;min-height:64px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
       rp.onclick = function () {
         var st = ensureStatus();
-        var msg = "RE-PROVE ZERO: HOLD BOTH dials FULL green bar ~1s until BOTH solid green 0.0 (banner green). Do NOT release early. Both must hold. Then seat LEFT.";
+        var msg = "RE-PROVE ZERO: HOLD BOTH dials FULL green bar ~1s until BOTH solid green 0.0 (banner green). Do NOT release early. Both must hold. Then seat LEFT only.";
         if (!window.ltLotoLocked) msg = "LOTO FIRST — lock power, then " + msg;
         st.textContent = msg;
         st.style.display = "block";

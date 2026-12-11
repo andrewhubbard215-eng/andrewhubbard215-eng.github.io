@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1612: clearer RE-PROVE hold reminder. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1612";
+/* HVAC Allstars — offline cache (v1613: clearer RE-PROVE hold reminder (both must hold solid green).. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1613";
 const CORE = [
 "./",
 "./index.html",
