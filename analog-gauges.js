@@ -75,8 +75,8 @@
     ctx.fillText(label, cx, cy + 16);
     if (cv.dataset.proven === "1") {
       ctx.fillStyle = "#22c55e";
-      ctx.font = "bold 12px system-ui,sans-serif";
-      ctx.fillText("ZERO OK", cx, cy + 32);
+      ctx.font = "bold 16px system-ui,sans-serif";
+      ctx.fillText("ZERO OK", cx, cy + 36);
     }
   }
   function first(ids) {

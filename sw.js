@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1630: larger glove status + FEEL LINES hand first). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1630";
+/* HVAC Allstars — offline cache (v1631: larger glove status + FEEL LINES hand first). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1631";
 const CORE = [
 "./",
 "./index.html",
@@ -29,7 +29,7 @@ const CORE = [
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
-"./analog-gauges.js?v=16",
+"./analog-gauges.js?v=17",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
