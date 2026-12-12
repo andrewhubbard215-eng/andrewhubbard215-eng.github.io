@@ -22,11 +22,17 @@
       '<button type="button" class="btn" data-mode="service">Service calls</button>' +
       '<button type="button" class="btn" data-mode="minisplit">Mini-split</button>' +
       '<button type="button" class="btn" data-mode="epa608">EPA 608</button>' +
+      '<button type="button" class="btn" data-mode="film">Component film</button>' +
+      '<button type="button" class="btn" data-mode="shoplabs">Lab packets</button>' +
       '</div>' +
       '<p style="text-align:center;padding:12px;color:#c9b48a;font-size:14px">HUB: LOTO first. Prove ZERO both dials full green 0.0. Parts LEFT. Seat 4, Start, STABLE 2 min, FEEL LINES (liq warm / suc cool). EQUALIZED ≠ charge — DO NOT RECOVER. No combat.</p>';
     root.querySelectorAll("[data-mode]").forEach(function(btn) {
       btn.addEventListener("click", function() {
         var m = btn.getAttribute("data-mode");
+        var direct = { exam: "quiz", film: "film", shoplabs: "shoplabs", epa608: "epa608", minisplit: "minisplit" };
+        if (direct[m] && typeof window.ltOpenMode === "function") {
+          try { window.ltOpenMode(direct[m]); return; } catch(e) {}
+        }
         if (typeof window.ltPlay === "function") {
           try { window.ltPlay(m); return; } catch(e) {}
         }

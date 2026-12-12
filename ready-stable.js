@@ -1,6 +1,5 @@
 /* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v35: clearer SH/SC fingerprint + TXV target on STABLE. Vocational only. so phone techs cannot miss the lock. Vocational only. */
 /*@keyframes lotoPulse{0%,100%{border-color:#f87171;box-shadow:0 0 0 0 #f87171aa;}50%{border-color:#fca5a5;box-shadow:0 0 12px 4px #f87171;}}*/
- live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v33: STOP reminder first on loop-open for phone scan. Vocational only. */
 
 (function () {
   var style = document.createElement("style");

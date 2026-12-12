@@ -29,7 +29,7 @@
   <div id="app">
     <section id="screen-clock" class="screen active">
       <div class="hero">
-        <img src="hub.png" alt="Professor HUB" class="hub-avatar" />
+        <img src="hub-portrait.jpg" alt="Professor HUB" class="hub-avatar" />
         <div>
           <h1>HVAC Allstars</h1>
           <p class="lede">Clock In — shop floor.<br>FIRST YEAR LOCK (do not skip):<br>1. LOTO first (locks power — no tools until locked. Breaker OFF, lock on, tag on)<br>2. METER outdoor 24V R-C / Y BEFORE any hose<br>3. Hoses COMPLETELY OFF ports<br>4. HOLD each dial FULL green bar ~1s until BOTH read solid green 0.0 (banner green = proven ZERO — do not seat early, both must hold)<br>5. Seat LEFT only (drag from LEFT rail)<br>6. EQUALIZED standing ≠ charge — DO NOT RECOVER. Seat 4 LEFT, Start, wait 2 min until STABLE (no SH/SC until steady) then FEEL LINES FIRST (liq warm / suc cool/sweating) before any SH/SC numbers. Both hot or both cold = STOP — do not add gas.<br>Prove ZERO every hook-up. Hold full green 0.0 before seat LEFT. Next ticket = different fault — re-prove ZERO. No-cool: prove OPEN (0 V or OL) on meter before touch or replace. Never jump a safety. Pressure-switch: hose/trap/vent → 24V → vacuum vs rating → switch LAST.</p>
@@ -44,13 +44,16 @@
     <section id="screen-exam" class="screen"><div id="exam-root"></div></section>
     <section id="screen-service" class="screen"><div id="service-root"></div></section>
     <section id="screen-epa608" class="screen"><div id="epa608-root"></div></section>
+    <section id="screen-quiz" class="screen"><div id="quiz-root"></div></section>
+    <section id="screen-film" class="screen"><div id="film-root"></div></section>
+    <section id="screen-shoplabs" class="screen"><div id="shoplabs-root"></div></section>
     <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
   </div>
-  <p class="version-strip">HVAC Allstars - v3.5.1361 · Parts LEFT rail ONLY (drag from left — never right). Shop-floor + no-cool prove buttons min 56px touch (gloves). Feel/touch lines first (liq warm/suc cool) before SH/SC. Board-code drill on electrical. Door sticker is law. LOTO FIRST — NO TOOLS until locked. HOLD both dials FULL green bar ~1s until BOTH solid green 0.0 (banner green) before seat LEFT or Start. After STABLE: FEEL LINES. Both hot or both cold = STOP — do not add gas. Replace that part only — do not shotgun. EQUALIZED ≠ charge — DO NOT RECOVER. Prove OPEN. Never jump a safety. Every new ticket: RE-PROVE ZERO. HVAC Jesus in work clothes on HUB. No combat. LOTO/RE-PROVE 64px + release early = start over. Both must hold solid green. PS: hose/trap/vent → 24V → vacuum vs rating → switch LAST.</p>
+  <p class="version-strip">HVAC Allstars - v3.5.1362 · Parts LEFT rail ONLY (drag from left — never right). Shop-floor + no-cool prove buttons min 56px touch (gloves). Feel/touch lines first (liq warm/suc cool) before SH/SC. Board-code drill on electrical. Door sticker is law. LOTO FIRST — NO TOOLS until locked. HOLD both dials FULL green bar ~1s until BOTH solid green 0.0 (banner green) before seat LEFT or Start. After STABLE: FEEL LINES. Both hot or both cold = STOP — do not add gas. Replace that part only — do not shotgun. EQUALIZED ≠ charge — DO NOT RECOVER. Prove OPEN. Never jump a safety. Every new ticket: RE-PROVE ZERO. HVAC Jesus in work clothes on HUB. No combat. LOTO/RE-PROVE 64px + release early = start over. Both must hold solid green. PS: hose/trap/vent → 24V → vacuum vs rating → switch LAST.</p>
   <script src="analog-gauges.js?v=16"></script>
   <script src="service.js"></script>
   <script src="route-ticket-gauges.js"></script>
-  <script src="clock-in-floor.js"></script>
+  <script src="clock-in-floor.js?v=53"></script>
   <script src="route-floor.js"></script>
   <script src="land-lugs-route.js"></script>
   <script src="electrical-phone.js"></script>
@@ -58,18 +61,26 @@
   <script src="sandbox-fp.js"></script>
   <script src="sandbox-eq.js?v=2"></script>
   <script src="shop-floor-copy.js?v=96"></script>
-  <script src="ready-stable.js?v=37"></script>
+  <script src="ready-stable.js?v=38"></script>
   <script src="clock-in-fix.js"></script>
-  <script src="clock-fix.js"></script>
+  <script src="clock-fix.js?v=2"></script>
   <script src="sandbox-seat-nudge.js?v=2"></script>
   <script src="voltmeter-school.js"></script>
   <script src="no-cool-prove-sheet.js?v=5"></script>
-  <script src="board-codes-drill.js?v=2"></script>
+  <script src="board-codes-drill.js?v=3"></script>
   <script src="loto-lock.js?v=6"></script>
   <script src="furnace-soo-prove.js?v=1"></script>
+  <script src="epa608.js?v=2"></script>
+  <script src="film.js?v=7"></script>
+  <script src="shop-labs-data.js?v=4"></script>
+  <script src="shop-labs-floor.js?v=5"></script>
+  <script src="minisplit.js?v=10"></script>
+  <script src="quiz-arena.js?v=4"></script>
+  <script src="epa-exam-bank.js?v=7"></script>
+  <script src="exam-epa.js?v=2"></script>
   <script>
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js?v=1620').catch(function () {});
+      navigator.serviceWorker.register('./sw.js?v=1622').catch(function () {});
     }
   </script>
 </body>

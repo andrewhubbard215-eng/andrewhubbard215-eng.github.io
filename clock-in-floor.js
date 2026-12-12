@@ -190,6 +190,7 @@
     }
     show(m);
   }
+  window.ltOpenMode = openMode;
   function bindCards() {
     document.querySelectorAll(".mode-card").forEach(function (card) {
       if (card.getAttribute("data-lt-bound") === "50") return;

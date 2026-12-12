@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1621: clearer first-year RE-PROVE status (feel lines, no add gas, prove OPEN). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1621";
+/* HVAC Allstars — offline cache (v1622: night close — fix ready-stable + board-code syntax, rewire film/labs/exam/608/mini-split. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1622";
 const CORE = [
 "./",
 "./index.html",
@@ -18,13 +18,13 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=37",
+"./ready-stable.js?v=38",
 "./no-cool-prove-sheet.js?v=5",
-"./board-codes-drill.js?v=2",
+"./board-codes-drill.js?v=3",
   "./loto-lock.js?v=6",
   "./furnace-soo-prove.js?v=1",
 "./service.js?v=1",
-"./minisplit.js?v=1",
+"./minisplit.js?v=10",
 "./shop-floor-copy.js?v=95",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
