@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1618: tighter hold-both reminder on status (release early = start over. Both must hold). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1618";
+/* HVAC Allstars — offline cache (v1619: tighter HOLD progress on gauges for gloves. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1619";
 const CORE = [
 "./",
 "./index.html",
@@ -29,6 +29,7 @@ const CORE = [
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
+"./analog-gauges.js?v=16",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
