@@ -52,3 +52,11 @@ BROKE: Live Pages serving ~v3.5.1352-1356 while main at 1359/v1619; SW register 
 FIXED: Bumped version-strip to 3.5.1360, SW VER to lt-allstars-v1620, register to sw.js?v=1620. CORE matched existing ?v=. sku.js branding-only. Vocational only. Parts LEFT. No combat.
 STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
 TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
+
+DATE: 2026-12-12 playtest
+LIVE: v3.5.1368 / SW v1628
+PLAYED: Clock In PASS. Shop floor modes now include Manifold School and Meter School. Sandbox DX loads (parts LEFT, gauges, HUB). No crash, layout fills, no leftover boxes.
+BROKE: Manifold School and Meter School buttons missing from shop floor hub (again).
+FIXED: Restored buttons in clock-fix.js. Meter opens VoltmeterSchool. Manifold starts sandbox. Bumped version-strip to 3.5.1368, SW to v1628, clock-fix.js?v=3. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold end-to-end not timed. Meter school Equip ground chip vanish + direction bar confirm. Next ticket fault change.
+TOMORROW: Verify full paths after hard refresh. Keep vocational only. Parts LEFT. No combat.
