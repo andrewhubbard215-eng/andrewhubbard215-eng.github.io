@@ -149,11 +149,11 @@
   var style = document.createElement('style');
   style.textContent = `
     @keyframes hold-pulse {
-      0% { box-shadow: 0 0 0 4px #fbbf24; }
-      50% { box-shadow: 0 0 0 12px #f59e0b; }
-      100% { box-shadow: 0 0 0 4px #fbbf24; }
+      0% { box-shadow: 0 0 0 6px #fbbf24; }
+      50% { box-shadow: 0 0 0 18px #f59e0b; }
+      100% { box-shadow: 0 0 0 6px #fbbf24; }
     }
-    .holding-zero { animation: hold-pulse 0.5s ease-in-out infinite; box-shadow: 0 0 0 6px #fbbf24; }
+    .holding-zero { animation: hold-pulse 0.4s ease-in-out infinite; box-shadow: 0 0 0 8px #fbbf24; }
   `;
   document.head.appendChild(style);
 })();
