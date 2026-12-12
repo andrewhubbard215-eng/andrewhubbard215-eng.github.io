@@ -17,6 +17,8 @@
     if (!root || root.querySelector("#mode-grid")) return;
     root.innerHTML = '<div id="mode-grid" class="mode-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;padding:24px;max-width:800px;margin:0 auto">' +
       '<button type="button" class="btn primary" data-mode="sandbox">Sandbox DX</button>' +
+      '<button type="button" class="btn" data-mode="manifold">Manifold School</button>' +
+      '<button type="button" class="btn" data-mode="meter">Meter School</button>' +
       '<button type="button" class="btn" data-mode="electrical">Electrical / Lugs</button>' +
       '<button type="button" class="btn" data-mode="exam">All-Star Exam</button>' +
       '<button type="button" class="btn" data-mode="service">Service calls</button>' +
@@ -33,13 +35,16 @@
         if (direct[m] && typeof window.ltOpenMode === "function") {
           try { window.ltOpenMode(direct[m]); return; } catch(e) {}
         }
+        if (m === "meter" && window.VoltmeterSchool && typeof window.VoltmeterSchool.open === "function") {
+          try { window.VoltmeterSchool.open(); return; } catch(e) {}
+        }
+        if (m === "manifold" || m === "sandbox") {
+          show("sandbox");
+          try { if (typeof window.ltStartSandbox === "function") window.ltStartSandbox(); } catch(e) {}
+          return;
+        }
         if (typeof window.ltPlay === "function") {
           try { window.ltPlay(m); return; } catch(e) {}
-        }
-        if (m === "sandbox" && typeof window.ltStartSandbox === "function") {
-          show("sandbox");
-          try { window.ltStartSandbox(); } catch(e) {}
-          return;
         }
         show(m);
       });

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1627: LOTO status reminds METER 24V R-C/Y before hose). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1627";
+/* HVAC Allstars — offline cache (v1628: restore Manifold + Meter School buttons). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1628";
 const CORE = [
 "./",
 "./index.html",
