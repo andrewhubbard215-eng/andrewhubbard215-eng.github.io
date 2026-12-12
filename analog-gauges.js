@@ -1,4 +1,4 @@
-/* Analog manifold faces — both sides always visible, follow live LPC/HPC. v15: HOLD live timer label for gloves + touch events for gloves. */
+/* Analog manifold faces — both sides always visible, follow live LPC/HPC. v16: tighter HOLD progress for gloves (bigger font, clearer do-not-release). */
 (function () {
   "use strict";
   function parsePsig(el) {
@@ -142,7 +142,7 @@
   else window.addEventListener("load", function () { watch(); tick(); });
 })();
 
-/* v3.5.1241: stronger HOLD visual for gloves — thicker amber while holding, do not release early. Vocational only. */
+/* v3.5.1359: stronger HOLD visual for gloves — thicker amber while holding, do not release early. Vocational only. */
 
 /* v3.5.1296: force status always shows HOLD progress (gloves). Vocational only. */
 (function(){
@@ -188,7 +188,7 @@
     if (!el) {
       el = document.createElement("div");
       el.id = id;
-      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:22px;padding:4px 10px;border-radius:4px;border:2px solid #fbbf24;pointer-events:none;z-index:5;min-width:70px;text-align:center;";
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:24px;padding:6px 12px;border-radius:4px;border:3px solid #fbbf24;pointer-events:none;z-index:5;min-width:90px;text-align:center;";
       el.textContent = "";
       cv.style.position = "relative";
       cv.parentNode.style.position = "relative";
@@ -215,7 +215,7 @@
       cv.classList.remove("holding-zero"); 
       cv.dataset.proven = "1"; 
       cv.style.opacity = "1"; 
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN ✓"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN ✓"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "22px";
     }
     statusMsg();
   }
@@ -236,11 +236,12 @@
         progEl.style.background = "#7c2d12";
         progEl.style.color = "#fff";
         progEl.style.borderColor = "#fbbf24";
+        progEl.style.fontSize = "24px";
         function tickProg() {
           if (!progress[side] || holds[side]) return;
           var elapsed = Date.now() - startT;
           var pct = Math.min(100, Math.round(elapsed / 10));
-          progEl.textContent = "HOLD " + (elapsed/1000).toFixed(1) + "s";
+          progEl.textContent = "HOLD " + (elapsed/1000).toFixed(1) + "s — DO NOT RELEASE";
           if (elapsed < 1000) timers[side + "raf"] = requestAnimationFrame(tickProg);
           else prove(side);
         }
@@ -278,4 +279,3 @@
   }
   setTimeout(statusMsg, 800);
 })();
-
