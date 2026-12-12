@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1628: restore Manifold + Meter School buttons). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1628";
+/* HVAC Allstars — offline cache (v1629: FEEL LINES gloved-hand first). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1629";
 const CORE = [
 "./",
 "./index.html",
