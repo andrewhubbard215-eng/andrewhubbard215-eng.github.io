@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1619: tighter HOLD progress on gauges for gloves. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1619";
+/* HVAC Allstars — offline cache (v1620: force load of tonight's shop commits. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1620";
 const CORE = [
 "./",
 "./index.html",

@@ -44,3 +44,11 @@ BROKE: None (no crash, no leftover box, directions visible, layout full, drops n
 FIXED: None this run.
 STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
 TOMORROW: Complete full Manifold guided + Meter school path verification. Keep vocational only. Parts LEFT. No combat.
+
+DATE: 2026-12-11 cache/SW foreman
+LIVE: v3.5.1360 / SW v1620
+PLAYED: N/A (cache bump).
+BROKE: Live Pages serving ~v3.5.1352-1356 while main at 1359/v1619; SW register had no ?v= so old cache stuck.
+FIXED: Bumped version-strip to 3.5.1360, SW VER to lt-allstars-v1620, register to sw.js?v=1620. CORE matched existing ?v=. sku.js branding-only. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
+TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
