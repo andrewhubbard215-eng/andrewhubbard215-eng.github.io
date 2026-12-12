@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1626: board-code drill answer/Close buttons 64px glove-friendly). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1626";
+/* HVAC Allstars — offline cache (v1627: LOTO status reminds METER 24V R-C/Y before hose). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1627";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./ready-stable.js?v=39",
 "./no-cool-prove-sheet.js?v=5",
 "./board-codes-drill.js?v=3",
-  "./loto-lock.js?v=6",
+  "./loto-lock.js?v=7",
   "./furnace-soo-prove.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=10",
