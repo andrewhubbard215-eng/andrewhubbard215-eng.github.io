@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1622: night close — fix ready-stable + board-code syntax, rewire film/labs/exam/608/mini-split. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1622";
+/* HVAC Allstars — offline cache (v1623: clearer LOTO locked status (feel lines + both hot/cold STOP).. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1623";
 const CORE = [
 "./",
 "./index.html",

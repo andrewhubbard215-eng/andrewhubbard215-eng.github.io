@@ -13,7 +13,7 @@
     var st = document.getElementById("sb-status");
     if (st) {
       st.textContent = on
-        ? "LOTO locked. Now prove ZERO (hold both dials full green 0.0), then seat LEFT."
+        ? "LOTO locked. Prove ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0 (release early = start over). Then seat LEFT. After STABLE: FEEL LINES (liq warm / suc cool). Both hot or both cold = STOP — do not add gas."
         : "LOTO unlocked for next ticket. Tap LOCK LOTO first before tools or seat.";
       st.style.display = "block";
     }
