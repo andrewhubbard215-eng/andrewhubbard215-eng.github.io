@@ -1,4 +1,4 @@
-/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 64px for gloves. v7: meter 24V before hose on lock. */
+/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 64px for gloves. v8: gloved-hand FEEL LINES first after STABLE; larger status for gloves. */
 (function () {
   "use strict";
   window.ltLotoLocked = sessionStorage.getItem("ltLoto") === "1";
@@ -13,7 +13,7 @@
     var st = document.getElementById("sb-status");
     if (st) {
       st.textContent = on
-        ? "LOTO locked. METER outdoor 24V R-C / Y BEFORE any hose. Prove ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0 (release early = start over). Then seat LEFT. After STABLE: FEEL LINES (liq warm / suc cool). Both hot or both cold = STOP — do not add gas."
+        ? "LOTO locked. METER outdoor 24V R-C / Y BEFORE any hose. Prove ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0 (release early = start over). Then seat LEFT. After STABLE: GLOVED HAND FIRST on lines (liq warm / suc cool/sweating) before any SH/SC. Both hot or both cold = STOP — do not add gas."
         : "LOTO unlocked for next ticket. Tap LOCK LOTO first before tools or seat. Meter 24V before hose.";
       st.style.display = "block";
     }
@@ -23,7 +23,7 @@
     if (!st) {
       st = document.createElement("div");
       st.id = "sb-status";
-      st.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;z-index:9998;background:#1e293b;color:#fff;padding:12px 16px;border-radius:8px;font-size:16px;font-weight:bold;min-height:56px;box-shadow:0 -2px 12px rgba(0,0,0,.5);text-align:center;";
+      st.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;z-index:9998;background:#1e293b;color:#fff;padding:14px 16px;border-radius:8px;font-size:17px;font-weight:bold;min-height:64px;box-shadow:0 -2px 12px rgba(0,0,0,.5);text-align:center;line-height:1.35;";
       document.body.appendChild(st);
     }
     return st;
