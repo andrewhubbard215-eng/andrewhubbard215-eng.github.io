@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1625: no-cool sheet Close buttons 64px glove-friendly). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1625";
+/* HVAC Allstars — offline cache (v1626: board-code drill answer/Close buttons 64px glove-friendly). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1626";
 const CORE = [
 "./",
 "./index.html",

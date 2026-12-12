@@ -38,17 +38,17 @@
   function draw(wrap) {
     var step = DRILLS[i];
     if (!step) {
-      wrap.innerHTML = "<header><strong>Board-code drill complete</strong></header><p>Score " + score + "/" + tried + ". Door sticker is law. Never invent OEM codes.</p><button class='btn' id='bc-close'>Close</button>";
+      wrap.innerHTML = "<header><strong>Board-code drill complete</strong></header><p>Score " + score + "/" + tried + ". Door sticker is law. Never invent OEM codes.</p><button class='btn' id='bc-close' style='min-height:64px;padding:12px 16px;font-size:18px;'>Close</button>";
       wrap.querySelector("#bc-close").onclick = function () { wrap.remove(); };
       return;
     }
     wrap.innerHTML =
-      "<header><strong>Board-code drill</strong> <span class='muted'>Door sticker is law</span><button class='btn' id='bc-close' style='margin-left:auto'>Close</button></header>" +
+      "<header><strong>Board-code drill</strong> <span class='muted'>Door sticker is law</span><button class='btn' id='bc-close' style='margin-left:auto;min-height:64px;padding:12px 16px;font-size:18px;'>Close</button></header>" +
       "<p class='eyebrow'>" + (i + 1) + " of " + DRILLS.length + "</p>" +
       "<p>" + step.ask + "</p>" +
       "<div class='el-locker-opts'>" +
-      "<button class='btn' style='min-height:48px;padding:12px 16px;font-size:16px;' data-ok='1'>" + step.good + "</button>" +
-      "<button class='btn' style='min-height:48px;padding:12px 16px;font-size:16px;' data-ok='0'>" + step.bad + "</button>" +
+      "<button class='btn' style='min-height:64px;padding:14px 18px;font-size:18px;min-width:64px;' data-ok='1'>" + step.good + "</button>" +
+      "<button class='btn' style='min-height:64px;padding:14px 18px;font-size:18px;min-width:64px;' data-ok='0'>" + step.bad + "</button>" +
       "</div>" +
       "<p class='hub-chip' style='margin-top:12px'>" + (whyMsg || "Read the sticker on this unit. Do not invent codes.") + "</p>" +
       "<p class='muted'>Score " + score + "/" + tried + "</p>";
