@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1620: force load of tonight's shop commits. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1620";
+/* HVAC Allstars — offline cache (v1621: clearer first-year RE-PROVE status (feel lines, no add gas, prove OPEN). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1621";
 const CORE = [
 "./",
 "./index.html",
