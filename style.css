@@ -97,7 +97,7 @@ h3 { font-family: var(--display); font-size: 26px; font-weight: 400; }
   appearance: none; border: 1px solid var(--border);
   background: var(--surface-2); color: var(--fg);
   font-family: var(--font); font-weight: 600; font-size: 14px;
-  padding: 12px 20px; border-radius: 10px; cursor: pointer; min-height: 56px;
+  padding: 12px 20px; border-radius: 10px; cursor: pointer; min-height: 64px;
   transition: border-color 0.15s, background 0.15s, transform 0.1s;
 }
 .btn:hover { border-color: var(--accent); }
@@ -445,7 +445,7 @@ input:focus, select:focus { outline: 2px solid var(--accent); border-color: tran
 .btn-clock-hero {
   margin-top: 18px;
   width: 100%;
-  min-height: 56px;
+  min-height: 64px;
   font-family: var(--display);
   font-size: 28px;
   letter-spacing: 0.06em;
@@ -3204,7 +3204,7 @@ select:focus-visible {
 #screen-quiz .qa-next {
   display: flex;
   width: 100%;
-  min-height: 56px;
+  min-height: 64px;
   margin: 0;
   align-items: center;
   justify-content: center;
@@ -3483,7 +3483,7 @@ body.lab-open .version-strip { display: none; }
   .sb-phone-vitals b { color: #f7f3ea; margin-left: 4px; }
   .sb-slot {
     width: 72px !important;
-    min-height: 56px !important;
+    min-height: 64px !important;
     padding: 3px 4px !important;
     font-size: 10px !important;
   }
@@ -3559,7 +3559,7 @@ body.lab-open .version-strip { display: none; }
   .el-guide { z-index: 72; }
   .el-layout:has(.el-pal-off) { grid-template-columns: 1fr; }
   .el-ladder { margin: 6px; padding: 10px; flex: 1; min-height: 0; }
-  .el-node { min-width: 58px; min-height: 56px; padding: 6px 8px; }
+  .el-node { min-width: 58px; min-height: 64px; padding: 6px 8px; }
   .el-node b { font-size: 12px; }
 }
 

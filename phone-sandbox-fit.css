@@ -3,7 +3,7 @@
   #sandbox-root .sb-palette button,
   #sandbox-root aside.sb-palette .btn,
   #sandbox-root [data-part] {
-    min-height: 56px !important;
+    min-height: 64px !important;
     min-width: 72px !important;
     font-size: 13px !important;
     padding: 8px 4px !important;
