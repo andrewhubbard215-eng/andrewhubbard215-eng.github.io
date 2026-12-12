@@ -153,7 +153,7 @@
       50% { box-shadow: 0 0 0 12px #f59e0b; }
       100% { box-shadow: 0 0 0 4px #fbbf24; }
     }
-    .holding-zero { animation: hold-pulse 0.6s ease-in-out infinite; }
+    .holding-zero { animation: hold-pulse 0.5s ease-in-out infinite; box-shadow: 0 0 0 6px #fbbf24; }
   `;
   document.head.appendChild(style);
 })();

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1632: shop buttons min 64px glove-friendly). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1632";
+/* HVAC Allstars — offline cache (v1633: hold-zero visual stronger for gloves glove-friendly). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1633";
 const CORE = [
 "./",
 "./index.html",
