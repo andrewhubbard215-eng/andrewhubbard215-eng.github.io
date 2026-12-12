@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1624: clearer FEEL LINES banner — gloved hand, both hot/cold STOP). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1624";
+/* HVAC Allstars — offline cache (v1625: no-cool sheet Close buttons 64px glove-friendly). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1625";
 const CORE = [
 "./",
 "./index.html",
