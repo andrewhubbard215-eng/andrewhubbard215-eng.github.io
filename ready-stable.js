@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v34: LOTO banner pulses so phone techs cannot miss the lock. Vocational only. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v35: clearer SH/SC fingerprint + TXV target on STABLE. Vocational only. so phone techs cannot miss the lock. Vocational only. */
 /*@keyframes lotoPulse{0%,100%{border-color:#f87171;box-shadow:0 0 0 0 #f87171aa;}50%{border-color:#fca5a5;box-shadow:0 0 12px 4px #f87171;}}*/
  live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v33: STOP reminder first on loop-open for phone scan. Vocational only. */
 
@@ -94,7 +94,7 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — FEEL LINES FIRST (TOUCH: liq warm / suc cool). Both hot or both cold = STOP — do not add gas. Then SH/SC. lowSH+highSC=over · highSH+highSC=restrict · highSH+lowSC=under. No recover equalized. Prove OPEN (meter before hose). Door sticker is law — never invent OEM codes. Replace that part only — do not shotgun. Next ticket re-prove ZERO. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST (TOUCH: liq warm / suc cool). Both hot or both cold = STOP — do not add gas. Then SH/SC fingerprint: lowSH+highSC=overcharge · highSH+highSC=restriction · highSH+lowSC=undercharge. TXV target ~8-12 SH / 8-14 SC. No recover equalized. Prove OPEN (meter before hose). Door sticker is law — never invent OEM codes. Replace that part only — do not shotgun. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1617: tighter hold-both reminder on status (release early = start over. Both must hold). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1617";
+/* HVAC Allstars — offline cache (v1618: tighter hold-both reminder on status (release early = start over. Both must hold). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1618";
 const CORE = [
 "./",
 "./index.html",
@@ -18,7 +18,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=36",
+"./ready-stable.js?v=37",
 "./no-cool-prove-sheet.js?v=5",
 "./board-codes-drill.js?v=2",
   "./loto-lock.js?v=6",
