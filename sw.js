@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1634: hold-zero pulse thicker for gloves). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1634";
+/* HVAC Allstars — offline cache (v1635: no-cool step answer buttons 64px glove-friendly). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1635";
 const CORE = [
 "./",
 "./index.html",
@@ -19,7 +19,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=39",
-"./no-cool-prove-sheet.js?v=5",
+"./no-cool-prove-sheet.js?v=6",
 "./board-codes-drill.js?v=3",
   "./loto-lock.js?v=8",
   "./furnace-soo-prove.js?v=1",
