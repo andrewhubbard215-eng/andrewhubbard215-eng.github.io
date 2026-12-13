@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1650: FEEL LINES gloved-hand first clearer on clock-in. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1650";
+/* HVAC Allstars — offline cache (v1651: Pressure-switch sequence clearer — clear path FIRST, never jump. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1651";
 const CORE = [
 "./",
 "./index.html",
