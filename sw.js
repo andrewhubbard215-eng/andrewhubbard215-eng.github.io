@@ -1,4 +1,4 @@
-/* HVAC Allstars — offline cache (v1640: phone-sandbox-fit v16 status 20px + hold-prog 28px gloves. Vocational only. Parts LEFT. No combat. */
+/* HVAC Allstars — offline cache (v1640: phone-sandbox-fit v16 status 20px + hold-prog 28px gloves + PS prove. Vocational only. Parts LEFT. No combat. */
 const VER = "lt-allstars-v1640";
 const CORE = [
 "./",
@@ -23,7 +23,7 @@ const CORE = [
 "./board-codes-drill.js?v=3",
   "./loto-lock.js?v=8",
   "./furnace-soo-prove.js?v=1",
-  "./pressure-switch-prove.js?v=1",
+  "./pressure-switch-prove.js?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=10",
 "./shop-floor-copy.js?v=96",

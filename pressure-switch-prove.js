@@ -4,7 +4,7 @@
   var STEPS = [
     { ask: "Inducer is running. Pressure switch stays open. First check?", good: "Inspect hose, trap, and vent path. Dump water from trap. Clear hose. Confirm vent is free.", bad: "Replace the pressure switch right now.", why: "Wet trap or blocked hose kills vacuum before the switch. Prove the path first. Switch is last." },
     { ask: "Hose and trap are clear. Switch still open. Next?", good: "Meter 24 V across the switch terminals. Live on inlet, dead on outlet = switch open. Do not jump.", bad: "Jump the switch to force the gas valve.", why: "Jumping hides a real open. Meter proves whether the switch itself is the open." },
-    { ask: "24 V is present on the inlet. What proves draft is enough?", good: "Manometer on the inducer tap. Compare vacuum to the switch close rating (door sticker). Must beat the rating.", bad: "Assume the inducer is fine because it is spinning.", why: "Spinning inducer can still fail to make the rated vacuum if hose, trap, or vent is restricted. Numbers beat ears." },
+    { ask: "24 V is present on the inlet. What proves draft is enough?", good: "Manometer on the inducer pressure tap. Read in. wc vacuum and compare to the CLOSE rating printed on the door sticker (example −0.65 in. wc). Vacuum must meet or beat that number.", bad: "Assume the inducer is fine because it is spinning.", why: "Spinning inducer can still fail to make rated vacuum if hose, trap, or vent is restricted. Door sticker rating is law — numbers beat ears." },
     { ask: "Vacuum beats the rating and switch still open. Now?", good: "Only now condemn the pressure switch. Contacts failed to close under proven draft.", bad: "Replace the inducer motor.", why: "Draft is proved. Switch is the last item. Replacing the inducer wastes the call and the part." },
     { ask: "Switch closed after clear path and proved vacuum. Call still dies?", good: "Walk the rest of the heat sequence. Switch is no longer the open.", bad: "Replace the board because the switch was open once.", why: "Once the switch closes under rated vacuum, the open is downstream. Do not shotgun the switch again." }
   ];
@@ -30,7 +30,6 @@
     var wrap = document.createElement("div");
     wrap.id = "ps-prove-wrap";
     wrap.className = "el-locker";
-    wrap.style.cssText = "position:fixed;inset:0;background:#0f172a;color:#fff;z-index:9000;padding:16px;overflow:auto;";
     document.body.appendChild(wrap);
     draw(wrap);
   }
