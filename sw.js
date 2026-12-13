@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1645: service calls ticket shell. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1645";
+/* HVAC Allstars — offline cache (v1646: status bar 20px glove readability. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1646";
 const CORE = [
 "./",
 "./index.html",
@@ -21,7 +21,7 @@ const CORE = [
 "./ready-stable.js?v=39",
 "./no-cool-prove-sheet.js?v=6",
 "./board-codes-drill.js?v=3",
-  "./loto-lock.js?v=8",
+  "./loto-lock.js?v=9",
   "./furnace-soo-prove.js?v=1",
   "./pressure-switch-prove.js?v=2",
 "./service.js?v=1",
