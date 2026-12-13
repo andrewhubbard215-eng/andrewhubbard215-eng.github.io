@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1643: glove-friendly button reminder on status. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1643";
+/* HVAC Allstars — offline cache (v1644: LOTO locks power reminder. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1644";
 const CORE = [
 "./",
 "./index.html",
