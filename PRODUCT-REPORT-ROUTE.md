@@ -68,3 +68,11 @@ BROKE: phone-sandbox-fit.css content v14 vs index ?v=12 / CORE ?v=13; ready-stab
 FIXED: Bumped phone-sandbox-fit to v14, ready-stable to v39, shop-floor-copy to v96 in index + CORE; SW VER to lt-allstars-v1637; register to sw.js?v=1637; version-strip to 3.5.1377. sku.js branding-only. Vocational only. Parts LEFT. No combat.
 STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
 TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
+
+DATE: 2026-12-13 playtest
+LIVE: v3.5.1385 / SW v1645
+PLAYED: Clock In PASS. Manifold School opens sandbox (seat 4 LEFT, gauges, HUB). Meter School: direction bar BLACK→COM RED→VΩ at top, guided steps, equip ground noted. Sandbox loads. Service calls now shows full ticket shell (name/job/choices). No crash. Layout fills PC. No leftover boxes.
+BROKE: Service calls ticket UI missing (only Hook/Next buttons) — start not called from shop button.
+FIXED: clock-fix.js routes service to ltOpenMode so shell paints + ServiceCalls.start runs. Bumped clock-fix.js?v=4, version-strip 3.5.1385, SW to v1645. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold end-to-end (purge→start→wait→read→clamp→math→call) not timed. Meter school Equip ground chip vanish confirm. Next ticket fault change verify on live.
+TOMORROW: Hard-refresh confirm service ticket paints. Verify full paths. Keep vocational only. Parts LEFT. No combat.
