@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1646: status bar 20px glove readability. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1646";
+/* HVAC Allstars — offline cache (v1647: status bar 20px + FEEL LINES gloved-hand first clearer. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1647";
 const CORE = [
 "./",
 "./index.html",
@@ -26,7 +26,7 @@ const CORE = [
   "./pressure-switch-prove.js?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=97",
+"./shop-floor-copy.js?v=98",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
