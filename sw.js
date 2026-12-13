@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1636: larger hold-progress on phone gauges for gloves). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1636";
+/* HVAC Allstars — offline cache (v1637: phone-sandbox-fit v14 + ready-stable v39 + shop-floor-copy v96). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1637";
 const CORE = [
 "./",
 "./index.html",
@@ -12,7 +12,7 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=61",
-"./phone-sandbox-fit.css?v=13",
+"./phone-sandbox-fit.css?v=14",
 "./phone-p0.css?v=17",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
@@ -25,7 +25,7 @@ const CORE = [
   "./furnace-soo-prove.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=95",
+"./shop-floor-copy.js?v=96",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
