@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1644: LOTO locks power reminder. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1644";
+/* HVAC Allstars — offline cache (v1645: service calls ticket shell. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1645";
 const CORE = [
 "./",
 "./index.html",
@@ -31,6 +31,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=17",
+"./clock-fix.js?v=4",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
