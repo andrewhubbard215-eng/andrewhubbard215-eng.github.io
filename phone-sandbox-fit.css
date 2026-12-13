@@ -1,4 +1,4 @@
-/* Phone sandbox fit — glove targets + gauge readability. v15: status 18px + hold-prog 24px for gloves. 64px + larger hold-progress on gauges for gloves. */
+/* Phone sandbox fit — glove targets + gauge readability. v16: status 20px + hold-prog 28px for gloves. 64px + larger hold-progress on gauges for gloves. */
 @media (max-width: 900px) {
   #sandbox-root .sb-palette button,
   #sandbox-root aside.sb-palette .btn,
@@ -21,7 +21,7 @@
   }
   #sandbox-root .sb-status,
   #sandbox-root #sb-status {
-    font-size: 18px !important;
+    font-size: 20px !important;
     font-weight: 700 !important;
     color: #ffffff !important;
     background: rgba(0,0,0,0.55) !important;
@@ -29,5 +29,5 @@
     border-radius: 4px !important;
     line-height: 1.3 !important;
   }
-  #sandbox-root [id$="-prog"] { font-size: 24px !important; padding: 8px 14px !important; border-width: 4px !important; }
+  #sandbox-root [id$="-prog"] { font-size: 28px !important; padding: 10px 16px !important; border-width: 4px !important; }
 }
