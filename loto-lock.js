@@ -1,4 +1,4 @@
-/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 64px for gloves. v8: gloved-hand FEEL LINES first after STABLE; larger status for gloves. */
+/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 72px for gloves. v9: larger touch targets. */
 (function () {
   "use strict";
   window.ltLotoLocked = sessionStorage.getItem("ltLoto") === "1";
@@ -23,7 +23,7 @@
     if (!st) {
       st = document.createElement("div");
       st.id = "sb-status";
-      st.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;z-index:9998;background:#1e293b;color:#fff;padding:14px 16px;border-radius:8px;font-size:17px;font-weight:bold;min-height:64px;box-shadow:0 -2px 12px rgba(0,0,0,.5);text-align:center;line-height:1.35;";
+      st.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;z-index:9998;background:#1e293b;color:#fff;padding:14px 16px;border-radius:8px;font-size:18px;font-weight:bold;min-height:72px;box-shadow:0 -2px 12px rgba(0,0,0,.5);text-align:center;line-height:1.35;";
       document.body.appendChild(st);
     }
     return st;
@@ -35,7 +35,7 @@
     btn.id = "lt-loto-btn";
     btn.type = "button";
     btn.textContent = window.ltLotoLocked ? "LOTO LOCKED" : "LOCK LOTO";
-    btn.style.cssText = "position:fixed;top:70px;right:8px;z-index:9999;background:" + (window.ltLotoLocked ? "#16a34a" : "#dc2626") + ";color:#fff;border:none;padding:14px 18px;font-size:18px;font-weight:bold;border-radius:10px;min-width:64px;min-height:64px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
+    btn.style.cssText = "position:fixed;top:70px;right:8px;z-index:9999;background:" + (window.ltLotoLocked ? "#16a34a" : "#dc2626") + ";color:#fff;border:none;padding:14px 18px;font-size:18px;font-weight:bold;border-radius:10px;min-width:72px;min-height:72px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
     btn.onclick = function () { setLocked(!window.ltLotoLocked); };
     root.appendChild(btn);
     // RE-PROVE helper
@@ -44,7 +44,7 @@
       rp.id = "lt-reprove-btn";
       rp.type = "button";
       rp.textContent = "RE-PROVE ZERO";
-      rp.style.cssText = "position:fixed;top:146px;right:8px;z-index:9999;background:#1e40af;color:#fff;border:none;padding:12px 14px;font-size:16px;font-weight:bold;border-radius:10px;min-width:64px;min-height:64px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
+      rp.style.cssText = "position:fixed;top:146px;right:8px;z-index:9999;background:#1e40af;color:#fff;border:none;padding:12px 14px;font-size:16px;font-weight:bold;border-radius:10px;min-width:72px;min-height:72px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
       rp.onclick = function () {
         var st = ensureStatus();
         var msg = "RE-PROVE ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0. Release early = start over. Both hold. METER 24V before hose. PS: hose/trap/vent → 24V → vacuum vs rating → switch LAST. Then seat LEFT.";

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1640: phone-sandbox-fit v16 status 20px + hold-prog 28px gloves + PS prove. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1640";
+/* HVAC Allstars — offline cache (v1641: phone-sandbox-fit v16 status 20px + hold-prog 28px gloves + PS prove. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1641";
 const CORE = [
 "./",
 "./index.html",
