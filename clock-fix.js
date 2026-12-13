@@ -31,7 +31,7 @@
     root.querySelectorAll("[data-mode]").forEach(function(btn) {
       btn.addEventListener("click", function() {
         var m = btn.getAttribute("data-mode");
-        var direct = { exam: "quiz", film: "film", shoplabs: "shoplabs", epa608: "epa608", minisplit: "minisplit" };
+        var direct = { exam: "quiz", film: "film", shoplabs: "shoplabs", epa608: "epa608", minisplit: "minisplit", service: "service" };
         if (direct[m] && typeof window.ltOpenMode === "function") {
           try { window.ltOpenMode(direct[m]); return; } catch(e) {}
         }
