@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1639: + PS prove sheet v15 + ready-stable v39 + shop-floor-copy v96). Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1639";
+/* HVAC Allstars — offline cache (v1640: + PS prove sheet v15 + ready-stable v39 + shop-floor-copy v96). Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1640";
 const CORE = [
 "./",
 "./index.html",
@@ -23,7 +23,7 @@ const CORE = [
 "./board-codes-drill.js?v=3",
   "./loto-lock.js?v=8",
   "./furnace-soo-prove.js?v=1",
-  "./pressure-switch-prove.js?v=1",
+  "./pressure-switch-prove.js?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=10",
 "./shop-floor-copy.js?v=96",
