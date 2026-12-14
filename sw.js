@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1654: cache bust for v3.5.1393 live Pages lag. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1654";
+/* HVAC Allstars — offline cache (v1655: cache bust for v3.5.1394 live Pages lag. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1655";
 const CORE = [
 "./",
 "./index.html",
@@ -19,7 +19,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=39",
-"./no-cool-prove-sheet.js?v=6",
+"./no-cool-prove-sheet.js?v=7",
 "./board-codes-drill.js?v=3",
   "./loto-lock.js?v=10",
   "./furnace-soo-prove.js?v=1",

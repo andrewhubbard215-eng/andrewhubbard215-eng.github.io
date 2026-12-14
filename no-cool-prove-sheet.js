@@ -38,12 +38,13 @@
   function draw(wrap) {
     var step = STEPS[i];
     if (!step) {
-      wrap.innerHTML = "<header class='sb-toolbar'><strong>No-Cool Prove Path complete</strong></header><p>Score " + score + "/" + tried + ". A first-year tech follows the meter, never the jump.</p><button class='btn' id='nc-close' style='min-height:64px;padding:16px 24px;font-size:18px;'>Close</button>";
+      wrap.innerHTML = "<header class='sb-toolbar'><strong>No-Cool Prove Path complete</strong></header><p>Score " + score + "/" + tried + ". A first-year tech follows the meter, never the jump. Prove OPEN (0 V or OL) before any touch or replace.</p><button class='btn' id='nc-close' style='min-height:64px;padding:16px 24px;font-size:18px;'>Close</button>";
       wrap.querySelector("#nc-close").onclick = function () { wrap.remove(); };
       return;
     }
     wrap.innerHTML =
       "<header class='sb-toolbar'><strong>No-Cool Prove Path</strong><span class='muted'> call → 240 → disconnect → R–C → Y → HPC → LPC → float → coil → T1 → compressor</span><button class='btn' id='nc-close' style='margin-left:auto;min-height:64px;padding:12px 20px;font-size:16px;'>Close</button></header>" +
+      "<p class='eyebrow' style='background:#1e293b;padding:8px;border-radius:4px;'>Prove OPEN (0 V or OL) on the meter BEFORE any touch or replace. Never jump a safety.</p>" +
       "<p class='eyebrow'>" + (i + 1) + " of " + STEPS.length + "</p>" +
       "<p>" + step.ask + "</p>" +
       "<div class='el-locker-opts'>" +
