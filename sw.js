@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1663: Clock In wired to shop floor. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1663";
+/* HVAC Allstars — offline cache (v1664: Clock In wired to shop floor. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1664";
 const CORE = [
 "./",
 "./index.html",
