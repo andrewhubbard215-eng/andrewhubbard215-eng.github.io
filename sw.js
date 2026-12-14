@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1664: Clock In wired to shop floor. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1664";
+/* HVAC Allstars — offline cache (v1665: Clock In wired to shop floor. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1665";
 const CORE = [
 "./",
 "./index.html",
@@ -14,7 +14,7 @@ const CORE = [
 "./board-codes.css?v=4",
 "./phone-floor.css?v=61",
 "./phone-sandbox-fit.css?v=17",
-"./phone-p0.css?v=17",
+"./phone-p0.css?v=18",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
