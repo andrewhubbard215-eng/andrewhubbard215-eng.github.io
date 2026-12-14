@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1651: Pressure-switch sequence clearer — clear path FIRST, never jump. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1651";
+/* HVAC Allstars — offline cache (v1652: Pressure-switch sequence clearer — clear path FIRST, never jump. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1652";
 const CORE = [
 "./",
 "./index.html",
@@ -26,7 +26,7 @@ const CORE = [
   "./pressure-switch-prove.js?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=98",
+"./shop-floor-copy.js?v=99",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
