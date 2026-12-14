@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1662: hold-zero early-release feedback module. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1662";
+/* HVAC Allstars — offline cache (v1663: Clock In wired to shop floor. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1663";
 const CORE = [
 "./",
 "./index.html",
@@ -34,6 +34,7 @@ const CORE = [
 "./analog-gauges.js?v=19",
 "./hold-zero-feedback.js?v=1",
 "./clock-form.js?v=4",
+"./clock-fix.js",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
