@@ -1,4 +1,4 @@
-/* HVAC Allstars — offline cache (v1661: LOTO/RE-PROVE 80px gloves. Vocational only. Parts LEFT. No combat. */
+/* HVAC Allstars — offline cache (v1661: hold-zero early-release timing feedback. Vocational only. Parts LEFT. No combat. */
 const VER = "lt-allstars-v1661";
 const CORE = [
 "./",
@@ -31,8 +31,8 @@ const CORE = [
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
-"./analog-gauges.js?v=17",
-"./clock-fix.js?v=4",
+"./analog-gauges.js?v=18",
+"./clock-form.js?v=4",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
