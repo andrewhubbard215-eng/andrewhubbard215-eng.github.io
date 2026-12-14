@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1656: service feedback ok color + v3.5.1394 live Pages lag. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1656";
+/* HVAC Allstars — offline cache (v1657: phone DX diamond 36vh full visible + PS prove clearer why-wrong. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1657";
 const CORE = [
 "./",
 "./index.html",
@@ -8,12 +8,12 @@ const CORE = [
 "./style.css?v=155",
 "./svc-feedback-fix.css?v=1",
 "./svc-rail.css?v=1",
-"./sandbox-layout.css?v=45",
+"./sandbox-layout.css?v=46",
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=61",
-"./phone-sandbox-fit.css?v=16",
+"./phone-sandbox-fit.css?v=17",
 "./phone-p0.css?v=17",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
@@ -24,7 +24,7 @@ const CORE = [
 "./board-codes-drill.js?v=3",
   "./loto-lock.js?v=10",
   "./furnace-soo-prove.js?v=1",
-  "./pressure-switch-prove.js?v=2",
+  "./pressure-switch-prove.js?v=3",
 "./service.js?v=1",
 "./minisplit.js?v=10",
 "./shop-floor-copy.js?v=99",

@@ -57,7 +57,7 @@
         tried++;
         var ok = b.getAttribute("data-ok") === "1";
         if (ok) score++;
-        whyMsg = (ok ? "Right. " : "Wrong. ") + step.why;
+        whyMsg = (ok ? "RIGHT. " : "WRONG. ") + step.why + (ok ? "" : " Correct path: " + step.good);
         i++;
         if (i >= STEPS.length) i = STEPS.length;
         draw(wrap);
