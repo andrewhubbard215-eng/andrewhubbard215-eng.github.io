@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v2: bigger HOLD progress (28px) for phone/glove techs. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -42,7 +42,7 @@
     if (!el) {
       el = document.createElement("div");
       el.id = id;
-      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:24px;padding:6px 12px;border-radius:4px;border:3px solid #fbbf24;pointer-events:none;z-index:5;min-width:90px;text-align:center;";
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:28px;padding:8px 14px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:90px;text-align:center;";
       el.textContent = "";
       cv.style.position = "relative";
       if (cv.parentNode) { cv.parentNode.style.position = "relative"; cv.parentNode.appendChild(el); }

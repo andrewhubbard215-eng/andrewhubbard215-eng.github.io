@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1665: Clock In wired to shop floor. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1665";
+/* HVAC Allstars — offline cache (v1666: bigger HOLD progress on gauges for gloves. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1666";
 const CORE = [
 "./",
 "./index.html",
@@ -32,7 +32,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=19",
-"./hold-zero-feedback.js?v=1",
+"./hold-zero-feedback.js?v=2",
 "./clock-form.js?v=4",
 "./clock-fix.js",
 ];
