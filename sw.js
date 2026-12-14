@@ -1,12 +1,12 @@
-/* HVAC Allstars — offline cache (v1661: hold-zero early-release timing feedback. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1661";
+/* HVAC Allstars — offline cache (v1662: hold-zero early-release feedback module. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1662";
 const CORE = [
 "./",
 "./index.html",
 "./icon-192.png",
 "./sku.js?v=17",
 "./style.css?v=155",
-"./svc-feedback-fix.css?v=1",
+"./svc-feedback-form.css?v=1",
 "./svc-rail.css?v=1",
 "./sandbox-layout.css?v=46",
 "./sandbox-pc.css?v=12",
@@ -31,7 +31,8 @@ const CORE = [
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
-"./analog-gauges.js?v=18",
+"./analog-gauges.js?v=19",
+"./hold-zero-feedback.js?v=1",
 "./clock-form.js?v=4",
 ];
 self.addEventListener("install", function (e) {
