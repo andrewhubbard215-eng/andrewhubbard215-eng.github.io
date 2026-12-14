@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1657: phone DX diamond 36vh full visible + PS prove clearer why-wrong. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1657";
+/* HVAC Allstars — offline cache (v1658: both-hot/both-cold STOP clearer on feel-lines after STABLE. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1658";
 const CORE = [
 "./",
 "./index.html",
