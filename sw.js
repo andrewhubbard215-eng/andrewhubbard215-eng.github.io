@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1653: Phone fault buttons min 64px glove-friendly. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1653";
+/* HVAC Allstars — offline cache (v1654: cache bust for v3.5.1393 live Pages lag. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1654";
 const CORE = [
 "./",
 "./index.html",

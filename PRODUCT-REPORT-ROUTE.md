@@ -76,3 +76,11 @@ BROKE: Service calls ticket UI missing (only Hook/Next buttons) — start not ca
 FIXED: clock-fix.js routes service to ltOpenMode so shell paints + ServiceCalls.start runs. Bumped clock-fix.js?v=4, version-strip 3.5.1385, SW to v1645. Vocational only. Parts LEFT. No combat.
 STILL OPEN: Full guided manifold end-to-end (purge→start→wait→read→clamp→math→call) not timed. Meter school Equip ground chip vanish confirm. Next ticket fault change verify on live.
 TOMORROW: Hard-refresh confirm service ticket paints. Verify full paths. Keep vocational only. Parts LEFT. No combat.
+
+DATE: 2026-12-13 cache/SW foreman
+LIVE: v3.5.1393 / SW v1654
+PLAYED: N/A (cache bump).
+BROKE: Live Pages serving v3.5.1383 while main at v3.5.1392 / SW v1653.
+FIXED: Bumped version-strip to 3.5.1393, SW VER to lt-allstars-v1654, register to sw.js?v=1654. CORE matched. sku.js branding-only. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
+TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
