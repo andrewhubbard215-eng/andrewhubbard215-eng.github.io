@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1667: version strip clarity on HOLD ZERO. Vocational only. Parts LEFT. No combat. on gauges for gloves. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1667";
+/* HVAC Allstars — offline cache (v1668: version strip + SW sync. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. */
+const VER = "lt-allstars-v1668";
 const CORE = [
 "./",
 "./index.html",
