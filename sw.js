@@ -1,11 +1,12 @@
-/* HVAC Allstars — offline cache (v1655: cache bust for v3.5.1394 live Pages lag. Vocational only. Parts LEFT. No combat. */
+/* HVAC Allstars — offline cache (v1655: service feedback ok color + v3.5.1394 live Pages lag. Vocational only. Parts LEFT. No combat. */
 const VER = "lt-allstars-v1655";
 const CORE = [
 "./",
 "./index.html",
 "./icon-192.png",
 "./sku.js?v=17",
-"./style.css?v=154",
+"./style.css?v=155",
+"./svc-feedback-fix.css?v=1",
 "./svc-rail.css?v=1",
 "./sandbox-layout.css?v=45",
 "./sandbox-pc.css?v=12",
@@ -19,7 +20,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=39",
-"./no-cool-prove-sheet.js?v=7",
+"./no-cool-prove-sheet.js?v=6",
 "./board-codes-drill.js?v=3",
   "./loto-lock.js?v=10",
   "./furnace-soo-prove.js?v=1",
