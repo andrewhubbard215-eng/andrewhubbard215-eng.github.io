@@ -84,3 +84,11 @@ BROKE: Live Pages serving v3.5.1383 while main at v3.5.1392 / SW v1653.
 FIXED: Bumped version-strip to 3.5.1393, SW VER to lt-allstars-v1654, register to sw.js?v=1654. CORE matched. sku.js branding-only. Vocational only. Parts LEFT. No combat.
 STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
 TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
+
+DATE: 2026-12-14 playtest
+LIVE: v3.5.1401 / SW v1663
+PLAYED: Clock In PASS. Manifold School opens sandbox (parts LEFT, gauges 218/218, HUB, seat note). Meter School: direction bar BLACK→COM RED→VΩ at top, guided step, equip ground chip. Sandbox DX loads. Service calls ticket shell (name/job/choices) paints. No crash. Layout fills PC. No leftover boxes. Directions visible. Drops not blocked in test.
+BROKE: None (no crash, no leftover box, hidden directions, PC layout, or blocked drop).
+FIXED: None this run.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school land Equip ground chip vanish confirm. Next ticket changes fault on service.
+TOMORROW: Complete full Manifold guided + Meter school path. Keep vocational only. Parts LEFT. No combat.
