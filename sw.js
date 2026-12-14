@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1659: gloves on + both-hot/both-cold STOP clearer on clock-in. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1659";
+/* HVAC Allstars — offline cache (v1660: gloves on + re-prove ZERO clearer. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1660";
 const CORE = [
 "./",
 "./index.html",
