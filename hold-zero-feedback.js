@@ -1,0 +1,151 @@
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. */
+(function(){
+  var style = document.createElement("style");
+  style.textContent = `
+    @keyframes hold-pulse {
+      0% { box-shadow: 0 0 0 6px #fbbf24; }
+      50% { box-shadow: 0 0 0 18px #f59e0b; }
+      100% { box-shadow: 0 0 0 6px #fbbf24; }
+    }
+    .holding-zero { animation: hold-pulse 0.4s ease-in-out infinite; box-shadow: 0 0 0 8px #fbbf24; }
+  `;
+  document.head.appendChild(style);
+})();
+(function () {
+  "use strict";
+  var holds = { low: 0, high: 0 };
+  var timers = {};
+  var progress = { low: 0, high: 0 };
+  var starts = { low: 0, high: 0 };
+  function statusMsg() {
+    var st = document.getElementById("sb-status");
+    var chip = document.getElementById("sb-eq-chip");
+    if (holds.low && holds.high) {
+      if (chip) chip.textContent = "BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover.";
+      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then SH/SC.";
+      window.LTBothZeroProven = true;
+      return;
+    }
+    window.LTBothZeroProven = false;
+    var parts = [];
+    if (holds.low) parts.push("LOW proven");
+    else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
+    if (holds.high) parts.push("HIGH proven");
+    else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must hold.";
+    if (chip) chip.textContent = msg;
+    if (st) st.textContent = msg;
+  }
+  function ensureProg(cv) {
+    var id = cv.id + "-prog";
+    var el = document.getElementById(id);
+    if (!el) {
+      el = document.createElement("div");
+      el.id = id;
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:24px;padding:6px 12px;border-radius:4px;border:3px solid #fbbf24;pointer-events:none;z-index:5;min-width:90px;text-align:center;";
+      el.textContent = "";
+      cv.style.position = "relative";
+      if (cv.parentNode) { cv.parentNode.style.position = "relative"; cv.parentNode.appendChild(el); }
+    }
+    return el;
+  }
+  function prove(side) {
+    holds[side] = 1;
+    if (holds.low && holds.high) {
+      var ban = document.getElementById("loto-banner");
+      if (ban) {
+        ban.textContent = "LOTO + ZERO PROVEN — Breaker locked. Seat 4 LEFT only then Start. Equalized ≠ charge. Do not recover.";
+        ban.style.background = "#166534";
+        ban.style.color = "#ecfdf5";
+        ban.style.borderColor = "#22c55e";
+      }
+      window.LTBothZeroProven = true;
+    }
+    progress[side] = 0;
+    var cv = document.getElementById(side === "low" ? "sb-g-low" : "sb-g-high");
+    if (cv) {
+      cv.style.boxShadow = "0 0 0 8px #22c55e";
+      cv.classList.remove("holding-zero");
+      cv.dataset.proven = "1";
+      cv.style.opacity = "1";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN ✓"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "22px";
+    }
+    statusMsg();
+  }
+  function bind() {
+    ["sb-g-low", "sb-g-high"].forEach(function (id) {
+      var cv = document.getElementById(id);
+      if (!cv || cv.dataset.holdBound) return;
+      cv.dataset.holdBound = "1";
+      var side = id === "sb-g-low" ? "low" : "high";
+      function start(e) {
+        if (running && running()) return;
+        if (e) e.preventDefault();
+        clearTimeout(timers[side]);
+        progress[side] = 1;
+        starts[side] = Date.now();
+        statusMsg();
+        var startT = starts[side];
+        var progEl = ensureProg(cv);
+        progEl.style.background = "#7c2d12";
+        progEl.style.color = "#fff";
+        progEl.style.borderColor = "#fbbf24";
+        progEl.style.fontSize = "24px";
+        function tickProg() {
+          if (!progress[side] || holds[side]) return;
+          var elapsed = Date.now() - startT;
+          progEl.textContent = "HOLD " + (elapsed/1000).toFixed(1) + "s — DO NOT RELEASE";
+          if (elapsed < 1000) timers[side + "raf"] = requestAnimationFrame(tickProg);
+          else prove(side);
+        }
+        timers[side] = setTimeout(function () { prove(side); }, 1000);
+        tickProg();
+        cv.style.opacity = "0.85";
+        cv.classList.add("holding-zero");
+        cv.style.boxShadow = "0 0 0 6px #fbbf24";
+      }
+      function end() {
+        clearTimeout(timers[side]);
+        if (timers[side + "raf"]) cancelAnimationFrame(timers[side + "raf"]);
+        if (!holds[side]) {
+          var heldMs = starts[side] ? (Date.now() - starts[side]) : 0;
+          progress[side] = 0;
+          cv.style.opacity = "1";
+          cv.classList.remove("holding-zero");
+          cv.style.boxShadow = "none";
+          var p = document.getElementById(cv.id + "-prog");
+          if (p) {
+            if (heldMs > 0 && heldMs < 1000) {
+              p.textContent = "RELEASED EARLY (" + (heldMs/1000).toFixed(1) + "s) — HOLD FULL 1.0s";
+              p.style.background = "#7f1d1d";
+              p.style.color = "#fff";
+              p.style.borderColor = "#ef4444";
+              p.style.fontSize = "18px";
+              setTimeout(function () { if (p && !holds[side] && !progress[side]) p.textContent = ""; }, 2200);
+            } else {
+              p.textContent = "";
+            }
+          }
+          var st = document.getElementById("sb-status");
+          var chip = document.getElementById("sb-eq-chip");
+          var early = "RELEASED EARLY — hold FULL green ~1s until solid 0.0. Do not seat yet.";
+          if (st) st.textContent = early;
+          if (chip) chip.textContent = early;
+        }
+        statusMsg();
+      }
+      cv.addEventListener("pointerdown", start);
+      cv.addEventListener("pointerup", end);
+      cv.addEventListener("pointercancel", end);
+      cv.addEventListener("touchstart", start, { passive: false });
+      cv.addEventListener("touchend", end);
+      cv.addEventListener("touchcancel", end);
+    });
+  }
+  setInterval(bind, 500);
+  function running() {
+    var runBtn = document.getElementById("sb-run");
+    return !!(runBtn && /stop/i.test(runBtn.textContent || ""));
+  }
+  setTimeout(statusMsg, 800);
+})();
