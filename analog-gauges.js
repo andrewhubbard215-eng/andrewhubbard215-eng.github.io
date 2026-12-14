@@ -1,4 +1,143 @@
 /* Analog manifold faces — both sides always visible, follow live LPC/HPC. v16: tighter HOLD progress for gloves (bigger font, clearer do-not-release). */
 (function () {
   "use strict";
-  function p
+  function parsePsig(el) {
+    if (!el) return null;
+    var m = String(el.textContent || el.value || "").match(/(-?\d+)/);
+    return m ? Number(m[1]) : null;
+  }
+  function fromWin() {
+    var s = window.LTSandbox || window.sandboxState || window.SB || null;
+    if (!s) return { lo: null, hi: null };
+    var lo = s.lpc != null ? s.lpc : s.ps != null ? s.ps : s.low;
+    var hi = s.hpc != null ? s.hpc : s.ph != null ? s.ph : s.high;
+    if (typeof lo === "number" && typeof hi === "number") return { lo: lo, hi: hi };
+    return { lo: lo == null ? null : Number(lo), hi: hi == null ? null : Number(hi) };
+  }
+  function running() {
+    var runBtn = document.getElementById("sb-run");
+    if (runBtn && /stop/i.test(runBtn.textContent || "")) return true;
+    var title = document.getElementById("sb-ps-title");
+    if (title && /Suction/i.test(title.textContent || "")) return true;
+    var st = document.getElementById("sb-status");
+    if (st && /Compressor on/i.test(st.textContent || "")) return true;
+    return false;
+  }
+  function ensure() {
+    var box = document.querySelector("#sandbox-root .sb-gauges") || document.getElementById("sb-gauge-run");
+    if (!box) return null;
+    var wrap = document.getElementById("sb-analog");
+    if (!wrap || !document.getElementById("sb-g-low") || !document.getElementById("sb-g-high")) {
+      if (wrap && wrap.parentNode) wrap.parentNode.removeChild(wrap);
+      wrap = document.createElement("div");
+      wrap.id = "sb-analog";
+      wrap.setAttribute("data-sb-gauges", "1");
+      wrap.innerHTML =
+        '<canvas id="sb-g-low" width="220" height="220" aria-label="LOW / LPC"></canvas>' +
+        '<canvas id="sb-g-high" width="220" height="220" aria-label="HIGH / HPC"></canvas>';
+    }
+    wrap.style.cssText =
+      "display:grid!important;grid-template-columns:1fr 1fr!important;grid-column:1/-1!important;" +
+      "justify-items:center!important;gap:6px!important;width:100%!important;" +
+      "max-height:none!important;overflow:visible!important;visibility:visible!important;opacity:1!important;";
+    var lowCv = wrap.querySelector("#sb-g-low");
+    var highCv = wrap.querySelector("#sb-g-high");
+    if (lowCv) lowCv.style.cssText = "display:block!important;width:min(48vw,200px)!important;height:auto!important;max-height:none!important;";
+    if (highCv) highCv.style.cssText = "display:block!important;width:min(48vw,200px)!important;height:auto!important;max-height:none!important;";
+    if (!wrap.parentNode) box.appendChild(wrap);
+    return wrap;
+  }
+  function draw(cv, psi, max, color, label) {
+    if (!cv) return;
+    var ctx = cv.getContext("2d");
+    if (!ctx) return;
+    var w = cv.width, h = cv.height;
+    ctx.clearRect(0, 0, w, h);
+    var cx = w / 2, cy = h / 2 + 8, r = Math.min(w, h) * 0.38;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0.75 * Math.PI, 2.25 * Math.PI);
+    ctx.strokeStyle = "#1e293b";
+    ctx.lineWidth = 18;
+    ctx.stroke();
+    var v = psi == null || isNaN(psi) ? 0 : Math.max(0, Math.min(psi, max));
+    var ang = 0.75 * Math.PI + (v / max) * 1.5 * Math.PI;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0.75 * Math.PI, ang);
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 14;
+    ctx.stroke();
+    ctx.fillStyle = "#e2e8f0";
+    ctx.font = "bold 16px system-ui,sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText(psi == null || isNaN(psi) ? "—" : String(Math.round(psi)), cx, cy - 4);
+    ctx.font = "11px system-ui,sans-serif";
+    ctx.fillStyle = "#94a3b8";
+    ctx.fillText(label, cx, cy + 16);
+    if (cv.dataset.proven === "1") {
+      ctx.fillStyle = "#22c55e";
+      ctx.font = "bold 16px system-ui,sans-serif";
+      ctx.fillText("ZERO OK", cx, cy + 36);
+    }
+  }
+  function first(ids) {
+    for (var i = 0; i < ids.length; i++) {
+      var el = document.getElementById(ids[i]);
+      var v = parsePsig(el);
+      if (v != null && !isNaN(v)) return v;
+    }
+    return null;
+  }
+  var last = "";
+  function tick() {
+    if (!document.getElementById("sandbox-root")) return;
+    if (!ensure()) return;
+    var win = fromWin();
+    var lo = first(["sb-ps", "g-plow", "sb-lpc"]);
+    var hi = first(["sb-ph", "g-phigh", "sb-hpc"]);
+    if (lo == null && win.lo != null && !isNaN(win.lo)) lo = win.lo;
+    if (hi == null && win.hi != null && !isNaN(win.hi)) hi = win.hi;
+    var on = running();
+    var key = lo + "|" + hi + "|" + on;
+    if (key === last && document.getElementById("sb-g-low").dataset.psig != null) return;
+    last = key;
+    var lowCv = document.getElementById("sb-g-low"), highCv = document.getElementById("sb-g-high");
+    draw(lowCv, lo, 200, "#38bdf8", on ? "LOW / LPC suction" : "LOW / LPC standing");
+    draw(highCv, hi, 600, "#f43f5e", on ? "HIGH / HPC head" : "HIGH / HPC standing");
+    if (lowCv) lowCv.dataset.psig = lo == null ? "" : String(Math.round(lo));
+    if (highCv) highCv.dataset.psig = hi == null ? "" : String(Math.round(hi));
+    var chip = document.getElementById("sb-eq-chip");
+    if (chip) {
+      chip.style.display = on ? "none" : "block";
+      if (!on && lo != null && hi != null && Math.abs(lo - hi) <= 8) {
+        chip.textContent = "EQUALIZED ≠ charge — DO NOT RECOVER. Hoses OFF. HOLD BOTH dials FULL green bar until solid green 0.0 on BOTH. Then seat 4 LEFT only. Start → 2 min stable → SH/SC."; chip.style.background = "#8B0000"; chip.style.color = "#fff"; chip.style.fontWeight = "bold"; chip.style.padding = "8px 12px"; chip.style.borderRadius = "4px";
+      } else if (!on) {
+        chip.textContent = "STANDING — compressor off. No SH/SC until it runs.";
+      }
+    }
+  }
+  var mo = null;
+  function watch() {
+    var root = document.getElementById("sandbox-root");
+    if (!root || typeof MutationObserver === "undefined") return;
+    if (mo && mo.__root === root) return;
+    if (mo) mo.disconnect();
+    mo = new MutationObserver(function () { tick(); });
+    mo.__root = root;
+    mo.observe(root, { childList: true, subtree: true, characterData: true });
+  }
+  setInterval(function () { watch(); tick(); }, 250);
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t) return;
+    var id = t.id || "";
+    var txt = (t.textContent || "");
+    if (id === "sb-run" || /start compressor|stop compressor/i.test(txt)) {
+      last = "";
+      setTimeout(tick, 30);
+      setTimeout(tick, 200);
+      setTimeout(tick, 500);
+    }
+  }, true);
+  if (document.readyState === "complete") { watch(); tick(); }
+  else window.addEventListener("load", function () { watch(); tick(); });
+})();
