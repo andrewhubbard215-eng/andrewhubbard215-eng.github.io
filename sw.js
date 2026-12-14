@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1652: Pressure-switch sequence clearer — clear path FIRST, never jump. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1652";
+/* HVAC Allstars — offline cache (v1653: Phone fault buttons min 64px glove-friendly. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1653";
 const CORE = [
 "./",
 "./index.html",
