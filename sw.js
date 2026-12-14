@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1655: service feedback ok color + v3.5.1394 live Pages lag. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1655";
+/* HVAC Allstars — offline cache (v1656: service feedback ok color + v3.5.1394 live Pages lag. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1656";
 const CORE = [
 "./",
 "./index.html",
