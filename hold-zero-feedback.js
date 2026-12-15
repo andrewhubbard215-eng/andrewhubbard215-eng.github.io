@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v2: bigger HOLD progress (28px) for phone/glove techs. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v3: clearer early-release — start over both must hold solid. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -22,7 +22,7 @@
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
       if (chip) chip.textContent = "BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover.";
-      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then SH/SC.";
+      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved) then SH/SC.";
       window.LTBothZeroProven = true;
       return;
     }
@@ -116,19 +116,19 @@
           var p = document.getElementById(cv.id + "-prog");
           if (p) {
             if (heldMs > 0 && heldMs < 1000) {
-              p.textContent = "RELEASED EARLY (" + (heldMs/1000).toFixed(1) + "s) — HOLD FULL 1.0s";
+              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s — START OVER. Both hold solid 0.0";
               p.style.background = "#7f1d1d";
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
               p.style.fontSize = "18px";
-              setTimeout(function () { if (p && !holds[side] && !progress[side]) p.textContent = ""; }, 2200);
+              setTimeout(function () { if (p && !holds[side] && !progress[side]) p.textContent = ""; }, 2500);
             } else {
               p.textContent = "";
             }
           }
           var st = document.getElementById("sb-status");
           var chip = document.getElementById("sb-eq-chip");
-          var early = "RELEASED EARLY — hold FULL green ~1s until solid 0.0. Do not seat yet.";
+          var early = "RELEASED EARLY — start over. Both dials must hold solid green 0.0 full ~1s. Do not seat yet. Gloves on.";
           if (st) st.textContent = early;
           if (chip) chip.textContent = early;
         }
