@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1671: phone status full wrap — STOP/HOLD lines not clipped. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1671";
+/* HVAC Allstars — offline cache (v1672: Clock In always opens hub. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1672";
 const CORE = [
 "./",
 "./index.html",
@@ -35,6 +35,7 @@ const CORE = [
 "./hold-zero-feedback.js?v=3",
 "./clock-form.js?v=4",
 "./clock-fix.js",
+"./clock-in-floor.js?v=54",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
