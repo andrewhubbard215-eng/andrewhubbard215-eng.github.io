@@ -100,3 +100,11 @@ BROKE: None — index.html ?v= match sw.js CORE and live Pages. SW register ?v=1
 FIXED: None (versions already match). sku.js branding-only. Vocational only. Parts LEFT. No combat.
 STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
 TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
+
+DATE: 2026-12-15 playtest
+LIVE: v3.5.1415 / SW v1677
+PLAYED: Clock In PASS. Shop floor → Sandbox DX (parts LEFT, LOTO/hold-zero banners, HUB). Modes live (Manifold/Meter/Electrical/Exam/Service/Mini-split). No crash. Layout fills. No leftover box. Directions visible.
+BROKE: None.
+FIXED: Version-strip vocational tighten — Board-code + PS prove path first. Door sticker is law. Gloves / feel lines / equalized ≠ charge / never jump reinforced. Bumped to 3.5.1415 / SW v1677. sku.js branding-only. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
+TOMORROW: Time full Manifold guided path. Confirm meter school chip vanish. Keep vocational only. Parts LEFT. No combat.
