@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1678: Door sticker is law + board-code/PS path on LOTO. Gloves on. Feel lines first. Equalized ≠ charge. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1678";
+/* HVAC Allstars — offline cache (v1679: Door sticker is law + board-code/PS path on LOTO. Gloves on. Feel lines first. Equalized ≠ charge. Vocational only. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1679";
 const CORE = [
 "./",
 "./index.html",
