@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1670: clearer early-release zero-prove. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1670";
+/* HVAC Allstars — offline cache (v1671: phone banners sticky + larger gauges/STOP text, less crowding. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1671";
 const CORE = [
 "./",
 "./index.html",
@@ -13,7 +13,7 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=61",
-"./phone-sandbox-fit.css?v=17",
+"./phone-sandbox-fit.css?v=18",
 "./phone-p0.css?v=18",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
