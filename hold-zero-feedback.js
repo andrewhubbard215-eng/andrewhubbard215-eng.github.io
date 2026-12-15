@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v3: clearer early-release — start over both must hold solid. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v4: clearer early-release — HOLD BOTH solid. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -128,7 +128,7 @@
           }
           var st = document.getElementById("sb-status");
           var chip = document.getElementById("sb-eq-chip");
-          var early = "RELEASED EARLY — start over. Both dials must hold solid green 0.0 full ~1s. Do not seat yet. Gloves on.";
+          var early = "RELEASED EARLY — start over. HOLD BOTH dials solid green 0.0 full ~1s. Gloves on. Do not seat yet.";
           if (st) st.textContent = early;
           if (chip) chip.textContent = early;
         }

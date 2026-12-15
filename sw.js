@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1675: Never jump a safety + Door sticker is law on strip. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1675";
+/* HVAC Allstars — offline cache (v1676: Never jump a safety. Gloves on. Door sticker is law on strip. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1676";
 const CORE = [
 "./",
 "./index.html",
@@ -32,7 +32,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=19",
-"./hold-zero-feedback.js?v=3",
+"./hold-zero-feedback.js?v=4",
 "./clock-form.js?v=4",
 "./clock-fix.js",
 "./clock-in-floor.js?v=55",
