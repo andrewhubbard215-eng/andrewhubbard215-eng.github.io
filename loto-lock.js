@@ -1,4 +1,4 @@
-/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 72px for gloves. v10: gloved-hand first clearer on lock. */
+/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 72px for gloves. v11: Door sticker is law + board-code/PS path on lock. */
 (function () {
   "use strict";
   window.ltLotoLocked = sessionStorage.getItem("ltLoto") === "1";
@@ -13,8 +13,8 @@
     var st = document.getElementById("sb-status");
     if (st) {
       st.textContent = on
-        ? "LOTO locked. METER outdoor 24V R-C / Y BEFORE any hose. Prove ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0 (release early = start over). Then seat LEFT. After STABLE: GLOVED HAND FIRST on lines (liq warm / suc cool/sweating) before any SH/SC. Both hot or both cold = STOP — do not add gas."
-        : "LOTO unlocked for next ticket. Tap LOCK LOTO first before tools or seat. Meter 24V before hose. Gloves on — feel lines first.";
+        ? "LOTO locked. METER outdoor 24V R-C / Y BEFORE any hose. Prove ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0 (release early = start over). Then seat LEFT. After STABLE: GLOVED HAND FIRST on lines (liq warm / suc cool/sweating) before any SH/SC. Both hot or both cold = STOP — do not add gas. Door sticker is law. Board-code + PS prove path first."
+        : "LOTO unlocked for next ticket. Tap LOCK LOTO first before tools or seat. Meter 24V before hose. Gloves on — feel lines first. Door sticker is law.";
       st.style.display = "block";
     }
   }
@@ -47,7 +47,7 @@
       rp.style.cssText = "position:fixed;top:158px;right:8px;z-index:9999;background:#1e40af;color:#fff;border:none;padding:14px 16px;font-size:18px;font-weight:bold;border-radius:10px;min-width:80px;min-height:80px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
       rp.onclick = function () {
         var st = ensureStatus();
-        var msg = "RE-PROVE ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0. Release early = start over. Both hold. METER 24V before hose. Then seat LEFT. After STABLE: gloved hand first on lines.";
+        var msg = "RE-PROVE ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0. Release early = start over. Both hold. METER 24V before hose. Then seat LEFT. After STABLE: gloved hand first on lines. Door sticker is law.";
         if (!window.ltLotoLocked) msg = "LOTO FIRST — lock power, then " + msg;
         st.textContent = msg;
         st.style.display = "block";
@@ -68,7 +68,7 @@
       ev.preventDefault();
       ev.stopPropagation();
       var st = ensureStatus();
-      st.textContent = "LOTO FIRST — lock power before tools or seat. Tap LOCK LOTO. Meter 24V before hose. Gloves on.";
+      st.textContent = "LOTO FIRST — lock power before tools or seat. Tap LOCK LOTO. Meter 24V before hose. Gloves on. Door sticker is law.";
       st.style.display = "block";
     }
   }
@@ -78,7 +78,7 @@
     if (window.ltLotoLocked) setLocked(true);
     else {
       var st = ensureStatus();
-      st.textContent = "LOTO unlocked. Tap LOCK LOTO first before any tools or seat. Meter 24V before hose. Gloves on — feel lines first.";
+      st.textContent = "LOTO unlocked. Tap LOCK LOTO first before any tools or seat. Meter 24V before hose. Gloves on — feel lines first. Door sticker is law.";
       st.style.display = "block";
     }
   }
