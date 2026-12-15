@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1685: 72px feel-confirm glove button. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1685";
+/* HVAC Allstars — offline cache (v1686: SW register matched. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1686";
 const CORE = [
 "./",
 "./index.html",
