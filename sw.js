@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1682: feel-lines confirm button after stable before SH/SC. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1682";
+/* HVAC Allstars — offline cache (v1683: gloves-on feel-confirm button clarity. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1683";
 const CORE = [
 "./",
 "./index.html",

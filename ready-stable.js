@@ -50,14 +50,14 @@
       ban.setAttribute("role", "status");
       ban.style.cssText = "display:none;margin:8px 0;padding:16px 18px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:22px;line-height:1.3;border:5px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;animation:sb-pulse 1.2s ease-in-out infinite;";
       ban.innerHTML = "FEEL LINES FIRST — gloved hand on the lines. Liquid warm, suction cool or sweating. BOTH HOT or BOTH COLD = STOP — do not add gas. Numbers after you feel them. Then SH/SC. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT only. Next ticket RE-PROVE ZERO." +
-        '<br><button id="feel-confirm" style="margin-top:10px;min-height:64px;padding:10px 16px;font-size:18px;font-weight:bold;background:#059669;color:#fff;border:3px solid #34d399;border-radius:6px;cursor:pointer;">Felt lines (gloved) — now SH/SC</button>';
+        '<br><button id="feel-confirm" style="margin-top:10px;min-height:64px;padding:10px 16px;font-size:18px;font-weight:bold;background:#059669;color:#fff;border:3px solid #34d399;border-radius:6px;cursor:pointer;">GLOVES ON — Felt lines (liq warm / suc cool) — now SH/SC</button>';
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st.nextSibling);
       else root.insertBefore(ban, root.firstChild);
       var btn = ban.querySelector("#feel-confirm");
       if (btn) btn.onclick = function () {
         if (st) st.textContent = (st.textContent || "").replace(/FEEL LINES FIRST[^.]*/, "FELT LINES CONFIRMED — gloved. Liquid warm / suction cool. Now read SH/SC. Both hot or both cold = STOP.") + " · Felt confirmed.";
-        btn.textContent = "Felt confirmed — proceed SH/SC";
+        btn.textContent = "GLOVES ON — Felt confirmed — proceed SH/SC";
         btn.style.background = "#166534";
         window.LTFeelConfirmed = true;
       };
