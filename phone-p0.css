@@ -1,0 +1,15 @@
+@media (max-width: 900px){#screen-title:not(.active){display: none !important;height: 0 !important;overflow: hidden !important;}
+#screen-hub.screen.active{display: block !important;position: relative !important;overflow-y: auto !important;overflow-x: hidden !important;-webkit-overflow-scrolling: touch;height: 100dvh !important;max-height: 100dvh !important;min-height: 0 !important;background: #14171a !important;}
+html:has(#screen-hub.active),
+body:has(#screen-hub.active){overflow: hidden !important;height: 100dvh !important;}
+#sandbox-root #sb-status,
+#sandbox-root #sb-fault{flex: 0 0 auto !important;order: 6 !important;max-height: none !important;min-height: 48px !important;overflow: visible !important;white-space: normal !important;font-size: 15px !important;line-height: 1.35 !important;margin: 0 !important;padding: 8px 10px !important;}
+#sandbox-root .sb-layout{display: grid !important;grid-template-columns: 84px minmax(0, 1fr) !important;height: 100dvh !important;overflow: hidden !important;}
+#sandbox-root .sb-palette,#sandbox-root aside.sb-palette,#sandbox-root [data-parts-tray]{grid-column: 1 !important;width: 84px !important;max-width: 84px !important;overflow-y: auto !important;border-right: 2px solid #CE0034 !important;background: #10161c !important;}
+#sandbox-root .sb-palette [data-part],#sandbox-root #sb-bin .sb-item{min-height: 48px !important;font-size: 12px !important;touch-action: pan-y !important;}
+#sandbox-root #sb-canvas-wrap{max-height: 36vh !important;}
+#sandbox-root .sb-gauges{max-height: 32vh !important;}
+}
+@media (max-width: 400px) {
+  #sandbox-root .sb-palette [data-part]::after { content: " L"; font-size: 9px; opacity: 0.75; }
+}
