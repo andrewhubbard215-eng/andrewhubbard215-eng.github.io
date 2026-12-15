@@ -1,4 +1,4 @@
-/* Clock-in floor v50 — Saturday no-cool sheet paints. Service shell so start() paints. No remote blob. */
+/* Clock-in floor v51 — Saturday no-cool sheet paints. Service shell so start() paints. No remote blob. Clock In binds to hub. */
 (function () {
   function show(id) {
     document.querySelectorAll(".screen").forEach(function (s) {
@@ -212,6 +212,15 @@
       );
     });
   }
+  function bindClockIn() {
+    var btn = document.getElementById("clock-in");
+    if (!btn || btn.getAttribute("data-lt-bound") === "51") return;
+    btn.setAttribute("data-lt-bound", "51");
+    btn.addEventListener("click", function (e) {
+      if (e) e.preventDefault();
+      goHub();
+    });
+  }
   function rootPatch(id, loadingRe, btnId, copy) {
     var el = document.getElementById(id);
     if (!el) return;
@@ -268,11 +277,13 @@
     rootPatch("sandbox-root", /Loading system bay/, "sb-load-hub", "Loading system bay\u2026 seat LEFT when the gauges paint.");
     rootPatch("electrical-root", /Loading land lugs/, "el-load-hub", "Loading land lugs\u2026 chips LEFT.");
     bindCards();
+    bindClockIn();
     setInterval(bindCards, 1000);
+    setInterval(bindClockIn, 1000);
     setTimeout(openLabDoor, 500);
     setTimeout(openLabDoor, 1400);
   }
   afterBlob();
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bindCards);
-  else bindCards();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function(){ bindCards(); bindClockIn(); });
+  else { bindCards(); bindClockIn(); }
 })();
