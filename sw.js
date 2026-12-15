@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1684: gloves-on feel-confirm + SW align. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1684";
+/* HVAC Allstars — offline cache (v1685: 72px feel-confirm glove button. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1685";
 const CORE = [
 "./",
 "./index.html",
@@ -19,7 +19,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=40",
+"./ready-stable.js?v=41",
 "./no-cool-prove-sheet.js?v=6",
 "./board-codes-drill.js?v=4",
   "./loto-lock.js?v=11",
