@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1680: guided manifold reminder in status. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1680";
+/* HVAC Allstars — offline cache (v1681: feel-lines confirm button after stable. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1681";
 const CORE = [
 "./",
 "./index.html",
@@ -19,7 +19,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
-"./ready-stable.js?v=39",
+"./ready-stable.js?v=40",
 "./no-cool-prove-sheet.js?v=6",
 "./board-codes-drill.js?v=4",
   "./loto-lock.js?v=11",
