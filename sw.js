@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1679: Door sticker is law + board-code/PS path on LOTO. Gloves on. Feel lines first. Equalized ≠ charge. Vocational only. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1679";
+/* HVAC Allstars — offline cache (v1680: guided manifold reminder in status. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1680";
 const CORE = [
 "./",
 "./index.html",
@@ -27,7 +27,7 @@ const CORE = [
   "./pressure-switch-prove.js?v=3",
 "./service.js?v=1",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=99",
+"./shop-floor-copy.js?v=100",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
