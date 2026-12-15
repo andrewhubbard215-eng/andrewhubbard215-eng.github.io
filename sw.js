@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1673: revert Clock In hub bind (black screen). v1672: Clock In always opens hub. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1673";
+/* HVAC Allstars — offline cache (v1674: board-code drill prove path item. Vocational only. Parts LEFT. No combat. Gloves on. Feel lines first. Equalized ≠ charge. Door sticker is law. */
+const VER = "lt-allstars-v1674";
 const CORE = [
 "./",
 "./index.html",
@@ -13,15 +13,15 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=61",
-"./phone-sandbox-fit.css?v=17",
-"./phone-p0.css?v=19",
+"./phone-sandbox-fit.css?v=18",
+"./phone-p0.css?v=18",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=39",
 "./no-cool-prove-sheet.js?v=6",
-"./board-codes-drill.js?v=3",
+"./board-codes-drill.js?v=4",
   "./loto-lock.js?v=10",
   "./furnace-soo-prove.js?v=1",
   "./pressure-switch-prove.js?v=3",

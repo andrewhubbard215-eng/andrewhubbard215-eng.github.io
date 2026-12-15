@@ -1,0 +1,1 @@
+v3.5.1412 morning: Board-code drill +1 prove path item (hose/trap/vent → 24V → vacuum vs rating → switch LAST). Why-wrong teaches never jump. First-year walks the prove. Phone diamond/ladder/HUB stable. No crashes. SW v1674. Live shop floor. No combat.
