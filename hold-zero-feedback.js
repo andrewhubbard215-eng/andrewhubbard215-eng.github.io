@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v7: one-at-a-time hold OK if both prove. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v8: larger 32px HOLD progress for gloves. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -48,7 +48,7 @@
     if (!el) {
       el = document.createElement("div");
       el.id = id;
-      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:28px;padding:8px 14px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:90px;text-align:center;";
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:32px;padding:10px 16px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:110px;text-align:center;";
       el.textContent = "";
       cv.style.position = "relative";
       if (cv.parentNode) { cv.parentNode.style.position = "relative"; cv.parentNode.appendChild(el); }
@@ -74,7 +74,7 @@
       cv.classList.remove("holding-zero");
       cv.dataset.proven = "1";
       cv.style.opacity = "1";
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN ✓"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "22px";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "26px";
     }
     statusMsg();
   }
@@ -96,11 +96,11 @@
         progEl.style.background = "#7c2d12";
         progEl.style.color = "#fff";
         progEl.style.borderColor = "#fbbf24";
-        progEl.style.fontSize = "24px";
+        progEl.style.fontSize = "32px";
         function tickProg() {
           if (!progress[side] || holds[side]) return;
           var elapsed = Date.now() - startT;
-          progEl.textContent = "HOLD " + (elapsed/1000).toFixed(1) + "s — DO NOT RELEASE";
+          progEl.textContent = "HOLD " + (elapsed/1000).toFixed(1) + "s \u2014 DO NOT RELEASE";
           if (elapsed < 1000) timers[side + "raf"] = requestAnimationFrame(tickProg);
           else prove(side);
         }
@@ -122,11 +122,11 @@
           var p = document.getElementById(cv.id + "-prog");
           if (p) {
             if (heldMs > 0 && heldMs < 1000) {
-              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s — START OVER. Both hold solid 0.0";
+              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s \u2014 START OVER. Both hold solid 0.0";
               p.style.background = "#7f1d1d";
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
-              p.style.fontSize = "20px";
+              p.style.fontSize = "24px";
               p.classList.add("early-release");
               setTimeout(function () { if (p && !holds[side] && !progress[side]) { p.textContent = ""; p.classList.remove("early-release"); } }, 2500);
             } else {
@@ -135,7 +135,7 @@
           }
           var st = document.getElementById("sb-status");
           var chip = document.getElementById("sb-eq-chip");
-          var early = "RELEASED EARLY — start over. HOLD BOTH dials FULL green bar solid 0.0 full ~1s (one then other OK). Gloves on. Do not seat yet. Door sticker is law.";
+          var early = "RELEASED EARLY \u2014 start over. HOLD BOTH dials FULL green bar solid 0.0 full ~1s (one then other OK). Gloves on. Do not seat yet. Door sticker is law.";
           if (st) { st.textContent = early; st.classList.add("early-release"); setTimeout(() => st.classList.remove("early-release"), 2000); }
           if (chip) chip.textContent = early;
         }
