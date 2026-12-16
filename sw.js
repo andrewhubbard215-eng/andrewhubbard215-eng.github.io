@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1693: hold one-then-other clarify. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1693";
+/* HVAC Allstars — offline cache (v1694: hold one-then-other clarify. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1694";
 const CORE = [
 "./",
 "./index.html",
@@ -36,7 +36,7 @@ const CORE = [
 "./hold-zero-feedback.js?v=7",
 "./clock-form.js?v=4",
 "./clock-fix.js",
-"./clock-in-floor.js?v=55",
+"./clock-in-floor.js?v=56",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
