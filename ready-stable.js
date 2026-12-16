@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v37: glove-size feel-confirm button (72px min) so phone techs cannot miss the lock. Vocational only. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v38: larger 24px WAIT STABLE countdown for gloved hands so phone techs cannot miss the lock. Vocational only. */
 /*@keyframes lotoPulse{0%,100%{border-color:#f87171;box-shadow:0 0 0 0 #f87171aa;}50%{border-color:#fca5a5;box-shadow:0 0 12px 4px #f87171;}}*/
 
 (function () {
@@ -112,13 +112,14 @@
       if (ban) ban.style.display = "block";
     } else {
       var left = Math.ceil((READY_MS - el) / 1000);
-      st.textContent = base + " — STABLE in " + left + "s. No numbers yet — wait STABLE then FEEL LINES. Both hot or both cold = STOP — do not add gas. Equalized ≠ charge — DO NOT RECOVER. Next ticket re-prove ZERO. Parts LEFT.";
+      st.textContent = base + " — STABLE in " + left + "s. WAIT. No numbers yet — wait STABLE then FEEL LINES with gloved hand. Both hot or both cold = STOP — do not add gas. Equalized ≠ charge — DO NOT RECOVER. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#ffffff";
       st.style.fontWeight = "bold";
       st.style.background = "#1e3a8a";
-      st.style.border = "4px solid #fbbf24";
-      st.style.padding = "10px 12px";
-      st.style.fontSize = "20px";
+      st.style.border = "5px solid #fbbf24";
+      st.style.padding = "14px 16px";
+      st.style.fontSize = "24px";
+      st.style.lineHeight = "1.25";
       st.style.textShadow = "0 1px 2px #000";
       if (ban) ban.style.display = "none";
     }
