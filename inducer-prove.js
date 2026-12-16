@@ -1,103 +1,76 @@
-/* Inducer prove sheet — call for heat, motor, hose/trap/vent, 24V, vacuum, switch LAST. */
+/* Inducer diagnostics prove sheet — motor, vacuum, hose/trap/vent before switch. Vocational only. Door sticker is law. */
 (function () {
   "use strict";
   var STEPS = [
-    {
-      ask: "No heat. Thermostat is calling. What has to happen before the ignitor?",
-      good: "Inducer starts and proves draft. Ignitor does not come on until the pressure switch closes.",
-      bad: "Jump the pressure switch so the ignitor comes on now.",
-      why: "A jumped switch lights into a dead vent. Inducer first, prove draft, then ignition."
-    },
-    {
-      ask: "Inducer is dead quiet. Next meter move?",
-      good: "Voltage at the inducer plug on a call for heat. No voltage: board output or harness. Voltage and no spin: motor or cap.",
-      bad: "Replace the board because the inducer did not start.",
-      why: "A dead motor or open harness looks like a bad board. Meter the plug before you condemn the board."
-    },
-    {
-      ask: "Inducer hums, will not spin. What do you check before a new motor?",
-      good: "Amp draw against the nameplate, wheel free, and the cap if it has one. A locked wheel pulls high amps and trips.",
-      bad: "Swap the pressure switch. The hum is the switch.",
-      why: "The switch does not spin the wheel. Hums are motor, cap, or a bound wheel."
-    },
-    {
-      ask: "Inducer spins. Switch stays open. Order of prove?",
-      good: "Hose and trap, then vent termination, then 24V across the switch, then manometer vs the rating on the switch. Switch last.",
-      bad: "Replace the switch first. Spinning means the vent is fine.",
-      why: "Water in the trap, a kinked hose, or a blocked vent fake an open switch every winter. Path before parts."
-    },
-    {
-      ask: "Switch rating on the door is -0.50 in. w.c. Manometer on the inducer tap reads -0.20 in. w.c. with the wheel spinning. Switch is open. Next move?",
-      good: "Draft is short of the rating. Recheck the hose, trap, and vent termination. Do not replace the switch while vacuum is below the close point.",
-      bad: "Replace the pressure switch. The manometer already proved the board is lying.",
-      why: "A switch that is open at -0.20 when it is rated to close at -0.50 is doing its job. Weak draft is hose, trap, vent, or a weak wheel — switch last."
-    }
+    { ask: "Call for heat. Inducer does not start. First check?", good: "Meter 24V to the inducer motor. No voltage = board or wiring. Voltage + no spin = bad motor or seized.", bad: "Replace the pressure switch first.", why: "Inducer must run before any draft prove. Switch is last." },
+    { ask: "Inducer is spinning. How do you prove draft?", good: "Clear the hose, trap, and vent first. Then meter vacuum at the switch tap vs the door-sticker rating.", bad: "Jump the pressure switch to see if it lights.", why: "Blocked hose or trap holds the switch open. Prove the path. Never jump a safety." },
+    { ask: "Vacuum is low. Next?", good: "Check for restricted vent, collapsed hose, or dirty inducer wheel. Match vacuum to the sticker rating before touching the switch.", bad: "Assume the switch is bad and replace it.", why: "Switch is the last part. Hose, trap, vent, and inducer come first." },
+    { ask: "Inducer amp draw is high. What does that mean?", good: "Wheel is dirty or bearings are failing. Clean or replace the inducer assembly. Do not ignore high amps.", bad: "High amps mean the board is weak. Ignore and continue.", why: "High amps kill the motor and can trip the board. Fix the mechanical problem." },
+    { ask: "Pressure switch never closes even with good vacuum. Last step?", good: "Now replace the switch. You proved hose, trap, vent, vacuum, and motor first.", bad: "Jump it permanently so the furnace runs.", why: "Safety last. Permanent jump is how you get CO in the house." }
   ];
+  var i = 0, score = 0, tried = 0, whyMsg = "";
 
-  function sheet() {
-    var old = document.getElementById("inducer-prove-sheet");
-    if (old) old.remove();
-    var root = document.createElement("div");
-    root.id = "inducer-prove-sheet";
-    root.style.cssText = "position:fixed;inset:0;z-index:80;background:#0c121c;color:#e8eef6;overflow:auto;padding:16px 16px 48px;font:15px/1.4 system-ui,sans-serif";
-    var i = 0;
-    function paint() {
-      var s = STEPS[i];
-      root.innerHTML =
-        "<p style='margin:0 0 8px;letter-spacing:.08em;font-size:12px;color:#9bb'>INDUCER PROVE · " + (i + 1) + " / " + STEPS.length + "</p>" +
-        "<h2 style='margin:0 0 8px;font-size:20px'>Inducer before ignition</h2>" +
-        "<p>" + s.ask + "</p>" +
-        "<button type='button' data-ok='1' style='display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border-radius:8px;border:1px solid #3d6'>" + s.good + "</button>" +
-        "<button type='button' data-ok='0' style='display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border-radius:8px;border:1px solid #633'>" + s.bad + "</button>" +
-        "<p id='inducer-why' style='min-height:3em;color:#f4e7c8'>Hose / trap / vent → 24V across → vacuum vs rating → switch last.</p>" +
-        "<button type='button' id='inducer-back' style='margin-top:12px;padding:10px 14px'>Shop floor</button>";
-      root.querySelectorAll("[data-ok]").forEach(function (b) {
-        b.onclick = function () {
-          var ok = b.getAttribute("data-ok") === "1";
-          var why = document.getElementById("inducer-why");
-          if (!why) return;
-          if (ok) {
-            why.textContent = "RIGHT — " + s.good;
-            if (i < STEPS.length - 1) {
-              setTimeout(function () { i += 1; paint(); }, 700);
-            } else {
-              why.textContent = "RIGHT — path proved. Switch is last, and only if hose, trap, vent, voltage, and vacuum all check out.";
-            }
-          } else {
-            why.textContent = "WRONG — " + s.why + " Right path: " + s.good;
-          }
-        };
-      });
-      root.querySelector("#inducer-back").onclick = function () { root.remove(); };
-    }
-    document.body.appendChild(root);
-    paint();
-  }
-
-  function mountCard() {
-    if (document.getElementById("inducer-prove-card")) return true;
-    var nav = document.querySelector(".hub-nav, #hub-options");
-    if (!nav) return false;
+  function mount() {
+    var root = document.getElementById("electrical-root") || document.getElementById("screen-electrical") || document.body;
+    if (document.getElementById("inducer-prove-btn")) return;
     var btn = document.createElement("button");
-    btn.className = "mode-card";
-    btn.id = "inducer-prove-card";
-    btn.type = "button";
-    btn.innerHTML = "<h3>Inducer prove</h3><p>Call → motor → hose/trap/vent → 24V → vacuum → switch LAST</p>";
-    btn.onclick = function (e) {
-      e.preventDefault();
-      sheet();
-    };
-    var ps = Array.prototype.find.call(nav.querySelectorAll(".mode-card, a.mode-card"), function (el) {
-      return /PS prove|Furnace SOO/i.test(el.textContent || "");
-    });
-    if (ps && ps.nextSibling) nav.insertBefore(btn, ps.nextSibling);
-    else nav.appendChild(btn);
-    return true;
+    btn.id = "inducer-prove-btn";
+    btn.className = "btn";
+    btn.textContent = "Inducer Prove Sheet";
+    btn.style.margin = "8px";
+    btn.onclick = openSheet;
+    var modes = root.querySelector(".el-modes, .modes, header") || root;
+    modes.appendChild(btn);
   }
 
-  var n = 0;
-  var t = setInterval(function () {
-    n += 1;
-    if (mountCard() || n > 50) clearInterval(t);
-  }, 400);
+  function openSheet() {
+    var old = document.getElementById("inducer-prove-wrap");
+    if (old) old.remove();
+    i = 0; score = 0; tried = 0; whyMsg = "";
+    var wrap = document.createElement("div");
+    wrap.id = "inducer-prove-wrap";
+    wrap.style.cssText = "position:fixed;inset:0;background:#0f172a;color:#e2e8f0;z-index:9999;overflow:auto;padding:16px;font:16px/1.4 system-ui";
+    wrap.innerHTML = '<h2 style="margin:0 0 12px">Inducer Diagnostics</h2><p id="ind-ask"></p><div id="ind-choices"></div><p id="ind-why" style="color:#fbbf24"></p><p id="ind-score"></p><button id="ind-close" class="btn">Close</button>';
+    document.body.appendChild(wrap);
+    document.getElementById("ind-close").onclick = function () { wrap.remove(); };
+    ask();
+  }
+
+  function ask() {
+    if (i >= STEPS.length) {
+      document.getElementById("ind-ask").textContent = "Done. " + score + " / " + STEPS.length + " correct. Path: motor 24V → spin → clear hose/trap/vent → vacuum vs sticker → switch LAST. Never jump.";
+      document.getElementById("ind-choices").innerHTML = "";
+      return;
+    }
+    var s = STEPS[i];
+    document.getElementById("ind-ask").textContent = s.ask;
+    var ch = document.getElementById("ind-choices");
+    ch.innerHTML = "";
+    var order = Math.random() > 0.5 ? [s.good, s.bad] : [s.bad, s.good];
+    order.forEach(function (txt) {
+      var b = document.createElement("button");
+      b.className = "btn";
+      b.style.display = "block";
+      b.style.margin = "8px 0";
+      b.style.width = "100%";
+      b.style.minHeight = "64px";
+      b.textContent = txt;
+      b.onclick = function () { grade(txt === s.good, s.why); };
+      ch.appendChild(b);
+    });
+    document.getElementById("ind-why").textContent = whyMsg;
+    document.getElementById("ind-score").textContent = "Score: " + score + " / " + tried;
+  }
+
+  function grade(right, why) {
+    tried++;
+    if (right) score++;
+    whyMsg = (right ? "Right. " : "Wrong. ") + why;
+    i++;
+    setTimeout(ask, 900);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
+  else mount();
+  setTimeout(mount, 1500);
 })();

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1690: force load tonight's commits. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1691";
+/* HVAC Allstars — offline cache (v1692: inducer prove sheet. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1692";
 const CORE = [
 "./",
 "./index.html",
@@ -25,6 +25,7 @@ const CORE = [
   "./loto-lock.js?v=11",
   "./furnace-soo-prove.js?v=1",
   "./pressure-switch-prove.js?v=3",
+  "./inducer-prove.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=10",
 "./shop-floor-copy.js?v=100",
