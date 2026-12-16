@@ -1,3 +1,11 @@
+DATE: 2026-12-16 playtest
+LIVE: v3.5.1435 / SW v1698
+PLAYED: Clock In PASS. Shop floor Manifold/Meter/Service reachable. Manifold opens sandbox (parts LEFT, seat notes, equalized gauges, HUB). Meter school: direction bar BLACK→COM RED→VΩ at top, Equip ground chip present. No crash. Layout fills PC. No leftover box. Directions visible. Drops not blocked in test.
+BROKE: None (no crash, leftover box, hidden directions, PC layout, or blocked drop).
+FIXED: Clearer manifold guided doThis/why/lookFor in status tip (hang → seat 4 LEFT → hook → cap → purge → start → wait → read → clamp → math). Vocational playability. Bumped shop-floor-copy to v101, version-strip 3.5.1435, SW v1698. sku.js branding-only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold end-to-end timing (needles move + digital readable). Meter school Equip ground chip vanish confirm on land. Next ticket changes fault.
+TOMORROW: Time full Manifold path after hard refresh. Confirm chip vanish. Keep vocational only. Parts LEFT. No combat.
+
 DATE: 2026-12-07 playtest
 LIVE: v3.5.1299 / SW v1560
 PLAYED: Clock In PASS. Shop floor modes reachable. Sandbox loads (parts LEFT, faults listed, HUB visible). No crash. Manifold/Meter cards added.

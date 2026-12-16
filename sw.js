@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1697: clearer parts LEFT rail callout. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1697";
+/* HVAC Allstars — offline cache (v1698: clearer manifold guided doThis/why/lookFor. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1698";
 const CORE = [
 "./",
 "./index.html",
@@ -28,7 +28,7 @@ const CORE = [
   "./inducer-prove.js?v=1",
 "./service.js?v=1",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=100",
+"./shop-floor-copy.js?v=101",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
