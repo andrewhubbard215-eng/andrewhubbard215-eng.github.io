@@ -162,7 +162,7 @@
     if (m === "epa608") {
       show("epa608");
       var E = window.Epa608Tutor || window.Epa608;
-      if (E && typeof E.start === "function") { try { E.start(document.getElementById("epa608-root")); } catch (_) {} }
+      if (E && typeof E.start === "function") { try { E.start(document.getElementById("epa608-root"), { onHub: goHub }); } catch (_) {} }
       return;
     }
     if (m === "commandments") {
