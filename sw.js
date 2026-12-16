@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1696: removed HVAC Bros platformer. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1696";
+/* HVAC Allstars — offline cache (v1697: clearer parts LEFT rail callout. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1697";
 const CORE = [
 "./",
 "./index.html",
