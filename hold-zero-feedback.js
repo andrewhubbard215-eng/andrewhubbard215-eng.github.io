@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v6: flash early-release red, gloves confirm forced 72px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v7: one-at-a-time hold OK if both prove. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -38,7 +38,7 @@
     else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
     if (holds.high) parts.push("HIGH proven");
     else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
-    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0" : "HOLD BOTH dials FULL green bar ~1s until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must hold.";
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK)" : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must prove.";
     if (chip) chip.textContent = msg;
     if (st) st.textContent = msg;
   }
@@ -126,7 +126,7 @@
               p.style.background = "#7f1d1d";
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
-              p.style.fontSize = "18px";
+              p.style.fontSize = "20px";
               p.classList.add("early-release");
               setTimeout(function () { if (p && !holds[side] && !progress[side]) { p.textContent = ""; p.classList.remove("early-release"); } }, 2500);
             } else {
@@ -135,7 +135,7 @@
           }
           var st = document.getElementById("sb-status");
           var chip = document.getElementById("sb-eq-chip");
-          var early = "RELEASED EARLY — start over. HOLD BOTH dials FULL green bar solid 0.0 full ~1s. Gloves on. Do not seat yet. Door sticker is law.";
+          var early = "RELEASED EARLY — start over. HOLD BOTH dials FULL green bar solid 0.0 full ~1s (one then other OK). Gloves on. Do not seat yet. Door sticker is law.";
           if (st) { st.textContent = early; st.classList.add("early-release"); setTimeout(() => st.classList.remove("early-release"), 2000); }
           if (chip) chip.textContent = early;
         }

@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1692: inducer prove sheet. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1692";
+/* HVAC Allstars — offline cache (v1693: hold one-then-other clarify. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1693";
 const CORE = [
 "./",
 "./index.html",
@@ -33,7 +33,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=19",
-"./hold-zero-feedback.js?v=6",
+"./hold-zero-feedback.js?v=7",
 "./clock-form.js?v=4",
 "./clock-fix.js",
 "./clock-in-floor.js?v=55",
