@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v8: larger 32px HOLD progress for gloves. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v9: shop buttons ≥80px for gloved hands. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -14,6 +14,7 @@
     .holding-zero { animation: hold-pulse 0.4s ease-in-out infinite; box-shadow: 0 0 0 8px #fbbf24; }
     #feel-confirm, .btn { min-height: 72px !important; min-width: 72px !important; font-size: 15px; }
     .early-release { animation: early-flash 0.3s ease-in-out 4; }
+    .mode-card, .game-name-btn { min-height: 80px !important; font-size: 16px !important; padding: 16px 18px !important; }
   `;
   document.head.appendChild(style);
 })();
