@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1701: glove-friendly shop buttons ≥80px. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1701";
+/* HVAC Allstars — offline cache (v1702: 36px HOLD progress + ≥88px shop buttons for gloves. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1702";
 const CORE = [
 "./",
 "./index.html",
@@ -33,7 +33,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=19",
-"./hold-zero-feedback.js?v=9",
+"./hold-zero-feedback.js?v=10",
 "./clock-form.js?v=4",
 "./clock-fix.js",
 "./clock-in-floor.js?v=56",
