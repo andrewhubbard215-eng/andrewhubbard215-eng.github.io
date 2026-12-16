@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1688: hold-zero v6 flash early-release. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1688";
+/* HVAC Allstars — offline cache (v1689: force load tonight's commits. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1689";
 const CORE = [
 "./",
 "./index.html",

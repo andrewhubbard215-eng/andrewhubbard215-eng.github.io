@@ -116,3 +116,11 @@ BROKE: None (no crash, leftover box, hidden directions, PC layout, or blocked dr
 FIXED: Added guided manifold step reminder to status tip (hang → seat 4 LEFT → hook blue/red → cap yellow → purge → start → wait → read → clamp → math). Vocational playability. Bumped shop-floor-copy to v100, version-strip 3.5.1418, SW v1680. sku.js branding-only. Parts LEFT. No combat.
 STILL OPEN: Full guided manifold end-to-end timing. Meter school Equip ground chip vanish confirm. Next ticket fault change verify.
 TOMORROW: Confirm guided reminder on live. Time full paths. Keep vocational only. Parts LEFT. No combat.
+
+DATE: 2026-12-15 cache/SW foreman
+LIVE: v3.5.1427 / SW v1689
+PLAYED: N/A (cache bump).
+BROKE: Live Pages serving v3.5.1422 while main at v3.5.1426 / SW v1688. Tonight's commits (hold-zero v6 early-release flash, gloves confirm) not loading.
+FIXED: Bumped version-strip to 3.5.1427, SW VER to lt-allstars-v1689, register to sw.js?v=1689. CORE matched. sku.js branding-only. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
+TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
