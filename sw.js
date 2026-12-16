@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1687: hold-zero v5 gloves. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
-const VER = "lt-allstars-v1687";
+/* HVAC Allstars — offline cache (v1688: hold-zero v6 flash early-release. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. */
+const VER = "lt-allstars-v1688";
 const CORE = [
 "./",
 "./index.html",
@@ -32,7 +32,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=19",
-"./hold-zero-feedback.js?v=5",
+"./hold-zero-feedback.js?v=6",
 "./clock-form.js?v=4",
 "./clock-fix.js",
 "./clock-in-floor.js?v=55",

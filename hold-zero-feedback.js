@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v5: louder early-release. Gloves confirm ≥72px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v6: flash early-release red, gloves confirm forced 72px. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -7,8 +7,13 @@
       50% { box-shadow: 0 0 0 18px #f59e0b; }
       100% { box-shadow: 0 0 0 6px #fbbf24; }
     }
+    @keyframes early-flash {
+      0%, 100% { background: #7f1d1d; }
+      50% { background: #ef4444; }
+    }
     .holding-zero { animation: hold-pulse 0.4s ease-in-out infinite; box-shadow: 0 0 0 8px #fbbf24; }
-    #feel-confirm, .btn { min-height: 72px !important; font-size: 15px; }
+    #feel-confirm, .btn { min-height: 72px !important; min-width: 72px !important; font-size: 15px; }
+    .early-release { animation: early-flash 0.3s ease-in-out 4; }
   `;
   document.head.appendChild(style);
 })();
@@ -122,7 +127,8 @@
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
               p.style.fontSize = "18px";
-              setTimeout(function () { if (p && !holds[side] && !progress[side]) p.textContent = ""; }, 2500);
+              p.classList.add("early-release");
+              setTimeout(function () { if (p && !holds[side] && !progress[side]) { p.textContent = ""; p.classList.remove("early-release"); } }, 2500);
             } else {
               p.textContent = "";
             }
@@ -130,7 +136,7 @@
           var st = document.getElementById("sb-status");
           var chip = document.getElementById("sb-eq-chip");
           var early = "RELEASED EARLY — start over. HOLD BOTH dials FULL green bar solid 0.0 full ~1s. Gloves on. Do not seat yet. Door sticker is law.";
-          if (st) st.textContent = early;
+          if (st) { st.textContent = early; st.classList.add("early-release"); setTimeout(() => st.classList.remove("early-release"), 2000); }
           if (chip) chip.textContent = early;
         }
         statusMsg();
