@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v4: clearer early-release — HOLD BOTH solid. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v5: louder early-release. Gloves confirm ≥72px. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -8,6 +8,7 @@
       100% { box-shadow: 0 0 0 6px #fbbf24; }
     }
     .holding-zero { animation: hold-pulse 0.4s ease-in-out infinite; box-shadow: 0 0 0 8px #fbbf24; }
+    #feel-confirm, .btn { min-height: 72px !important; font-size: 15px; }
   `;
   document.head.appendChild(style);
 })();
@@ -128,7 +129,7 @@
           }
           var st = document.getElementById("sb-status");
           var chip = document.getElementById("sb-eq-chip");
-          var early = "RELEASED EARLY — start over. HOLD BOTH dials solid green 0.0 full ~1s. Gloves on. Do not seat yet.";
+          var early = "RELEASED EARLY — start over. HOLD BOTH dials FULL green bar solid 0.0 full ~1s. Gloves on. Do not seat yet. Door sticker is law.";
           if (st) st.textContent = early;
           if (chip) chip.textContent = early;
         }
