@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1707: cache bust for inducer-prove v2 + style.css sync + phone status. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1707";
+/* HVAC Allstars — offline cache (v1708: next-ticket re-prove ZERO reminder + cache bust. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1708";
 const CORE = [
 "./",
 "./index.html",
