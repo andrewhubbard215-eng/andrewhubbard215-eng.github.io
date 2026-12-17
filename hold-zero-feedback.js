@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v10: 36px HOLD progress for gloved hands. Shop buttons ≥88px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v11: 42px HOLD progress for gloved hands. Shop buttons ≥88px. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -49,7 +49,7 @@
     if (!el) {
       el = document.createElement("div");
       el.id = id;
-      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:36px;padding:10px 16px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:110px;text-align:center;";
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:42px;padding:10px 16px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:110px;text-align:center;";
       el.textContent = "";
       cv.style.position = "relative";
       if (cv.parentNode) { cv.parentNode.style.position = "relative"; cv.parentNode.appendChild(el); }
