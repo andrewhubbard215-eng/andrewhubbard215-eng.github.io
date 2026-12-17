@@ -1,11 +1,11 @@
-/* HVAC Allstars — offline cache (v1706: inducer prove sheet buttons ≥88px for gloved hands. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1706";
+/* HVAC Allstars — offline cache (v1707: cache bust for inducer-prove v2 + style.css sync + phone status. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1707";
 const CORE = [
 "./",
 "./index.html",
 "./icon-192.png",
 "./sku.js?v=17",
-"./style.css?v=155",
+"./style.css?v=156",
 "./svc-feedback-form.css?v=1",
 "./svc-rail.css?v=1",
 "./sandbox-layout.css?v=46",
@@ -25,7 +25,7 @@ const CORE = [
   "./loto-lock.js?v=11",
   "./furnace-soo-prove.js?v=1",
   "./pressure-switch-prove.js?v=3",
-  "./inducer-prove.js?v=1",
+  "./inducer-prove.js?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=10",
 "./shop-floor-copy.js?v=101",

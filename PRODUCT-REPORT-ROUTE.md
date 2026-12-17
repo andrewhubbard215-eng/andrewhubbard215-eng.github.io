@@ -1,3 +1,11 @@
+DATE: 2026-12-16 cache/SW foreman
+LIVE: v3.5.1443 / SW v1707
+PLAYED: N/A (cache bump).
+BROKE: SW register ?v=1703 lagged VER v1706; style.css CORE ?v=155 vs index ?v=156; inducer-prove.js content updated (88px buttons) but ?v=1 stale.
+FIXED: Bumped inducer-prove.js to ?v=2 in index + CORE; synced style.css CORE to ?v=156; SW VER to lt-allstars-v1707; register to sw.js?v=1707; version-strip to 3.5.1443. sku.js branding-only. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school Black→COM Red→VΩ land Equip ground chip vanish + direction bar top confirm. Next ticket changes fault.
+TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
+
 DATE: 2026-12-16 playtest
 LIVE: v3.5.1435 / SW v1698
 PLAYED: Clock In PASS. Shop floor Manifold/Meter/Service reachable. Manifold opens sandbox (parts LEFT, seat notes, equalized gauges, HUB). Meter school: direction bar BLACK→COM RED→VΩ at top, Equip ground chip present. No crash. Layout fills PC. No leftover box. Directions visible. Drops not blocked in test.
