@@ -1,11 +1,11 @@
 /* HVAC Allstars — offline cache (v1710: phone fault chips + run button 56px for gloves + cache bust. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1710";
+const VER = "lt-allstars-v1711";
 const CORE = [
 "./",
 "./index.html",
 "./icon-192.png",
 "./sku.js?v=17",
-"./style.css?v=156",
+"./style.css?v=157",
 "./svc-feedback-form.css?v=1",
 "./svc-rail.css?v=1",
 "./sandbox-layout.css?v=46",
