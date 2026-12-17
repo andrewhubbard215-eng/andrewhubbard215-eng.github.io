@@ -1,4 +1,4 @@
-/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 72px for gloves. v11: Door sticker is law + board-code/PS path on lock. */
+/* LOTO lock enforcement — no tools/seat until locked. Vocational only. Toggle for next ticket. Buttons 88px for gloves. v12: Door sticker is law + board-code/PS path on lock. */
 (function () {
   "use strict";
   window.ltLotoLocked = sessionStorage.getItem("ltLoto") === "1";
@@ -35,7 +35,7 @@
     btn.id = "lt-loto-btn";
     btn.type = "button";
     btn.textContent = window.ltLotoLocked ? "LOTO LOCKED" : "LOCK LOTO";
-    btn.style.cssText = "position:fixed;top:70px;right:8px;z-index:9999;background:" + (window.ltLotoLocked ? "#16a34a" : "#dc2626") + ";color:#fff;border:none;padding:16px 20px;font-size:18px;font-weight:bold;border-radius:10px;min-width:80px;min-height:80px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
+    btn.style.cssText = "position:fixed;top:70px;right:8px;z-index:9999;background:" + (window.ltLotoLocked ? "#16a34a" : "#dc2626") + ";color:#fff;border:none;padding:16px 20px;font-size:18px;font-weight:bold;border-radius:10px;min-width:88px;min-height:88px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
     btn.onclick = function () { setLocked(!window.ltLotoLocked); };
     root.appendChild(btn);
     // RE-PROVE helper
@@ -44,7 +44,7 @@
       rp.id = "lt-reprove-btn";
       rp.type = "button";
       rp.textContent = "RE-PROVE ZERO";
-      rp.style.cssText = "position:fixed;top:158px;right:8px;z-index:9999;background:#1e40af;color:#fff;border:none;padding:14px 16px;font-size:18px;font-weight:bold;border-radius:10px;min-width:80px;min-height:80px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
+      rp.style.cssText = "position:fixed;top:158px;right:8px;z-index:9999;background:#1e40af;color:#fff;border:none;padding:14px 16px;font-size:18px;font-weight:bold;border-radius:10px;min-width:88px;min-height:88px;box-shadow:0 4px 12px rgba(0,0,0,.5);";
       rp.onclick = function () {
         var st = ensureStatus();
         var msg = "RE-PROVE ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0. Release early = start over. Both hold. METER 24V before hose. Then seat LEFT. After STABLE: gloved hand first on lines. Door sticker is law.";
