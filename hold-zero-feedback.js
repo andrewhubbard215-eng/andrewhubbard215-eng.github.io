@@ -39,7 +39,7 @@
     else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
     if (holds.high) parts.push("HIGH proven");
     else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
-    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK)" : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must prove.";
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK)" : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must prove before any seat. NEXT TICKET = RE-PROVE ZERO.";
     if (chip) chip.textContent = msg;
     if (st) st.textContent = msg;
   }
