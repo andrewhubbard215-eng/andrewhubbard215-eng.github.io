@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1714: NEXT TICKET always re-prove ZERO + cache bust. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1714";
+/* HVAC Allstars — offline cache (v1715: NEXT TICKET always re-prove ZERO + cache bust. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1715";
 const CORE = [
 "./",
 "./index.html",
@@ -20,7 +20,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=42",
-"./no-cool-prove-sheet.js?v=7",
+"./no-cool-prove-sheet.js?v=8",
 "./board-codes-drill.js?v=4",
   "./loto-lock.js?v=11",
   "./furnace-soo-prove.js?v=1",
