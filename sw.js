@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1704: larger 24px WAIT STABLE countdown for gloved hands. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1704";
+/* HVAC Allstars — offline cache (v1705: inducer prove sheet buttons ≥88px for gloved hands. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1705";
 const CORE = [
 "./",
 "./index.html",

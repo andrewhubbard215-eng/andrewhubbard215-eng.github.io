@@ -18,6 +18,9 @@
     btn.className = "btn";
     btn.textContent = "Inducer Prove Sheet";
     btn.style.margin = "8px";
+    btn.style.minHeight = "88px";
+    btn.style.fontSize = "18px";
+    btn.style.padding = "12px 16px";
     btn.onclick = openSheet;
     var modes = root.querySelector(".el-modes, .modes, header") || root;
     modes.appendChild(btn);
@@ -30,7 +33,7 @@
     var wrap = document.createElement("div");
     wrap.id = "inducer-prove-wrap";
     wrap.style.cssText = "position:fixed;inset:0;background:#0f172a;color:#e2e8f0;z-index:9999;overflow:auto;padding:16px;font:16px/1.4 system-ui";
-    wrap.innerHTML = '<h2 style="margin:0 0 12px">Inducer Diagnostics</h2><p id="ind-ask"></p><div id="ind-choices"></div><p id="ind-why" style="color:#fbbf24"></p><p id="ind-score"></p><button id="ind-close" class="btn">Close</button>';
+    wrap.innerHTML = '<h2 style="margin:0 0 12px">Inducer Diagnostics</h2><p id="ind-ask"></p><div id="ind-choices"></div><p id="ind-why" style="color:#fbbf24"></p><p id="ind-score"></p><button id="ind-close" class="btn" style="min-height:88px;font-size:18px;padding:12px 16px;margin-top:12px;">Close</button>';
     document.body.appendChild(wrap);
     document.getElementById("ind-close").onclick = function () { wrap.remove(); };
     ask();
@@ -53,7 +56,9 @@
       b.style.display = "block";
       b.style.margin = "8px 0";
       b.style.width = "100%";
-      b.style.minHeight = "64px";
+      b.style.minHeight = "88px";
+    b.style.fontSize = "18px";
+    b.style.padding = "12px 16px";
       b.textContent = txt;
       b.onclick = function () { grade(txt === s.good, s.why); };
       ch.appendChild(b);
