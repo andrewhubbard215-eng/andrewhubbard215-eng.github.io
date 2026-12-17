@@ -1,0 +1,1 @@
+Morning 2026-12-17. Live play stable. Phone diamond + left rail drag + ladder readable. Shipped float-switch why-wrong step in No-Cool Prove Sheet. First-year tech proves pan empty before switch. Door sticker is law. Gloves on. Parts LEFT. No combat.
