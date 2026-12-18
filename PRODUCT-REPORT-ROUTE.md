@@ -1,3 +1,11 @@
+DATE: 2026-12-18 playtest
+LIVE: v3.5.1730 / SW v1731
+PLAYED: Clock In PASS. Shop floor Manifold/Meter/Service/Sandbox reachable. Manifold/Sandbox: parts LEFT, equalized gauges digital 218 psig, analog canvases, HUB directions, Start. Meter school: direction bar BLACK→COM RED→VΩ at top, Equip ground chip lands and vanishes. Service calls: ticket paints, Next ticket changes fault (Mrs. Delgado to Uncle Ray). No crash. Layout fills PC. No leftover box. Directions visible. Drops not blocked (click land works).
+BROKE: None (no crash, leftover box, hidden directions, PC layout, or blocked drop).
+FIXED: Synced version-strip to 3.5.1730, SW register to sw.js?v=1731, VER to lt-allstars-v1731 for cache. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Needles move + digital readable confirm. LOTO button visibility in some states.
+TOMORROW: Time full Manifold path after hard refresh. Confirm needles + digital. Keep vocational only. Parts LEFT. No combat.
+
 DATE: 2026-12-17 cache/SW foreman
 LIVE: v3.5.1723 / SW v1723
 PLAYED: N/A (cache bump).
