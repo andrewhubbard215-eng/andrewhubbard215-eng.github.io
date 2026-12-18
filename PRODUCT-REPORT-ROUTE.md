@@ -1,3 +1,11 @@
+DATE: 2026-12-17 cache/SW foreman
+LIVE: v3.5.1723 / SW v1723
+PLAYED: N/A (cache bump).
+BROKE: Live root stuck on v3.5.1448 SW cache; tonight's commits not loading.
+FIXED: Bumped SW VER to lt-allstars-v1723; register to sw.js?v=1723; version-strip to 3.5.1723. Asset ?v= matched CORE. sku.js branding-only. Vocational only. Parts LEFT. No combat.
+STILL OPEN: Full guided manifold (hang→seat→hook blue/red→cap yellow→purge→start→wait→read→clamp→math→call) not timed end-to-end. Meter school land Equip ground chip vanish confirm. Next ticket changes fault.
+TOMORROW: Hard-refresh confirm Clock In + latest load. Keep vocational only. Parts LEFT. No combat.
+
 DATE: 2026-12-17 playtest
 LIVE: v3.5.1448
 PLAYED: Clock In PASS. Shop floor Manifold/Meter/Service reachable. Manifold opens sandbox (parts LEFT, seat notes, equalized gauges, HUB). Meter school: direction bar BLACK→COM RED→VΩ at top, Equip ground chip present. Service calls ticket paints (Mrs. Delgado, warm AC). No crash. Layout fills PC. No leftover box. Directions visible. Drops not blocked in test.
