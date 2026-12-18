@@ -157,3 +157,16 @@
   }
   setTimeout(statusMsg, 800);
 })();
+
+/* Clear vocational SH/SC formula — glove readable. Parts LEFT. No combat. */
+(function () {
+  "use strict";
+  function clearFormula() {
+    var el = document.getElementById("sb-formula");
+    if (!el) return;
+    var good = "SH = suction line T − dew point. SC = start of boiling − liquid line T. TXV: charge by SC 8–14° (SH check 8–14°). Unit off = standing only — no SH/SC.";
+    if (el.textContent !== good) el.textContent = good;
+  }
+  setInterval(clearFormula, 800);
+  setTimeout(clearFormula, 400);
+})();
