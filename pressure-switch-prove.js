@@ -37,17 +37,17 @@
   function draw(wrap) {
     var step = STEPS[i];
     if (!step) {
-      wrap.innerHTML = "<header><strong>PS Prove complete</strong></header><p>Score " + score + "/" + tried + ". Hose/trap/vent → 24V → vacuum vs rating → switch LAST.</p><button class='btn' id='ps-close' style='min-height:64px;padding:12px 16px;font-size:18px;'>Close</button>";
+      wrap.innerHTML = "<header><strong>PS Prove complete</strong></header><p>Score " + score + "/" + tried + ". Hose/trap/vent → 24V → vacuum vs rating → switch LAST.</p><button class='btn' id='ps-close' style='min-height:88px;padding:12px 16px;font-size:18px;'>Close</button>";
       wrap.querySelector("#ps-close").onclick = function () { wrap.remove(); };
       return;
     }
     wrap.innerHTML =
-      "<header><strong>Pressure-Switch Prove</strong> <span class='muted'>switch LAST</span><button class='btn' id='ps-close' style='margin-left:auto;min-height:64px;padding:12px 16px;font-size:18px;'>Close</button></header>" +
+      "<header><strong>Pressure-Switch Prove</strong> <span class='muted'>switch LAST</span><button class='btn' id='ps-close' style='margin-left:auto;min-height:88px;padding:12px 16px;font-size:18px;'>Close</button></header>" +
       "<p class='eyebrow'>" + (i + 1) + " of " + STEPS.length + "</p>" +
       "<p>" + step.ask + "</p>" +
       "<div class='el-locker-opts'>" +
-      "<button class='btn' style='min-height:64px;padding:14px 18px;font-size:18px;min-width:64px;' data-ok='1'>" + step.good + "</button>" +
-      "<button class='btn' style='min-height:64px;padding:14px 18px;font-size:18px;min-width:64px;' data-ok='0'>" + step.bad + "</button>" +
+      "<button class='btn' style='min-height:88px;padding:14px 18px;font-size:18px;min-width:64px;' data-ok='1'>" + step.good + "</button>" +
+      "<button class='btn' style='min-height:88px;padding:14px 18px;font-size:18px;min-width:64px;' data-ok='0'>" + step.bad + "</button>" +
       "</div>" +
       "<p class='hub-chip' style='margin-top:12px'>" + (whyMsg || "Door sticker is law. Never invent a rating.") + "</p>" +
       "<p class='muted'>Score " + score + "/" + tried + "</p>";
