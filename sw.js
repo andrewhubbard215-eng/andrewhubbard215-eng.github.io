@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1730: clear SH/SC formula on glass + 64px HOLD for gloved hands. Vocational only. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1730";
+/* HVAC Allstars — offline cache (v1731: version sync. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1731";
 const CORE = [
 "./",
 "./index.html",
