@@ -44,3 +44,12 @@ position:relative !important; z-index:10 !important; background:rgba(11,18,32,0.
     margin:3px !important;
   }
 }
+
+/* v1735: glove-friendly fault chips always ≥56px */
+#sandbox-root #sb-faults .btn {
+  min-height: 56px !important;
+  min-width: 72px !important;
+  padding: 8px 12px !important;
+  font-size: 14px !important;
+  margin: 3px !important;
+}
