@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1745: Furnace SOO glove targets 88px. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1745";
+/* HVAC Allstars — offline cache (v1746: No-Cool Prove Sheet entry button 88px gloves. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1746";
 const CORE = [
 "./",
 "./index.html",
@@ -20,7 +20,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=44",
-"./no-cool-prove-sheet.js?v=9",
+"./no-cool-prove-sheet.js?v=10",
 "./board-codes-drill.js?v=4",
   "./loto-lock.js?v=12",
   "./furnace-soo-prove.js?v=2",
