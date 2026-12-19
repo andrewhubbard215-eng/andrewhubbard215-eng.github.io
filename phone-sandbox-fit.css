@@ -1,4 +1,4 @@
-/* Phone sandbox fit — glove targets + gauge readability. v21: status max-height 80px for long HUB lines on phone. Fault chips ≥64px. Glove targets stay 64px. */
+/* Phone sandbox fit — glove targets + gauge readability. v22: status font 16px for glove readability + max-height 80px for long HUB lines on phone. Fault chips ≥64px. Glove targets stay 64px. */
 @media (max-width: 900px) {
   #sandbox-root .sb-palette button,
   #sandbox-root aside.sb-palette .btn,
@@ -28,7 +28,7 @@
   }
   #sandbox-root .sb-status,
   #sandbox-root #sb-status {
-    font-size: 15px !important;
+    font-size: 16px !important;
     max-height: 80px !important;
     overflow-y: auto !important;
     -webkit-overflow-scrolling: touch !important;
