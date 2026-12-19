@@ -1,4 +1,4 @@
-/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v43: GLOVES ON confirm 88px + larger 24px WAIT STABLE countdown for gloved hands so phone techs cannot miss the lock. Vocational only. */
+/* Ready status: live run timer. After 2 min STABLE call SH/SC + fingerprint. Vocational only. v43: GLOVES ON confirm 88px + larger 24px WAIT STABLE countdown for gloved hands so phone techs cannot miss the lock. v1743: button 96px + must-confirm note. Vocational only. */
 /*@keyframes lotoPulse{0%,100%{border-color:#f87171;box-shadow:0 0 0 0 #f87171aa;}50%{border-color:#fca5a5;box-shadow:0 0 12px 4px #f87171;}}*/
 
 (function () {
@@ -49,8 +49,8 @@
       ban.id = "feel-lines-banner";
       ban.setAttribute("role", "status");
       ban.style.cssText = "display:none;margin:8px 0;padding:16px 18px;background:#064e3b;color:#ecfdf5;font-weight:bold;font-size:22px;line-height:1.3;border:5px solid #34d399;border-radius:6px;text-align:center;box-shadow:0 2px 8px #0008;animation:sb-pulse 1.2s ease-in-out infinite;";
-      ban.innerHTML = "FEEL LINES FIRST — gloved hand on the lines. Liquid warm, suction cool or sweating. BOTH HOT or BOTH COLD = STOP — do not add gas. Numbers after you feel them. Then SH/SC. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT only. Next ticket RE-PROVE ZERO." +
-        '<br><button id="feel-confirm" style="margin-top:12px;min-height:88px;min-width:280px;padding:12px 20px;font-size:20px;font-weight:bold;background:#059669;color:#fff;border:4px solid #34d399;border-radius:8px;cursor:pointer;touch-action:manipulation;">GLOVES ON — Felt lines (liq warm / suc cool) — now SH/SC</button>';
+      ban.innerHTML = "FEEL LINES FIRST — gloved hand on the lines. Liquid warm, suction cool or sweating. BOTH HOT or BOTH COLD = STOP — do not add gas. Numbers after you feel them. Then HIT BUTTON before SH/SC. Equalized ≠ charge — DO NOT RECOVER. Parts LEFT only. Next ticket RE-PROVE ZERO." +
+        '<br><button id="feel-confirm" style="margin-top:12px;min-height:96px;min-width:300px;padding:16px 24px;font-size:22px;font-weight:bold;background:#059669;color:#fff;border:4px solid #34d399;border-radius:8px;cursor:pointer;touch-action:manipulation;">GLOVES ON — Felt lines (liq warm / suc cool) — now SH/SC</button>';
       var st = document.getElementById("sb-status");
       if (st && st.parentNode) st.parentNode.insertBefore(ban, st.nextSibling);
       else root.insertBefore(ban, root.firstChild);
@@ -101,7 +101,7 @@
     var el = Date.now() - startAt;
     var base = "Run " + fmt(el);
     if (el >= READY_MS) {
-      st.textContent = base + " STABLE — FEEL LINES FIRST (TOUCH: liq warm / suc cool). Both hot or both cold = STOP — do not add gas. Then SH/SC fingerprint: lowSH+highSC=overcharge · highSH+highSC=restriction · highSH+lowSC=undercharge. TXV target ~8-12 SH / 8-14 SC. No recover equalized. Prove OPEN (meter before hose). Door sticker is law — never invent OEM codes. Replace that part only — do not shotgun. Next ticket re-prove ZERO. Parts LEFT.";
+      st.textContent = base + " STABLE — FEEL LINES FIRST (TOUCH: liq warm / suc cool). HIT GLOVES ON BUTTON before any SH/SC. Both hot or both cold = STOP — do not add gas. Then SH/SC fingerprint: lowSH+highSC=overcharge · highSH+highSC=restriction · highSH+lowSC=undercharge. TXV target ~8-12 SH / 8-14 SC. No recover equalized. Prove OPEN (meter before hose). Door sticker is law — never invent OEM codes. Replace that part only — do not shotgun. Next ticket re-prove ZERO. Parts LEFT.";
       st.style.color = "#064e3b";
       st.style.fontWeight = "bold";
       st.style.background = "#d1fae5";
