@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1743: larger gloves confirm. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1743";
+/* HVAC Allstars — offline cache (v1744: PS Prove Sheet button 88px for gloves. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1744";
 const CORE = [
 "./",
 "./index.html",
@@ -24,7 +24,7 @@ const CORE = [
 "./board-codes-drill.js?v=4",
   "./loto-lock.js?v=12",
   "./furnace-soo-prove.js?v=1",
-  "./pressure-switch-prove.js?v=5",
+  "./pressure-switch-prove.js?v=6",
   "./inducer-prove.js?v=2",
 "./service.js?v=1",
 "./minisplit.js?v=10",

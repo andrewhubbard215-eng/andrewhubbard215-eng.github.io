@@ -18,6 +18,9 @@
     btn.className = "btn";
     btn.textContent = "PS Prove Sheet";
     btn.style.margin = "8px";
+    btn.style.minHeight = "88px";
+    btn.style.fontSize = "18px";
+    btn.style.padding = "12px 16px";
     btn.onclick = openSheet;
     var modes = root.querySelector(".el-modes, .modes, header") || root;
     modes.appendChild(btn);
