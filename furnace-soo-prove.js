@@ -18,6 +18,9 @@
     btn.className = "btn";
     btn.textContent = "Furnace SOO Prove";
     btn.style.margin = "8px";
+    btn.style.minHeight = "88px";
+    btn.style.fontSize = "18px";
+    btn.style.padding = "12px 16px";
     btn.onclick = openSheet;
     var modes = root.querySelector(".el-modes, .modes, header") || root;
     modes.appendChild(btn);
@@ -30,7 +33,7 @@
     var wrap = document.createElement("div");
     wrap.id = "furnace-soo-wrap";
     wrap.style.cssText = "position:fixed;inset:0;background:#0f172a;color:#e2e8f0;z-index:9999;overflow:auto;padding:16px;font:16px/1.4 system-ui";
-    wrap.innerHTML = '<h2 style="margin:0 0 12px">Furnace Sequence of Operation</h2><p id="soo-ask"></p><div id="soo-choices"></div><p id="soo-why" style="color:#fbbf24"></p><p id="soo-score"></p><button id="soo-close" class="btn">Close</button>';
+    wrap.innerHTML = '<h2 style="margin:0 0 12px">Furnace Sequence of Operation</h2><p id="soo-ask"></p><div id="soo-choices"></div><p id="soo-why" style="color:#fbbf24"></p><p id="soo-score"></p><button id="soo-close" class="btn" style="min-height:88px;font-size:18px;padding:12px 16px;margin-top:12px;">Close</button>';
     document.body.appendChild(wrap);
     document.getElementById("soo-close").onclick = function () { wrap.remove(); };
     ask();
@@ -53,6 +56,9 @@
       b.style.display = "block";
       b.style.margin = "8px 0";
       b.style.width = "100%";
+      b.style.minHeight = "88px";
+      b.style.fontSize = "18px";
+      b.style.padding = "14px 18px";
       b.textContent = txt;
       b.onclick = function () { grade(txt === s.good, s.why); };
       ch.appendChild(b);
