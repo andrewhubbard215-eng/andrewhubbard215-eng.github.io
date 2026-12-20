@@ -2316,9 +2316,6 @@ select:focus-visible {
   #shop-chat { left: 8px; bottom: 70px; }
 }
 
-/* HVAC BROS */
-#screen-bros { background: #0b1220; overflow: hidden; }
-.hb-shell { height: 100%; display: flex; flex-direction: column; position: relative; }
 .hb-head { padding: 10px 16px 4px; }
 .hb-head h2 { font-family: var(--display); font-size: 36px; letter-spacing: 0.04em; }
 .hb-sub { color: var(--muted); font-size: 13px; max-width: 640px; }
