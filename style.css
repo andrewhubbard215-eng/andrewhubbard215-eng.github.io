@@ -3807,3 +3807,8 @@ body.lab-open .version-strip { display: none; }
   body.lab-open .hub-ai-fab, body.lab-open .hub-ai-panel { display: none !important; }
 }
 @keyframes loto-pulse { 0%,100% { transform: scale(1); box-shadow: 0 4px 12px rgba(220,38,38,.6); } 50% { transform: scale(1.06); box-shadow: 0 6px 20px rgba(220,38,38,.9); } } .loto-pulse { animation: loto-pulse 1.4s ease-in-out infinite; }
+
+/* shop-floor glove readability — status + equalized chip larger. Vocational. No combat. */
+#sb-status, #sb-eq-chip, .loto-banner { font-size: 18px !important; line-height: 1.4 !important; padding: 12px !important; }
+#sb-eq-chip { min-height: 64px; }
+
