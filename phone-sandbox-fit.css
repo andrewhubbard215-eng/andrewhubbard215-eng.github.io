@@ -1,4 +1,4 @@
-/* Phone sandbox fit — glove targets + gauge readability. v23: status max-height 120px so long HUB lines scroll cleanly on phone. Fault chips ≥64px. Glove targets stay 64px. */
+/* Phone sandbox fit — glove targets + gauge readability. v24: diamond 52vh so whole DX diamond + seats visible on phone. Status max-height 120px. Fault chips ≥64px. Glove targets stay 64px. */
 @media (max-width: 900px) {
   #sandbox-root .sb-palette button,
   #sandbox-root aside.sb-palette .btn,
@@ -40,7 +40,7 @@
     line-height: 1.3 !important;
   }
   #sandbox-root [id$="-prog"] { font-size: 24px !important; padding: 8px 12px !important; border-width: 4px !important; }
-  #sandbox-root #sb-canvas, #sb-canvas-wrap { max-height: 48vh !important; height: 48vh !important; }
+  #sandbox-root #sb-canvas, #sb-canvas-wrap { max-height: 52vh !important; height: 52vh !important; }
   #feel-lines-banner {
     position: sticky !important;
     top: 4px !important;
