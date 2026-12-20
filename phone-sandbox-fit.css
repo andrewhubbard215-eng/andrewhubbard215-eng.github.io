@@ -1,4 +1,4 @@
-/* Phone sandbox fit — glove targets + gauge readability. v24: diamond 52vh so whole DX diamond + seats visible on phone. Status max-height 120px. Fault chips ≥64px. Glove targets stay 64px. */
+/* Phone sandbox fit — glove targets + gauge readability. v25: diamond 52vh. Status max-height 130px font 17px. Fault chips ≥64px. Glove targets stay 64px. */
 @media (max-width: 900px) {
   #sandbox-root .sb-palette button,
   #sandbox-root aside.sb-palette .btn,
@@ -28,8 +28,8 @@
   }
   #sandbox-root .sb-status,
   #sandbox-root #sb-status {
-    font-size: 16px !important;
-    max-height: 120px !important;
+    font-size: 17px !important;
+    max-height: 130px !important;
     overflow-y: auto !important;
     -webkit-overflow-scrolling: touch !important;
     font-weight: 700 !important;
