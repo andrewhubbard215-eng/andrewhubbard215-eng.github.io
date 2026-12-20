@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1756: Hook gauges bay seats. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1756";
+/* HVAC Allstars — offline cache (v1757: Hook gauges bay seats. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1757";
 const CORE = [
 "./",
 "./index.html",

@@ -29,7 +29,7 @@
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
       if (chip) chip.textContent = "BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover.";
-      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved) then SH/SC.";
+      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC.";
       window.LTBothZeroProven = true;
       return;
     }
