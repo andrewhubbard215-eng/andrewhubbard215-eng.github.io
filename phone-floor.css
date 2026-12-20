@@ -14,7 +14,7 @@ body.lab-open .ask-hub{transform: scale(0.82);transform-origin: bottom right;opa
 .el-ladder, .ladder, #ladder{font-size: 13px;line-height: 1.25;overflow: auto;max-height: 70vh;}
 #screen-hub.screen.active{overflow-y: auto;-webkit-overflow-scrolling: touch;}
 #hub-options, .hub-nav{padding-bottom: 64px;}
-.hub-nav .mode-card{min-height: 48px;}
+.hub-nav .mode-card{min-height: 64px;}
 .hub-nav .mode-card:last-child{margin-bottom: 12px;}}
 @media (max-width: 480px){#sandbox-root #sb-faults{position: relative !important;z-index: 6 !important;order: 1 !important;flex: 0 0 auto !important;max-height: none !important;min-height: 56px !important;overflow-x: auto !important;overflow-y: visible !important;white-space: nowrap !important;flex-wrap: nowrap !important;display: flex !important;pointer-events: auto;background: rgba(11, 18, 32, 0.98);margin: 0 !important;width: 100% !important;max-width: 100% !important;-webkit-overflow-scrolling: touch;}
 #sandbox-root #sb-faults .btn{display: inline-flex;align-items: center;flex: 0 0 auto !important;margin: 2px 3px;font-size: 11px;padding: 7px 9px;min-height: 64px; min-width: 80px; white-space: nowrap;}
@@ -49,7 +49,7 @@ body.lab-open .ask-hub{transform: scale(0.82);transform-origin: bottom right;opa
 .el-ladder, .ladder, #ladder{font-size: 13px;line-height: 1.25;overflow: auto;max-height: 70vh;}
 #screen-hub.screen.active{overflow-y: auto;-webkit-overflow-scrolling: touch;}
 #hub-options, .hub-nav{padding-bottom: 64px;}
-.hub-nav .mode-card{min-height: 48px;}
+.hub-nav .mode-card{min-height: 64px;}
 .hub-nav .mode-card:last-child{margin-bottom: 12px;}}
 @media (max-width: 480px){#sandbox-root #sb-faults{position: relative !important;z-index: 6 !important;order: 1 !important;flex: 0 0 auto !important;max-height: none !important;min-height: 56px !important;overflow-x: auto !important;overflow-y: visible !important;white-space: nowrap !important;flex-wrap: nowrap !important;display: flex !important;pointer-events: auto;background: rgba(11, 18, 32, 0.98);margin: 0 !important;width: 100% !important;max-width: 100% !important;-webkit-overflow-scrolling: touch;}
 #sandbox-root #sb-faults .btn{display: inline-flex;align-items: center;flex: 0 0 auto !important;margin: 2px 3px;font-size: 11px;padding: 7px 9px;min-height: 64px; min-width: 80px; white-space: nowrap;}
