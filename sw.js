@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1752: phone DX diamond 52vh so whole diamond visible. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1752";
+/* HVAC Allstars — offline cache (v1753: sync register. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1753";
 const CORE = [
 "./",
 "./index.html",
