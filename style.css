@@ -2175,7 +2175,7 @@ select:focus-visible {
 }
 .sb-slot {
   width: 100px !important;
-  min-height: 64px !important;
+  min-height: 72px !important;
   padding: 4px !important;
 }
 .sb-slot strong {
@@ -3486,7 +3486,7 @@ body.lab-open .version-strip { display: none; }
   .sb-phone-vitals b { color: #f7f3ea; margin-left: 4px; }
   .sb-slot {
     width: 72px !important;
-    min-height: 64px !important;
+    min-height: 72px !important;
     padding: 3px 4px !important;
     font-size: 10px !important;
   }
