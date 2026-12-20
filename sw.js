@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1747: Parts LEFT rail only reinforced. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1747";
+/* HVAC Allstars — offline cache (v1748: Phone status max-height 120px. Less crowding on long HUB lines. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1748";
 const CORE = [
 "./",
 "./index.html",
@@ -13,7 +13,7 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=61",
-"./phone-sandbox-fit.css?v=23",
+"./phone-sandbox-fit.css?v=24",
 "./phone-p0.css?v=18",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
