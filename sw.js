@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1748: Phone status max-height 120px. Less crowding on long HUB lines. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1748";
+/* HVAC Allstars — offline cache (v1749: Equalized ≠ charge — DO NOT RECOVER reinforced. No-cool buttons ≥88px verified. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1749";
 const CORE = [
 "./",
 "./index.html",
