@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1746: No-Cool Prove Sheet entry button 88px gloves. Vocational only. Parts LEFT. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1746";
+/* HVAC Allstars — offline cache (v1747: Parts LEFT rail only reinforced. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. Equalized ≠ charge. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1747";
 const CORE = [
 "./",
 "./index.html",
