@@ -1,4 +1,4 @@
-/* Clock-in floor v50 (v55 revert of v51 hub bind: empty #screen-hub black screen) — Saturday no-cool sheet paints. Service shell so start() paints. No remote blob. */
+/* Clock-in floor v57 — Manifold School guided strip. Vocational only. */
 (function () {
   function show(id) {
     document.querySelectorAll(".screen").forEach(function (s) {
@@ -43,6 +43,18 @@
     if (m === "hub") return goHub();
     if (m === "sandbox" && typeof window.ltStartSandbox === "function") {
       try { window.ltStartSandbox(); return; } catch (_) {}
+    }
+    if (m === "manifold") {
+      if (typeof window.ltStartSandbox === "function") {
+        try { window.ltStartSandbox(); } catch (_) {}
+      } else {
+        show("sandbox");
+      }
+      setTimeout(function () {
+        var st = document.getElementById("sb-status");
+        if (st) st.textContent = "MANIFOLD SCHOOL GUIDED — doThis: hang gauges → seat → hook blue → hook red → cap yellow → purge → start → wait STABLE → read → clamp → math. why: prove ZERO then live SH/SC. lookFor: needles move, large digital psig readable, chip vanishes on land. Parts LEFT. EQUALIZED ≠ charge — DO NOT RECOVER.";
+      }, 600);
+      return;
     }
     if (m === "voltmeter" && window.VoltmeterSchool && typeof window.VoltmeterSchool.open === "function") {
       try { window.VoltmeterSchool.open(); return; } catch (_) {}
