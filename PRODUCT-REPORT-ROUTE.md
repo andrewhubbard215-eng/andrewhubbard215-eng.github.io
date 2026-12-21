@@ -1,8 +1,8 @@
-DATE: 2026-12-21 foreman Lane C-plus
-LIVE: v3.5.1765
-SW: lt-allstars-v1765
-PLAYED: Clock In PASS (prior). phone-p0.css tray targets 56px now cache-busted.
-BROKE: none this shift.
-FIXED: phone-p0.css?v=19→20 in index + SW CORE. VER/register/strip bumped. Vocational only. Parts LEFT. No combat.
-STILL OPEN: Full guided manifold end-to-end timing (hang gauges → seat → hook → purge → start → read). LOTO visibility in some states. Meter school direction bar + ground chip confirm.
-TOMORROW: Hard-refresh confirm tray targets + Clock In. Keep vocational only. Parts LEFT. No combat.
+DATE: 2026-12-21 Lane A Playtest
+LIVE: v3.5.1774
+SW: lt-allstars-v1774
+PLAYED: Clock In PASS. Shop floor PASS. Manifold School FAIL (opened sandbox no guided). Meter School PASS (direction bar top). Sandbox PASS. Service calls PASS. HUB PASS.
+BROKE: Manifold School button (data-mode=manifold) fell through to sandbox with no guided instructor strip.
+FIXED: Added openMode case for manifold — starts sandbox + sets status to full guided doThis/why/lookFor (hang gauges → seat → hook blue/red → cap yellow → purge → start → wait STABLE → read → clamp → math).
+STILL OPEN: Full guided manifold end-to-end timing with live needle/digital confirm. LOTO visibility in some states. Meter school ground chip confirm on all paths.
+TOMORROW: Verify manifold guided holds after hard refresh. Keep vocational only. Parts LEFT. No combat.
