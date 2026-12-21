@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1773: Inducer prove complete adds gloves + never jump + FEEL LINES. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1773";
+/* HVAC Allstars — offline cache (v1774: Manifold School guided doThis strip. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1774";
 const CORE = [
 "./",
 "./index.html",
@@ -37,7 +37,7 @@ const CORE = [
 "./hold-zero-feedback.js?v=15",
 "./clock-form.js?v=4",
 "./clock-fix.js",
-"./clock-in-floor.js?v=56",
+"./clock-in-floor.js?v=57",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
