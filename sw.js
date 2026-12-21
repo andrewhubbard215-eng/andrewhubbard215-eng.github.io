@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1766: clock-in + shop floor modes ≥88px gloves. Re-prove ZERO every ticket. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1767";
+/* HVAC Allstars — offline cache (v1768: PS Prove Sheet — hose/trap/vent → 24V → vacuum vs sticker → switch LAST. Clock-in + shop floor modes ≥88px gloves. Re-prove ZERO every ticket. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1768";
 const CORE = [
 "./",
 "./index.html",
@@ -24,7 +24,7 @@ const CORE = [
 "./board-codes-drill.js?v=4",
   "./loto-lock.js?v=12",
   "./furnace-soo-prove.js?v=2",
-  "./pressure-switch-prove.js?v=6",
+  "./pressure-switch-prove.js?v=7",
   "./inducer-prove.js?v=2",
 "./service.js?v=1",
 "./route-ticket-gauges.js",
