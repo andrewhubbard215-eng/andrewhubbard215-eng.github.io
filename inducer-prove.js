@@ -41,7 +41,7 @@
 
   function ask() {
     if (i >= STEPS.length) {
-      document.getElementById("ind-ask").textContent = "Done. " + score + " / " + STEPS.length + " correct. Path: motor 24V → spin → clear hose/trap/vent → vacuum vs sticker → switch LAST. Never jump.";
+      document.getElementById("ind-ask").textContent = "Done. " + score + " / " + STEPS.length + " correct. Path: motor 24V → spin → clear hose/trap/vent → vacuum vs sticker → switch LAST. Gloves on. Never jump a safety. FEEL LINES first on the live unit.";
       document.getElementById("ind-choices").innerHTML = "";
       return;
     }
