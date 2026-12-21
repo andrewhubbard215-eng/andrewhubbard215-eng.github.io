@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v17: 40px PROVEN chip for gloves. 64px HOLD progress for gloved hands. Shop buttons ≥88px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v18: 40px PROVEN chip + larger SH/SC formula for gloves. 64px HOLD progress. Shop buttons ≥88px. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -15,6 +15,7 @@
     #feel-confirm, .btn { min-height: 72px !important; min-width: 72px !important; font-size: 15px; }
     .early-release { animation: early-flash 0.3s ease-in-out 4; }
     .mode-card, .game-name-btn { min-height: 88px !important; font-size: 16px !important; padding: 16px 18px !important; }
+    #sb-formula { font-size: 18px !important; font-weight: bold; line-height: 1.4; padding: 8px; background: #1e293b; color: #fef3c7; border-radius: 4px; }
   `;
   document.head.appendChild(style);
 })();
@@ -158,14 +159,16 @@
   setTimeout(statusMsg, 800);
 })();
 
-/* Clear vocational SH/SC formula — glove readable. Parts LEFT. No combat. */
+/* Clear vocational SH/SC formula — glove readable. Parts LEFT. No combat. Larger for gloves. */
 (function () {
   "use strict";
   function clearFormula() {
     var el = document.getElementById("sb-formula");
     if (!el) return;
-    var good = "SH = suction line T − dew point. SC = start of boiling − liquid line T. TXV: charge by SC 8–14° (SH check 8–14°). Unit off = standing only — no SH/SC.";
+    var good = "SH = suction line T − dew point. SC = start of boiling − liquid line T. TXV: charge by SC 8–14° (SH check 8–14°). Unit off = standing only — no SH/SC. Gloves on.";
     if (el.textContent !== good) el.textContent = good;
+    el.style.fontSize = "18px";
+    el.style.fontWeight = "bold";
   }
   setInterval(clearFormula, 800);
   setTimeout(clearFormula, 400);
