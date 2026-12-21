@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1776: first-year lock clearer on clock-in — gloves on every control ≥88px. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1776";
+/* HVAC Allstars — offline cache (v1777: version banner SW sync. First-year lock clearer. Gloves on every control ≥88px. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1777";
 const CORE = [
 "./",
 "./index.html",
