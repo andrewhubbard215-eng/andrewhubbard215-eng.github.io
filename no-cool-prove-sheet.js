@@ -42,8 +42,9 @@
   function draw(wrap) {
     var step = STEPS[i];
     if (!step) {
-      wrap.innerHTML = "<header class='sb-toolbar'><strong>No-Cool Prove Path complete</strong></header><p>Score " + score + "/" + tried + ". A first-year tech follows the meter, never the jump. Prove OPEN (0 V or OL) before any touch or replace.</p><button class='btn' id='nc-close' style='min-height:88px;padding:16px 24px;font-size:18px;'>Close</button>";
+      wrap.innerHTML = "<header class='sb-toolbar'><strong>No-Cool Prove Path complete</strong></header><p>Score " + score + "/" + tried + ". A first-year tech follows the meter, never the jump. Prove OPEN (0 V or OL) before any touch or replace. Door sticker is law.</p><button class='btn' id='nc-again' style='min-height:88px;padding:16px 24px;font-size:18px;margin-right:12px;'>Run again</button><button class='btn' id='nc-close' style='min-height:88px;padding:16px 24px;font-size:18px;'>Close</button>";
       wrap.querySelector("#nc-close").onclick = function () { wrap.remove(); };
+      wrap.querySelector("#nc-again").onclick = function () { i = 0; score = 0; tried = 0; whyMsg = ""; draw(wrap); };
       return;
     }
     wrap.innerHTML =
