@@ -1,12 +1,13 @@
-/* Pressure-Switch Prove Sheet — hose/trap/vent → 24V across → vacuum vs rating → switch LAST. Door sticker is law. */
+/* Pressure-Switch Prove Sheet — hose/trap/vent → 24V across → vacuum vs rating → switch LAST. Door sticker is law. Gloves on. */
 (function () {
   "use strict";
   var STEPS = [
     { ask: "Inducer is running. Pressure switch stays open. First check?", good: "Inspect hose, trap, and vent path. Dump water from trap. Clear hose. Confirm vent is free.", bad: "Replace the pressure switch right now.", why: "Wet trap or blocked hose kills vacuum before the switch. Prove the path first. Switch is last." },
-    { ask: "Hose and trap are clear. Switch still open. Next?", good: "Meter 24 V across the switch terminals. Live on inlet, dead on outlet = switch open. Do not jump.", bad: "Jump the switch to force the gas valve.", why: "Jumping hides a real open. Meter proves whether the switch itself is the open." },
+    { ask: "Hose and trap are clear. Switch still open. Next?", good: "Meter 24 V across the switch terminals. Live on inlet, dead on outlet = switch open. Do not jump.", bad: "Jump the switch to force the gas valve.", why: "Jumping hides a real open. Meter proves whether the switch itself is the open. Never jump a safety." },
     { ask: "24 V is present on the inlet. Door sticker says CLOSE at −0.65 in. wc. Manometer reads −0.40 in. wc. What next?", good: "Vacuum is weak. Re-check hose, trap, and vent. Do not condemn the switch yet. Door sticker rating is law.", bad: "Replace the pressure switch because vacuum is low.", why: "−0.40 is below −0.65. Path is still the open. Numbers from the sticker beat guesses. Clear the restriction first." },
     { ask: "Vacuum now reads −0.72 in. wc (beats −0.65). Switch still open. Now?", good: "Only now condemn the pressure switch. Contacts failed to close under proven draft.", bad: "Replace the inducer motor.", why: "Draft is proved. Switch is the last item. Replacing the inducer wastes the call and the part." },
-    { ask: "Switch closed after clear path and proved vacuum. Call still dies?", good: "Walk the rest of the heat sequence. Switch is no longer the open.", bad: "Replace the board because the switch was open once.", why: "Once the switch closes under rated vacuum, the open is downstream. Do not shotgun the switch again." }
+    { ask: "Switch closed after clear path and proved vacuum. Call still dies?", good: "Walk the rest of the heat sequence. Switch is no longer the open.", bad: "Replace the board because the switch was open once.", why: "Once the switch closes under rated vacuum, the open is downstream. Do not shotgun the switch again." },
+    { ask: "You proved vacuum beats the door-sticker rating and the switch closed. What did you learn?", good: "Path first, meter second, numbers from the sticker, switch last. Never invent a rating or jump.", bad: "Always replace the pressure switch on a no-heat call.", why: "The prove path keeps a first-year tech from condemning a good switch. Door sticker is law." }
   ];
   var i = 0, score = 0, tried = 0, whyMsg = "";
 
@@ -40,7 +41,7 @@
   function draw(wrap) {
     var step = STEPS[i];
     if (!step) {
-      wrap.innerHTML = "<header><strong>PS Prove complete</strong></header><p>Score " + score + "/" + tried + ". Hose/trap/vent → 24V → vacuum vs rating → switch LAST.</p><button class='btn' id='ps-close' style='min-height:88px;padding:12px 16px;font-size:18px;'>Close</button>";
+      wrap.innerHTML = "<header><strong>PS Prove complete</strong></header><p>Score " + score + "/" + tried + ". Hose/trap/vent → 24V → vacuum vs rating → switch LAST. Door sticker is law.</p><button class='btn' id='ps-close' style='min-height:88px;padding:12px 16px;font-size:18px;'>Close</button>";
       wrap.querySelector("#ps-close").onclick = function () { wrap.remove(); };
       return;
     }
@@ -49,10 +50,10 @@
       "<p class='eyebrow'>" + (i + 1) + " of " + STEPS.length + "</p>" +
       "<p>" + step.ask + "</p>" +
       "<div class='el-locker-opts'>" +
-      "<button class='btn' style='min-height:88px;padding:14px 18px;font-size:18px;min-width:64px;' data-ok='1'>" + step.good + "</button>" +
-      "<button class='btn' style='min-height:88px;padding:14px 18px;font-size:18px;min-width:64px;' data-ok='0'>" + step.bad + "</button>" +
+      "<button class='btn' style='min-height:88px;padding:14px 18px;font-size:18px;min-width:72px;' data-ok='1'>" + step.good + "</button>" +
+      "<button class='btn' style='min-height:88px;padding:14px 18px;font-size:18px;min-width:72px;' data-ok='0'>" + step.bad + "</button>" +
       "</div>" +
-      "<p class='hub-chip' style='margin-top:12px'>" + (whyMsg || "Door sticker is law. Never invent a rating.") + "</p>" +
+      "<p class='hub-chip' style='margin-top:12px'>" + (whyMsg || "Door sticker is law. Never invent a rating. Never jump a safety.") + "</p>" +
       "<p class='muted'>Score " + score + "/" + tried + "</p>";
     wrap.querySelector("#ps-close").onclick = function () { wrap.remove(); };
     wrap.querySelectorAll("[data-ok]").forEach(function (b) {
