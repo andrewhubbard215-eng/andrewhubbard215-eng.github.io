@@ -6,7 +6,7 @@ body:has(#screen-hub.active){overflow: hidden !important;height: 100dvh !importa
 #sandbox-root #sb-fault{flex: 0 0 auto !important;order: 6 !important;max-height: none !important;min-height: 48px !important;overflow: visible !important;white-space: normal !important;font-size: 15px !important;line-height: 1.35 !important;margin: 0 !important;padding: 8px 10px !important;}
 #sandbox-root .sb-layout{display: grid !important;grid-template-columns: 84px minmax(0, 1fr) !important;height: 100dvh !important;overflow: hidden !important;}
 #sandbox-root .sb-palette,#sandbox-root aside.sb-palette,#sandbox-root [data-parts-tray]{grid-column: 1 !important;width: 84px !important;max-width: 84px !important;overflow-y: auto !important;border-right: 2px solid #CE0034 !important;background: #10161c !important;}
-#sandbox-root .sb-palette [data-part],#sandbox-root #sb-bin .sb-item{min-height: 48px !important;font-size: 12px !important;touch-action: pan-y !important;}
+#sandbox-root .sb-palette [data-part],#sandbox-root #sb-bin .sb-item{min-height: 56px !important;font-size: 12px !important;touch-action: pan-y !important;}
 #sandbox-root #sb-canvas-wrap{max-height: 36vh !important;}
 #sandbox-root .sb-gauges{max-height: 32vh !important;}
 }
