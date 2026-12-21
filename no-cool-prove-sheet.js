@@ -1,4 +1,4 @@
-/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float → coil → T1 → compressor. Door sticker is law. */
+/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float → coil → T1 → compressor. Door sticker is law. Gloves on. FEEL LINES first. */
 (function () {
   "use strict";
   var STEPS = [
@@ -42,14 +42,14 @@
   function draw(wrap) {
     var step = STEPS[i];
     if (!step) {
-      wrap.innerHTML = "<header class='sb-toolbar'><strong>No-Cool Prove Path complete</strong></header><p>Score " + score + "/" + tried + ". A first-year tech follows the meter, never the jump. Prove OPEN (0 V or OL) before any touch or replace. Door sticker is law.</p><button class='btn' id='nc-again' style='min-height:88px;padding:16px 24px;font-size:18px;margin-right:12px;'>Run again</button><button class='btn' id='nc-close' style='min-height:88px;padding:16px 24px;font-size:18px;'>Close</button>";
+      wrap.innerHTML = "<header class='sb-toolbar'><strong>No-Cool Prove Path complete</strong></header><p>Score " + score + "/" + tried + ". A first-year tech follows the meter, never the jump. Prove OPEN (0 V or OL) before any touch or replace. Door sticker is law. Gloves on. After any run: FEEL LINES first (liq warm / suc cool). Both hot or both cold = STOP. EQUALIZED ≠ charge — DO NOT RECOVER.</p><button class='btn' id='nc-again' style='min-height:88px;padding:16px 24px;font-size:18px;margin-right:12px;'>Run again</button><button class='btn' id='nc-close' style='min-height:88px;padding:16px 24px;font-size:18px;'>Close</button>";
       wrap.querySelector("#nc-close").onclick = function () { wrap.remove(); };
       wrap.querySelector("#nc-again").onclick = function () { i = 0; score = 0; tried = 0; whyMsg = ""; draw(wrap); };
       return;
     }
     wrap.innerHTML =
       "<header class='sb-toolbar'><strong>No-Cool Prove Path</strong><span class='muted'> call → 240 → disconnect → R–C → Y → HPC → LPC → float → coil → T1 → compressor</span><button class='btn' id='nc-close' style='margin-left:auto;min-height:88px;padding:12px 20px;font-size:16px;'>Close</button></header>" +
-      "<p class='eyebrow' style='background:#1e293b;padding:8px;border-radius:4px;'>Prove OPEN (0 V or OL) on the meter BEFORE any touch or replace. Never jump a safety.</p>" +
+      "<p class='eyebrow' style='background:#1e293b;padding:8px;border-radius:4px;'>Prove OPEN (0 V or OL) on the meter BEFORE any touch or replace. Never jump a safety. Gloves on.</p>" +
       "<p class='eyebrow'>" + (i + 1) + " of " + STEPS.length + "</p>" +
       "<p>" + step.ask + "</p>" +
       "<div class='el-locker-opts'>" +
