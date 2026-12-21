@@ -41,7 +41,7 @@
   function draw(wrap) {
     var step = STEPS[i];
     if (!step) {
-      wrap.innerHTML = "<header><strong>PS Prove complete</strong></header><p>Score " + score + "/" + tried + ". Hose/trap/vent → 24V → vacuum vs rating → switch LAST. Door sticker is law.</p><button class='btn' id='ps-close' style='min-height:88px;padding:12px 16px;font-size:18px;'>Close</button>";
+      wrap.innerHTML = "<header><strong>PS Prove complete</strong></header><p>Score " + score + "/" + tried + ". Hose/trap/vent → 24V → vacuum vs rating → switch LAST. Door sticker is law. Gloves on. Never jump a safety. After any run: FEEL LINES first. EQUALIZED ≠ charge — DO NOT RECOVER.</p><button class='btn' id='ps-close' style='min-height:88px;padding:12px 16px;font-size:18px;'>Close</button>";
       wrap.querySelector("#ps-close").onclick = function () { wrap.remove(); };
       return;
     }

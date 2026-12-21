@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1771: no-cool complete adds FEEL LINES + gloves. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1771";
+/* HVAC Allstars — offline cache (v1772: PS Prove complete adds gloves + never jump + FEEL LINES. Vocational only. No combat. Door sticker is law. Gloves on. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1772";
 const CORE = [
 "./",
 "./index.html",
