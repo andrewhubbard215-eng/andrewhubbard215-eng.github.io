@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v16: 36px PROVEN chip for gloves. 64px HOLD progress for gloved hands. Shop buttons ≥88px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v17: 42px PROVEN chip + pulse for gloves. 64px HOLD progress for gloved hands. Shop buttons ≥88px. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -11,7 +11,13 @@
       0%, 100% { background: #7f1d1d; }
       50% { background: #ef4444; }
     }
+    @keyframes proven-pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
     .holding-zero { animation: hold-pulse 0.4s ease-in-out infinite; box-shadow: 0 0 0 8px #fbbf24; }
+    .proven-chip { animation: proven-pulse 0.6s ease-in-out 2; }
     #feel-confirm, .btn { min-height: 72px !important; min-width: 72px !important; font-size: 15px; }
     .early-release { animation: early-flash 0.3s ease-in-out 4; }
     .mode-card, .game-name-btn { min-height: 88px !important; font-size: 16px !important; padding: 16px 18px !important; }
@@ -75,7 +81,7 @@
       cv.classList.remove("holding-zero");
       cv.dataset.proven = "1";
       cv.style.opacity = "1";
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "36px"; p.style.padding = "12px 18px";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "42px"; p.style.padding = "14px 20px"; p.classList.add("proven-chip");
     }
     statusMsg();
   }
