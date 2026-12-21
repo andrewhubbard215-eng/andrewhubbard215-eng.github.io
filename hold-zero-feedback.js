@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v17: 42px PROVEN chip + pulse for gloves. 64px HOLD progress for gloved hands. Shop buttons ≥88px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v17: 40px PROVEN chip for gloves. 64px HOLD progress for gloved hands. Shop buttons ≥88px. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -11,13 +11,7 @@
       0%, 100% { background: #7f1d1d; }
       50% { background: #ef4444; }
     }
-    @keyframes proven-pulse {
-      0% { transform: scale(1); }
-      50% { transform: scale(1.08); }
-      100% { transform: scale(1); }
-    }
     .holding-zero { animation: hold-pulse 0.4s ease-in-out infinite; box-shadow: 0 0 0 8px #fbbf24; }
-    .proven-chip { animation: proven-pulse 0.6s ease-in-out 2; }
     #feel-confirm, .btn { min-height: 72px !important; min-width: 72px !important; font-size: 15px; }
     .early-release { animation: early-flash 0.3s ease-in-out 4; }
     .mode-card, .game-name-btn { min-height: 88px !important; font-size: 16px !important; padding: 16px 18px !important; }
@@ -34,8 +28,8 @@
     var st = document.getElementById("sb-status");
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
-      if (chip) chip.textContent = "BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover.";
-      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC.";
+      if (chip) chip.textContent = "BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover. Re-prove next ticket.";
+      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
       window.LTBothZeroProven = true;
       return;
     }
@@ -81,7 +75,7 @@
       cv.classList.remove("holding-zero");
       cv.dataset.proven = "1";
       cv.style.opacity = "1";
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "42px"; p.style.padding = "14px 20px"; p.classList.add("proven-chip");
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "40px"; p.style.padding = "14px 20px";
     }
     statusMsg();
   }
@@ -133,7 +127,7 @@
               p.style.background = "#7f1d1d";
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
-              p.style.fontSize = "26px";
+              p.style.fontSize = "32px";
               p.classList.add("early-release");
               setTimeout(function () { if (p && !holds[side] && !progress[side]) { p.textContent = ""; p.classList.remove("early-release"); } }, 2500);
             } else {
