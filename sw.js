@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1788: Why Never Jump drill. Vocational only. Gloves on. */
-const VER = "lt-allstars-v1788";
+/* HVAC Allstars — offline cache (v1789: Prove OPEN before tools. Vocational only. Gloves on. */
+const VER = "lt-allstars-v1789";
 const CORE = [
 "./",
 "./index.html",
