@@ -165,7 +165,7 @@
   function clearFormula() {
     var el = document.getElementById("sb-formula");
     if (!el) return;
-    var good = "SH = suction line T − dew point. SC = start of boiling − liquid line T. TXV: charge by SC 8–14° (SH check 8–14°). Unit off = standing only — no SH/SC. Gloves on.";
+    var good = "SH = suction line T − dew point. SC = high-side sat T − liquid line T. TXV: charge by SC 8–14° (SH check 8–14°). Unit off = standing only — no SH/SC. Gloves on.";
     if (el.textContent !== good) el.textContent = good;
     el.style.fontSize = "18px";
     el.style.fontWeight = "bold";
