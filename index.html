@@ -83,13 +83,15 @@
   <script src="quiz-arena.js?v=4"></script>
   <script src="epa-exam-bank.js?v=7"></script>
   <script src="exam-epa.js?v=2"></script>
-  <style id="clock-status-pass">{/* Phone: the fixed status bar covered Clock In. Let taps through on the clock-in screen only. */
+  <style id="clock-status-pass">/* Phone: the fixed status bar covered Clock In. Let taps through on the clock-in screen only. */
   body:has(#screen-clock.active) #sb-status{pointer-events:none !important;}
+  /* Phone: room under the film library so the last card, Hydronic heat, scrolls above the fixed status bar. */
+  #film-root{padding-bottom:180px !important;}
   </style>
   <script src="shop-floor-return.js?v=1"></script>
   <script>
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js?v=1786').catch(function () {});
+      navigator.serviceWorker.register('./sw.js?v=1787').catch(function () {});
     }
   </script>
 </body>
