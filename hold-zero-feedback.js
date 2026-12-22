@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v19: 44px PROVEN chip + larger SH/SC formula for gloves. 64px HOLD progress. Shop buttons ≥88px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v19.1: Proven chip GLOVES ON. 44px PROVEN chip + larger SH/SC formula for gloves. 64px HOLD progress. Shop buttons ≥88px. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -29,8 +29,8 @@
     var st = document.getElementById("sb-status");
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
-      if (chip) chip.textContent = "BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover. Re-prove next ticket.";
-      if (st) st.textContent = "BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
+      if (chip) chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover. Re-prove next ticket.";
+      if (st) st.textContent = "GLOVES ON — BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
       window.LTBothZeroProven = true;
       return;
     }
@@ -40,7 +40,7 @@
     else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
     if (holds.high) parts.push("HIGH proven");
     else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
-    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK)" : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must prove before any seat. NEXT TICKET = RE-PROVE ZERO.";
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK)" : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must prove before any seat. NEXT TICKET = RE-PROVE ZERO. GLOVES ON.";
     if (chip) chip.textContent = msg;
     if (st) st.textContent = msg;
   }
@@ -62,7 +62,7 @@
     if (holds.low && holds.high) {
       var ban = document.getElementById("loto-banner");
       if (ban) {
-        ban.textContent = "LOTO + ZERO PROVEN — Breaker locked. Seat 4 LEFT only then Start. Equalized ≠ charge. Do not recover.";
+        ban.textContent = "LOTO + ZERO PROVEN — Breaker locked. Seat 4 LEFT only then Start. Equalized ≠ charge. Do not recover. GLOVES ON.";
         ban.style.background = "#166534";
         ban.style.color = "#ecfdf5";
         ban.style.borderColor = "#22c55e";
@@ -76,7 +76,7 @@
       cv.classList.remove("holding-zero");
       cv.dataset.proven = "1";
       cv.style.opacity = "1";
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "44px"; p.style.padding = "14px 20px";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713 GLOVES"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "44px"; p.style.padding = "14px 20px";
     }
     statusMsg();
   }
@@ -124,7 +124,7 @@
           var p = document.getElementById(cv.id + "-prog");
           if (p) {
             if (heldMs > 0 && heldMs < 1000) {
-              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s \u2014 START OVER. Both hold solid 0.0";
+              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s \u2014 START OVER. Both hold solid 0.0. GLOVES ON.";
               p.style.background = "#7f1d1d";
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
