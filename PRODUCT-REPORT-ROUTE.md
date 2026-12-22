@@ -1,6 +1,6 @@
-DATE: 2026-12-21 Lane A Playtest
-LIVE: v3.5.1774
-SW: lt-allstars-v1774
+DATE: 2026-12-21 Lane C-plus Foreman
+LIVE: v3.5.1785
+SW: lt-allstars-v1785
 PLAYED: Clock In PASS. Shop floor PASS. Manifold School FAIL (opened sandbox no guided). Meter School PASS (direction bar top). Sandbox PASS. Service calls PASS. HUB PASS.
 BROKE: Manifold School button (data-mode=manifold) fell through to sandbox with no guided instructor strip.
 FIXED: Added openMode case for manifold — starts sandbox + sets status to full guided doThis/why/lookFor (hang gauges → seat → hook blue/red → cap yellow → purge → start → wait STABLE → read → clamp → math).
