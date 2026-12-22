@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1797: clearer early-release on hold-zero. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1797";
+/* HVAC Allstars — offline cache (v1798: clearer early-release: both dials solid green 0.0 full ~1s or start over. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1798";
 const CORE = [
 "./",
 "./index.html",
