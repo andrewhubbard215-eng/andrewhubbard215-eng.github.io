@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v19.1: Proven chip GLOVES ON. 44px PROVEN chip + larger SH/SC formula for gloves. 64px HOLD progress. Shop buttons ≥88px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v19.2: clearer early-release — both must hold solid 0.0 before seat. Re-prove every ticket. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -40,7 +40,7 @@
     else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
     if (holds.high) parts.push("HIGH proven");
     else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
-    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK)" : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must prove before any seat. NEXT TICKET = RE-PROVE ZERO. GLOVES ON.";
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK). Both must prove before seat." : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early. Both must prove before any seat. NEXT TICKET = RE-PROVE ZERO. GLOVES ON.";
     if (chip) chip.textContent = msg;
     if (st) st.textContent = msg;
   }
@@ -124,7 +124,7 @@
           var p = document.getElementById(cv.id + "-prog");
           if (p) {
             if (heldMs > 0 && heldMs < 1000) {
-              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s \u2014 START OVER. Both hold solid 0.0. GLOVES ON.";
+              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s \u2014 START OVER. Both hold solid 0.0. Re-prove every ticket. GLOVES ON.";
               p.style.background = "#7f1d1d";
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
@@ -137,7 +137,7 @@
           }
           var st = document.getElementById("sb-status");
           var chip = document.getElementById("sb-eq-chip");
-          var early = "RELEASED EARLY \u2014 start over. HOLD BOTH dials FULL green bar solid 0.0 full ~1s (one then other OK). Gloves on. Do not seat yet. Door sticker is law.";
+          var early = "RELEASED EARLY \u2014 start over. HOLD BOTH dials FULL green bar solid 0.0 full ~1s (one then other OK). Both must prove before seat. Re-prove ZERO every ticket. Gloves on. Door sticker is law.";
           if (st) { st.textContent = early; st.classList.add("early-release"); setTimeout(() => st.classList.remove("early-release"), 2000); }
           if (chip) chip.textContent = early;
         }
