@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1790: Prove OPEN before tools or parts. Vocational only. Gloves on. */
-const VER = "lt-allstars-v1790";
+/* HVAC Allstars — offline cache (v1791: Gloves ON on proven zero. Vocational only. Gloves on. */
+const VER = "lt-allstars-v1791";
 const CORE = [
 "./",
 "./index.html",
@@ -35,7 +35,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=19",
-"./hold-zero-feedback.js?v=19",
+"./hold-zero-feedback.js?v=20",
 "./clock-form.js?v=4",
 "./clock-fix.js",
 "./clock-in-floor.js?v=57",
