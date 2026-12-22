@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v18: 40px PROVEN chip + larger SH/SC formula for gloves. 64px HOLD progress. Shop buttons ≥88px. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v19: 44px PROVEN chip + larger SH/SC formula for gloves. 64px HOLD progress. Shop buttons ≥88px. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -76,7 +76,7 @@
       cv.classList.remove("holding-zero");
       cv.dataset.proven = "1";
       cv.style.opacity = "1";
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "40px"; p.style.padding = "14px 20px";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "44px"; p.style.padding = "14px 20px";
     }
     statusMsg();
   }
