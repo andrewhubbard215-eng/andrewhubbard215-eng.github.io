@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1791: Gloves ON on proven zero. Vocational only. Gloves on. */
-const VER = "lt-allstars-v1791";
+/* HVAC Allstars — offline cache (v1792: Gloves ON on proven zero. Vocational only. Gloves on. */
+const VER = "lt-allstars-v1792";
 const CORE = [
 "./",
 "./index.html",

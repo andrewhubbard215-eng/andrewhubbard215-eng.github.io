@@ -29,7 +29,7 @@
     var st = document.getElementById("sb-status");
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
-      if (chip) chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — drag 4 parts LEFT only then Start. Equalized ≠ charge. Do not recover. Re-prove next ticket.";
+      if (chip) { chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — seat LEFT (4) + Start. Wait STABLE, FEEL LINES (both hot/cold = STOP). Equalized ≠ charge. Do not recover."; chip.style.background = "#166534"; chip.style.color = "#ecfdf5"; }
       if (st) st.textContent = "GLOVES ON — BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
       window.LTBothZeroProven = true;
       return;
