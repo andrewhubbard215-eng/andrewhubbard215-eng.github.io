@@ -1,8 +1,8 @@
-DATE: 2026-12-22 Lane C-plus Foreman
-LIVE: v3.5.1801
-SW: lt-allstars-v1801
-PLAYED: Clock In still works after hard-refresh. Shop commits load.
-BROKE: none new.
-FIXED: SW register was stale at ?v=1799 while VER/strip at 1800. Bumped to 1801 so Pages serves tonight's commits.
-STILL OPEN: Full guided manifold end-to-end (needles + digital psig + chip vanish confirm). Meter school Equip ground chip on all paths. LOTO visibility in all states.
-TOMORROW: Hard-refresh play manifold guided full path. Confirm needles move + digital readable. Keep vocational only. Parts LEFT. No combat.
+DATE: 2026-12-23 Lane A Playtest
+LIVE: v3.5.1810
+SW: lt-allstars-v1810
+PLAYED: Clock In pass. Shop floor pass. Manifold School: guided directions were overwritten (fail). Meter School direction bar top pass. Sandbox seating visible pass. Service calls not fully entered this run.
+BROKE: Manifold guided instructor strip hidden / overwritten by status copy.
+FIXED: Added persistent #lt-instructor-strip on Manifold School open. Bumped clock-in-floor to v58, SW/index to 1810.
+STILL OPEN: Full guided manifold end-to-end needle + digital confirm. Meter school Equip ground chip vanish on all paths. LOTO visibility in all states.
+TOMORROW: Hard-refresh, confirm guided strip stays on Manifold. Play full hang-to-math path. Keep vocational only. Parts LEFT. No combat.
