@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1805: phone diamond 58vh full visible. Parts LEFT. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1806";
+/* HVAC Allstars — offline cache (v1807: clear pan first on float. Phone diamond 58vh full visible. Parts LEFT. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1807";
 const CORE = [
 "./",
 "./index.html",
@@ -20,7 +20,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=44",
-"./no-cool-prove-sheet.js?v=12",
+"./no-cool-prove-sheet.js?v=13",
 "./board-codes-drill.js?v=4",
 "./loto-lock.js?v=12",
 "./furnace-soo-prove.js?v=2",
