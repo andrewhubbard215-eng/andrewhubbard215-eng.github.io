@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1802: bump so tonight's shop commits load. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1803";
+/* HVAC Allstars — offline cache (v1804: phone diamond 58vh full visible. Parts LEFT. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1804";
 const CORE = [
 "./",
 "./index.html",
@@ -13,7 +13,7 @@ const CORE = [
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
 "./phone-floor.css?v=63",
-"./phone-sandbox-fit.css?v=26",
+"./phone-sandbox-fit.css?v=27",
 "./phone-p0.css?v=20",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
