@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1808: clear pan FIRST (empty pan, trap/vent/hose) on float. Never jump. Phone diamond 58vh full visible. Parts LEFT. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1808";
+/* HVAC Allstars — offline cache (v1809: clear pan FIRST on float (empty, trap/vent/hose) — never jump. Phone diamond 58vh full visible. Parts LEFT. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1809";
 const CORE = [
 "./",
 "./index.html",
