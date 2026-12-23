@@ -40,7 +40,7 @@
     else if (progress.low > 0) parts.push("HOLDING LOW — do not release early");
     if (holds.high) parts.push("HIGH proven");
     else if (progress.high > 0) parts.push("HOLDING HIGH — do not release early");
-    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK). Both must prove before seat." : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early — early release = start over on BOTH dials. Both must prove before any seat. NEXT TICKET = RE-PROVE ZERO. GLOVES ON.";
+    var msg = parts.length ? parts.join(" · ") + " — HOLD FULL ~1s both dials until solid green 0.0 (one then other OK). Both must prove before seat." : "HOLD BOTH dials FULL green bar ~1s (one at a time OK) until BOTH solid green 0.0 (banner green = proven). Do NOT release early — early release = start over on BOTH dials. Both must prove before any seat. Meter outdoor 24V R-C / Y BEFORE any hose. NEXT TICKET = RE-PROVE ZERO. GLOVES ON.";
     if (chip) chip.textContent = msg;
     if (st) st.textContent = msg;
   }

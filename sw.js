@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1801: bump so tonight's shop commits load. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1801";
+/* HVAC Allstars — offline cache (v1802: bump so tonight's shop commits load. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1802";
 const CORE = [
 "./",
 "./index.html",
@@ -34,7 +34,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=19",
-"./hold-zero-feedback.js?v=21",
+"./hold-zero-feedback.js?v=22",
 "./clock-form.js?v=4",
 "./clock-fix.js",
 "./clock-in-floor.js?v=57",
