@@ -1,4 +1,4 @@
-/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float → coil → T1 → compressor. Door sticker is law. Gloves on. FEEL LINES first. */
+/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float (clear pan first, never jump) → coil → T1 → compressor. Door sticker is law. Gloves on. FEEL LINES first. */
 (function () {
   "use strict";
   var STEPS = [
@@ -48,7 +48,7 @@
       return;
     }
     wrap.innerHTML =
-      "<header class='sb-toolbar'><strong>No-Cool Prove Path</strong><span class='muted'> call → 240 → disconnect → R–C → Y → HPC → LPC → float → coil → T1 → compressor</span><button class='btn' id='nc-close' style='margin-left:auto;min-height:88px;padding:12px 20px;font-size:16px;'>Close</button></header>" +
+      "<header class='sb-toolbar'><strong>No-Cool Prove Path</strong><span class='muted'> call → 240 → disconnect → R–C → Y → HPC → LPC → float (clear pan first, never jump) → coil → T1 → compressor</span><button class='btn' id='nc-close' style='margin-left:auto;min-height:88px;padding:12px 20px;font-size:16px;'>Close</button></header>" +
       "<p class='eyebrow' style='background:#1e293b;padding:8px;border-radius:4px;'>Prove OPEN (0 V or OL) on the meter BEFORE any touch or replace. Never jump a safety. Gloves on.</p>" +
       "<p class='eyebrow'>" + (i + 1) + " of " + STEPS.length + "</p>" +
       "<p>" + step.ask + "</p>" +
