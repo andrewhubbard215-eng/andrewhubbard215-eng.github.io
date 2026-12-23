@@ -1,4 +1,4 @@
-/* Clock-in floor v57 — Manifold School guided strip. Vocational only. */
+/* Clock-in floor v58 — Manifold School guided strip persists. Vocational only. */
 (function () {
   function show(id) {
     document.querySelectorAll(".screen").forEach(function (s) {
@@ -51,8 +51,19 @@
         show("sandbox");
       }
       setTimeout(function () {
+        var guided = "MANIFOLD SCHOOL GUIDED — doThis: hang gauges → seat → hook blue → hook red → cap yellow → purge → start → wait STABLE → read → clamp → math. why: prove ZERO then live SH/SC. lookFor: needles move, large digital psig readable, chip vanishes on land. Parts LEFT. EQUALIZED ≠ charge — DO NOT RECOVER.";
         var st = document.getElementById("sb-status");
-        if (st) st.textContent = "MANIFOLD SCHOOL GUIDED — doThis: hang gauges → seat → hook blue → hook red → cap yellow → purge → start → wait STABLE → read → clamp → math. why: prove ZERO then live SH/SC. lookFor: needles move, large digital psig readable, chip vanishes on land. Parts LEFT. EQUALIZED ≠ charge — DO NOT RECOVER.";
+        if (st) st.textContent = guided;
+        var strip = document.getElementById("lt-instructor-strip");
+        if (!strip) {
+          strip = document.createElement("div");
+          strip.id = "lt-instructor-strip";
+          strip.style.cssText = "position:sticky;top:0;background:#0f172a;color:#e2e8f0;padding:10px 14px;font-size:15px;z-index:100;border-bottom:3px solid #4ade80;text-align:left;";
+          var sandbox = document.getElementById("sandbox-root") || document.body;
+          if (sandbox.firstChild) sandbox.insertBefore(strip, sandbox.firstChild);
+          else sandbox.appendChild(strip);
+        }
+        strip.textContent = guided;
       }, 600);
       return;
     }
@@ -199,7 +210,7 @@
         var handled = window.ltPlayGo(m);
         if (handled === true) return;
       } catch (_) {}
-    }
+      }
     show(m);
   }
   window.ltOpenMode = openMode;
