@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1812: clear pan FIRST then re-prove float. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. */
-const VER = "lt-allstars-v1812";
+/* HVAC Allstars — offline cache (v1813: clear pan FIRST then re-prove float. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. */
+const VER = "lt-allstars-v1813";
 const CORE = [
 "./",
 "./index.html",
