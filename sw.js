@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1810: guided manifold instructor strip persists. clear pan FIRST on float (empty, trap/vent/hose) — never jump. Phone diamond 58vh full visible. Parts LEFT. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1810";
+/* HVAC Allstars — offline cache (v1811: clear pan FIRST then re-prove float. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. */
+const VER = "lt-allstars-v1811";
 const CORE = [
 "./",
 "./index.html",
@@ -20,7 +20,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=44",
-"./no-cool-prove-sheet.js?v=14",
+"./no-cool-prove-sheet.js?v=15",
 "./board-codes-drill.js?v=4",
 "./loto-lock.js?v=12",
 "./furnace-soo-prove.js?v=2",
@@ -29,7 +29,7 @@ const CORE = [
 "./service.js?v=1",
 "./route-ticket-gauges.js",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=102",
+"./shop-floor-copy.js?v=103",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
