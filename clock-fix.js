@@ -9,6 +9,14 @@
     if (el) {
       el.classList.add("active");
       el.classList.add("screen-on");
+      el.style.display = "block";
+    }
+  }
+
+  function ensureClock() {
+    var active = document.querySelector(".screen.active, .screen.screen-on");
+    if (!active) {
+      show("clock");
     }
   }
 
@@ -62,7 +70,7 @@
     });
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wireClock);
-  else wireClock();
-  setTimeout(wireClock, 500);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function() { wireClock(); ensureClock(); });
+  else { wireClock(); ensureClock(); }
+  setTimeout(function() { wireClock(); ensureClock(); }, 500);
 })();
