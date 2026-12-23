@@ -114,3 +114,13 @@
     if (st) st.textContent = "PROVE ZERO both dials FULL green ~1s first (banner green). LOTO locked. Then seat LEFT only. Equalized ≠ charge.";
   }, true);
 })();
+
+// Evening fix: ensure left rail click seats by setting primary + aria-pressed
+(function(){
+  document.addEventListener("click", function(ev){
+    var btn = ev.target.closest && ev.target.closest("[data-part]");
+    if (!btn || !document.getElementById("sandbox-root") || !document.getElementById("sandbox-root").contains(btn)) return;
+    btn.classList.add("primary");
+    btn.setAttribute("aria-pressed", "true");
+  }, true);
+})();
