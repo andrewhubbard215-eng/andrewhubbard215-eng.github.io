@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1809: clear pan FIRST on float (empty, trap/vent/hose) — never jump. Phone diamond 58vh full visible. Parts LEFT. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
-const VER = "lt-allstars-v1809";
+/* HVAC Allstars — offline cache (v1810: guided manifold instructor strip persists. clear pan FIRST on float (empty, trap/vent/hose) — never jump. Phone diamond 58vh full visible. Parts LEFT. Re-prove ZERO every ticket. Gloves on. Equalized ≠ charge — DO NOT RECOVER. No-cool buttons ≥88px. Vocational only. No combat. Door sticker is law. Feel lines first. HVAC Jesus in work clothes. */
+const VER = "lt-allstars-v1810";
 const CORE = [
 "./",
 "./index.html",
@@ -37,7 +37,7 @@ const CORE = [
 "./hold-zero-feedback.js?v=22",
 "./clock-form.js?v=4",
 "./clock-fix.js",
-"./clock-in-floor.js?v=57",
+"./clock-in-floor.js?v=58",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
