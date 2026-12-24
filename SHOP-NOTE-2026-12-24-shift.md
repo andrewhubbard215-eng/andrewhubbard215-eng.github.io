@@ -1,9 +1,11 @@
-# Shop Note 2026-12-24 Shift
+# SHOP-NOTE 2026-12-24 short shift
 
-Live app https://andrewhubbard215-eng.github.io/ played. No crash, no blocker. Clock In lands shop floor. Sandbox DX loads with parts LEFT, fault modes, LOTO/ZERO locks visible.
+Played live: https://andrewhubbard215-eng.github.io/ — clock-in loads, no crash/blocker. Version strip v3.5.1831 at start.
 
-Fixed: none (stable). Bumped service worker cache to v1822 so next load picks latest vocational locks (Parts LEFT, FEEL LINES, EQUALIZED ≠ charge, never jump, gloves on).
+Shipped: hold-zero progress text larger (72px/56px) for gloves. Early-release BOTH RESET feedback clearer. Cache-bust hold-zero.js?v=25. Bumped app v3.5.1832 / SW lt-allstars-v1832.
 
-What a tech can play: Sandbox DX (real pressures/faults), Electrical/Lugs, All-Star Exam, Service calls, Mini-split, EPA 608, Lab packets. HUB AI and HVAC Jesus in work clothes present. Vocational only. No combat.
+Tech can play: full sandbox (real pressures/faults, parts LEFT, hold both dials full green 0.0 ~1s), electrical ladder/lugs/callback/no-cool sheet, All-Star Exam, service calls, mini-split, HUB AI, HVAC Jesus in work clothes. First-year lock enforced.
 
-Next job: Play manifold school on phone, confirm HOLD both dials full green ~1s until solid 0.0 does not seat early. Dual SKU: store build must strip Lincoln marks.
+No combat. Dual SKU clean (store strips Lincoln marks). Gauges of God still DLC.
+
+Next job: tighter no-cool prove order lock or board-code door-sticker flash with why.
