@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1830: cleaned duplicate STOP in first-year lock. HUB shop floor reminds clear pan first on float. Fault buttons ≥88px for gloves. Manifold School guided strip via ltOpenMode. No-cool prove steps lock — correct path only advances. Early release on either dial resets BOTH zeros. Full re-prove. Phone diamond full visible. Clock In lands shop floor. School SKU. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Clear pan FIRST on float. Vocational only. No combat. */
-const VER = "lt-allstars-v1830";
+/* HVAC Allstars — offline cache (v1831: fault buttons min 88px x 88px enforced for gloves on all viewports. HUB shop floor reminds clear pan first on float. Manifold School guided strip via ltOpenMode. No-cool prove steps lock — correct path only advances. Early release on either dial resets BOTH zeros. Full re-prove. Phone diamond full visible. Clock In lands shop floor. School SKU. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Clear pan FIRST on float. Vocational only. No combat. */
+const VER = "lt-allstars-v1831";
 const CORE = [
 "./",
 "./index.html",
@@ -8,7 +8,7 @@ const CORE = [
 "./style.css?v=160",
 "./svc-feedback-form.css?v=1",
 "./svc-rail.css?v=1",
-"./sandbox-layout.css?v=47",
+"./sandbox-layout.css?v=48",
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",

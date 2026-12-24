@@ -53,3 +53,5 @@ position:relative !important; z-index:10 !important; background:rgba(11,18,32,0.
   font-size: 14px !important;
   margin: 3px !important;
 }
+/* Glove target: fault chips ≥88px for shop floor hands */
+#sandbox-root #sb-faults .btn{min-height:88px !important;min-width:88px !important;box-sizing:border-box;}
