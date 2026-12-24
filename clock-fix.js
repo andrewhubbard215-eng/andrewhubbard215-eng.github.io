@@ -48,7 +48,7 @@
       '<button type="button" class="btn" data-mode="film" style="min-height:88px">Component film</button>' +
       '<button type="button" class="btn" data-mode="shoplabs" style="min-height:88px">Lab packets</button>' +
       '</div>' +
-      '<p style="text-align:center;padding:12px;color:#c9b48a;font-size:14px">HUB: LOTO first. Prove ZERO both dials full green 0.0. Parts LEFT. Seat 4, Start, STABLE 2 min, FEEL LINES (liq warm / suc cool). EQUALIZED ≠ charge — DO NOT RECOVER. No combat.</p>';
+      '<p style="text-align:center;padding:12px;color:#c9b48a;font-size:14px">HUB: LOTO first. Prove ZERO both dials full green 0.0. Parts LEFT. Seat 4, Start, STABLE 2 min, FEEL LINES (liq warm / suc cool). EQUALIZED ≠ charge — DO NOT RECOVER. On float: CLEAR PAN FIRST then re-prove. No combat.</p>';
     root.querySelectorAll("[data-mode]").forEach(function(btn) {
       btn.addEventListener("click", function() {
         var m = btn.getAttribute("data-mode");
