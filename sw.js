@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1827: Manifold School guided strip via ltOpenMode. No-cool prove steps lock — correct path only advances. Early release on either dial resets BOTH zeros. Full re-prove. Phone diamond full visible. Clock In lands shop floor. School SKU. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Clear pan FIRST on float. Vocational only. No combat. */
-const VER = "lt-allstars-v1827";
+/* HVAC Allstars — offline cache (v1828: Fault buttons ≥88px for gloves. Manifold School guided strip via ltOpenMode. No-cool prove steps lock — correct path only advances. Early release on either dial resets BOTH zeros. Full re-prove. Phone diamond full visible. Clock In lands shop floor. School SKU. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Clear pan FIRST on float. Vocational only. No combat. */
+const VER = "lt-allstars-v1828";
 const CORE = [
 "./",
 "./index.html",
@@ -12,7 +12,7 @@ const CORE = [
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
-"./phone-floor.css?v=64",
+"./phone-floor.css?v=65",
 "./phone-sandbox-fit.css?v=28",
 "./phone-p0.css?v=20",
 "./phone-rail.css?v=10",
