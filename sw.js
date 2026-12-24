@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1822: Stable live. Phone diamond full visible. Morning shift layout force. Clock In lands shop floor. School SKU note. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. Why-Never-Jump float clear-pan step. */
-const VER = "lt-allstars-v1822";
+/* HVAC Allstars — offline cache (v1823: Early release on either dial resets BOTH zeros. Full re-prove. Phone diamond full visible. Clock In lands shop floor. School SKU. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. */
+const VER = "lt-allstars-v1823";
 const CORE = [
 "./",
 "./index.html",
@@ -34,7 +34,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./analog-gauges.js?v=19",
-"./hold-zero-feedback.js?v=23",
+"./hold-zero-feedback.js?v=24",
 "./clock-form.js?v=4",
 "./clock-fix.js",
 "./clock-in-floor.js?v=58",
