@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v19.5: early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v25: larger progress text for gloves. Early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -67,7 +67,7 @@
     if (!el) {
       el = document.createElement("div");
       el.id = id;
-      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:64px;padding:10px 16px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:110px;text-align:center;";
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:72px;padding:12px 18px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:140px;text-align:center;";
       el.textContent = "";
       cv.style.position = "relative";
       if (cv.parentNode) { cv.parentNode.style.position = "relative"; cv.parentNode.appendChild(el); }
@@ -93,7 +93,7 @@
       cv.classList.remove("holding-zero");
       cv.dataset.proven = "1";
       cv.style.opacity = "1";
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713 GLOVES"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "44px"; p.style.padding = "14px 20px";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713 GLOVES"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "48px"; p.style.padding = "16px 22px";
     }
     statusMsg();
   }
@@ -115,7 +115,7 @@
         progEl.style.background = "#7c2d12";
         progEl.style.color = "#fff";
         progEl.style.borderColor = "#fbbf24";
-        progEl.style.fontSize = "48px";
+        progEl.style.fontSize = "56px";
         function tickProg() {
           if (!progress[side] || holds[side]) return;
           var elapsed = Date.now() - startT;
@@ -146,7 +146,7 @@
               p.style.background = "#7f1d1d";
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
-              p.style.fontSize = "32px";
+              p.style.fontSize = "36px";
               p.classList.add("early-release");
               setTimeout(function () { if (p && !holds[side] && !progress[side]) { p.textContent = ""; p.classList.remove("early-release"); } }, 3000);
             }
