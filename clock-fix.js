@@ -59,7 +59,10 @@
         if (m === "meter" && window.VoltmeterSchool && typeof window.VoltmeterSchool.open === "function") {
           try { window.VoltmeterSchool.open(); return; } catch(e) {}
         }
-        if (m === "manifold" || m === "sandbox") {
+        if (m === "manifold" && typeof window.ltOpenMode === "function") {
+          try { window.ltOpenMode("manifold"); return; } catch(e) {}
+        }
+        if (m === "sandbox") {
           show("sandbox");
           try { if (typeof window.ltStartSandbox === "function") window.ltStartSandbox(); } catch(e) {}
           return;
