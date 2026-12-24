@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1821: Phone diamond full visible. Morning shift layout force. Clock In lands shop floor. School SKU note. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. Why-Never-Jump float clear-pan step. */
-const VER = "lt-allstars-v1821";
+/* HVAC Allstars — offline cache (v1822: Stable live. Phone diamond full visible. Morning shift layout force. Clock In lands shop floor. School SKU note. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. Why-Never-Jump float clear-pan step. */
+const VER = "lt-allstars-v1822";
 const CORE = [
 "./",
 "./index.html",
