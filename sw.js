@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1825: Early release on either dial resets BOTH zeros. Full re-prove. Phone diamond full visible. Clock In lands shop floor. School SKU. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Clear pan FIRST on float. Vocational only. No combat. */
-const VER = "lt-allstars-v1825";
+/* HVAC Allstars — offline cache (v1826: No-cool prove steps lock — correct path only advances. Early release on either dial resets BOTH zeros. Full re-prove. Phone diamond full visible. Clock In lands shop floor. School SKU. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Clear pan FIRST on float. Vocational only. No combat. */
+const VER = "lt-allstars-v1826";
 const CORE = [
 "./",
 "./index.html",
@@ -20,7 +20,7 @@ const CORE = [
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
 "./ready-stable.js?v=44",
-"./no-cool-prove-sheet.js?v=15",
+"./no-cool-prove-sheet.js?v=16",
 "./board-codes-drill.js?v=4",
 "./loto-lock.js?v=12",
 "./furnace-soo-prove.js?v=2",

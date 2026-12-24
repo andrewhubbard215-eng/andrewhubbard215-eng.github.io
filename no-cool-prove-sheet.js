@@ -1,4 +1,4 @@
-/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float (clear pan first, re-prove after empty, never jump) → coil → T1 → compressor. Door sticker is law. Gloves on. FEEL LINES first. */
+/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float (clear pan first, re-prove after empty, never jump) → coil → T1 → compressor. Door sticker is law. Gloves on. FEEL LINES first. Steps lock: correct path only advances. */
 (function () {
   "use strict";
   var STEPS = [
@@ -65,7 +65,7 @@
         var ok = b.getAttribute("data-ok") === "1";
         if (ok) score++;
         whyMsg = ok ? "RIGHT — " + step.good : "WRONG — " + step.why + " Right path: " + step.good;
-        i++;
+        if (ok) i++;
         draw(wrap);
       };
     });
