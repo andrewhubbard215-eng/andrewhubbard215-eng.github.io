@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1817: SW bump. Clock screen ensure on load. School SKU note. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. */
-const VER = "lt-allstars-v1817";
+/* HVAC Allstars — offline cache (v1818: SW bump. Clock In lands shop floor. School SKU note. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. */
+const VER = "lt-allstars-v1818";
 const CORE = [
 "./",
 "./index.html",
