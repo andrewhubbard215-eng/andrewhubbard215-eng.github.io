@@ -4,6 +4,7 @@
   var STEPS = [
     { ask: "Pressure switch open. Why is jumping it wrong?", good: "It hides a blocked hose, trap, or vent. You light into a dead flue and get CO.", bad: "It gets the heat on so the customer is happy.", why: "The switch is the last safety. Jumping skips the prove path and can kill people. Hose/trap/vent first, then meter, then vacuum vs sticker, switch last." },
     { ask: "Float switch open on a no-cool. Why not jump it?", good: "A full pan floods the coil and compressor. You destroy the system to finish the ticket.", bad: "It makes the contactor pull so I can charge it.", why: "Prove the pan is empty and the switch closes only when safe. Jumping a float is how you fill the return with water." },
+    { ask: "Float open. Pan is full. What do you do before re-proving the switch?", good: "Clear the pan FIRST — empty it, clear trap/vent/hose — then re-prove the switch closes. Never jump.", bad: "Jump the float now so the call finishes, empty the pan later.", why: "Clear pan first. A jumped float floods the coil and compressor. Re-prove the switch only after the pan is empty. Switch last." },
     { ask: "HPC open on the outdoor. Why meter instead of jump?", good: "High pressure can mean dirty condenser, bad fan, or overcharge. Jumping hides the real fault and can wreck the compressor.", bad: "Jumping proves the compressor will run.", why: "Walk the path: call → 240 → R–C → Y → HPC → LPC → float → coil. First open is the problem. Never jump a safety." }
   ];
   var i = 0, score = 0, tried = 0, whyMsg = "";
@@ -39,7 +40,7 @@
 
   function ask() {
     if (i >= STEPS.length) {
-      document.getElementById("sj-ask").textContent = "Done. " + score + " / " + STEPS.length + " correct. A first-year tech meters the path. Never jump. Door sticker is law. Gloves on. FEEL LINES first.";
+      document.getElementById("sj-ask").textContent = "Done. " + score + " / " + STEPS.length + " correct. A first-year tech meters the path. Never jump. Door sticker is law. Gloves on. FEEL LINES first. Clear pan first on float.";
       document.getElementById("sj-choices").innerHTML = "";
       return;
     }

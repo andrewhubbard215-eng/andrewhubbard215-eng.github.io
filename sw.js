@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1818: SW bump. Clock In lands shop floor. School SKU note. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. */
-const VER = "lt-allstars-v1818";
+/* HVAC Allstars — offline cache (v1819: SW bump. Clock In lands shop floor. School SKU note. Meter before hose lock. Parts LEFT. Re-prove ZERO. Gloves on. Equalized ≠ charge — DO NOT RECOVER. Vocational only. No combat. Why-Never-Jump float clear-pan step. */
+const VER = "lt-allstars-v1819";
 const CORE = [
 "./",
 "./index.html",
@@ -38,6 +38,7 @@ const CORE = [
 "./clock-form.js?v=4",
 "./clock-fix.js",
 "./clock-in-floor.js?v=58",
+"./safety-jump-why.js?v=2",
 ];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VER).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () { return null; }); })); }).then(function () { return self.skipWaiting(); }));
