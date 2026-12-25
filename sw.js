@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1844: re-prove ZERO every new ticket clarified in strip. Vocational only. No combat. */
-const VER = "lt-allstars-v1844";
+/* HVAC Allstars — offline cache (v1845: gloves stay on never remove for prove/feel. Vocational only. No combat. */
+const VER = "lt-allstars-v1845";
 const CORE = [
 "./",
 "./index.html",
