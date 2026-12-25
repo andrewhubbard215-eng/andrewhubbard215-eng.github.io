@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1842: one-at-a-time dial hold clarified; version strip trimmed for phone. Vocational only. No combat. */
-const VER = "lt-allstars-v1842";
+/* HVAC Allstars — offline cache (v1843: phone parts rail + faults min-height 64px for gloves;  dial hold clarified; version strip trimmed for phone. Vocational only. No combat. */
+const VER = "lt-allstars-v1843";
 const CORE = [
 "./",
 "./index.html",
@@ -12,9 +12,9 @@ const CORE = [
 "./sandbox-pc.css?v=12",
 "./truck-pouch.css?v=8",
 "./board-codes.css?v=4",
-"./phone-floor.css?v=65",
-"./phone-sandbox-fit.css?v=29",
-"./phone-p0.css?v=20",
+"./phone-floor.css?v=66",
+"./phone-sandbox-fit.css?v=30",
+"./phone-p0.css?v=21",
 "./phone-rail.css?v=10",
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
