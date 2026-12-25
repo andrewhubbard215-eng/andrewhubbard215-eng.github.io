@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1840: cache bust so tonight's shop commits load on Pages. Vocational only. No combat. */
-const VER = "lt-allstars-v1840";
+/* HVAC Allstars — offline cache (v1841: cache bust so tonight's shop commits load on Pages. Vocational only. No combat. */
+const VER = "lt-allstars-v1841";
 const CORE = [
 "./",
 "./index.html",
@@ -22,7 +22,7 @@ const CORE = [
 "./ready-stable.js?v=44",
 "./no-cool-prove-sheet.js?v=16",
 "./board-codes-drill.js?v=4",
-"./loto-lock.js?v=12",
+"./loto-lock.js?v=13",
 "./furnace-soo-prove.js?v=2",
 "./pressure-switch-prove.js?v=8",
 "./inducer-prove.js?v=2",

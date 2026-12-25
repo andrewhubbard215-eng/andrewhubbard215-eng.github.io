@@ -14,7 +14,7 @@
     if (st) {
       st.textContent = on
         ? "LOTO locked. METER outdoor 24V R-C / Y BEFORE any hose. Prove ZERO: HOLD both dials FULL green ~1s until BOTH solid green 0.0 (release early = start over). Then seat LEFT. After STABLE: GLOVED HAND FIRST on lines (liq warm / suc cool/sweating) before any SH/SC. Both hot or both cold = STOP — do not add gas. Door sticker is law. Board-code + PS prove path first."
-        : "LOTO unlocked for next ticket. Tap LOCK LOTO first before tools or seat. Meter 24V before hose. Gloves on — feel lines first. Door sticker is law.";
+        : "LOTO unlocked for next ticket. Tap LOCK LOTO first before tools or seat. Meter 24V before hose. On float: CLEAR PAN FIRST (empty, trap/vent/hose) then re-prove switch — never jump. Gloves on — feel lines first. Door sticker is law.";
       st.style.display = "block";
     }
   }
