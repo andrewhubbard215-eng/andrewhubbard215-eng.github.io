@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1845: gloves stay on never remove for prove/feel. Vocational only. No combat. */
-const VER = "lt-allstars-v1845";
+/* HVAC Allstars — offline cache (v1846: reinforced gloves stay on never remove for prove/feel in status copy. Vocational only. No combat. */
+const VER = "lt-allstars-v1846";
 const CORE = [
 "./",
 "./index.html",
@@ -30,7 +30,7 @@ const CORE = [
 "./service.js?v=1",
 "./route-ticket-gauges.js",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=103",
+"./shop-floor-copy.js?v=104",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
