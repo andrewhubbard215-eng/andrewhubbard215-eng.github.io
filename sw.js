@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1841: cache bust so tonight's shop commits load on Pages. Vocational only. No combat. */
-const VER = "lt-allstars-v1841";
+/* HVAC Allstars — offline cache (v1842: one-at-a-time dial hold clarified; version strip trimmed for phone. Vocational only. No combat. */
+const VER = "lt-allstars-v1842";
 const CORE = [
 "./",
 "./index.html",

@@ -33,7 +33,7 @@
         <img src="hub-portrait.jpg" alt="Professor HUB" class="hub-avatar" />
         <div>
           <h1>HVAC Allstars</h1>
-          <p class="lede">Clock In — shop floor. Gloves on every control ≥88px.<br><strong>FIRST YEAR LOCK (do not skip):</strong><br>1. LOTO first (breaker OFF, lock + tag — no tools until locked)<br>2. METER outdoor 24V R-C / Y BEFORE any hose (prove 24V or 0V first)<br>3. Hoses COMPLETELY OFF ports<br>4. HOLD each dial FULL green ~1s until BOTH solid green 0.0 — release early = BOTH RESET (do not seat early)<br>5. Seat LEFT only (Parts LEFT rail)<br>6. EQUALIZED ≠ charge — DO NOT RECOVER. Both hot or both cold = STOP (do not add gas). Wait STABLE, FEEL LINES first with gloves. HVAC Jesus in work clothes teaches this lock.<br>7. On float: CLEAR PAN FIRST (empty pan, trap/vent/hose) — re-prove switch closes only after pan empty. Never jump the switch.<br>Re-prove ZERO every NEW ticket (both dials full green 0.0). Never jump a safety. Door sticker is law. Service choices ≥88px. Gloves stay on.</p>
+          <p class="lede">Clock In — shop floor. Gloves on every control ≥88px.<br><strong>FIRST YEAR LOCK (do not skip):</strong><br>1. LOTO first (breaker OFF, lock + tag — no tools until locked)<br>2. METER outdoor 24V R-C / Y BEFORE any hose (prove 24V or 0V first)<br>3. Hoses COMPLETELY OFF ports<br>4. HOLD each dial FULL green ~1s until BOTH solid green 0.0 — one at a time is OK; release early = BOTH RESET (do not seat early)<br>5. Seat LEFT only (Parts LEFT rail)<br>6. EQUALIZED ≠ charge — DO NOT RECOVER. Both hot or both cold = STOP (do not add gas). Wait STABLE, FEEL LINES first with gloves. HVAC Jesus in work clothes teaches this lock.<br>7. On float: CLEAR PAN FIRST (empty pan, trap/vent/hose) — re-prove switch closes only after pan empty. Never jump the switch.<br>Re-prove ZERO every NEW ticket (both dials full green 0.0). Never jump a safety. Door sticker is law. Service choices ≥88px. Gloves stay on.</p>
           <button id="clock-in" class="btn primary big" style="min-height:96px;font-size:1.15rem;padding:18px 28px" title="Gloves on. LOTO first.">Clock In (Gloves on)</button>
         </div>
       </div>
@@ -50,7 +50,7 @@
     <section id="screen-shoplabs" class="screen"><div id="shoplabs-root"></div></section>
     <section id="screen-minisplit" class="screen"><div id="minisplit-root"></div></section>
   </div>
-  <p class="version-strip">HVAC Allstars - v3.5.1841 · School SKU. Parts LEFT. HOLD both dials full green 0.0 ~1s before seat. Early release on either dial resets BOTH — full re-prove locked. Larger glove progress on hold. Re-prove ZERO every NEW ticket (both dials full green 0.0). FEEL LINES first (gloves on). EQUALIZED ≠ charge — DO NOT RECOVER. Both hot or both cold = STOP (do not add gas). Prove OPEN (0 V or OL) on meter BEFORE any tool or part. Gloves on. Re-prove every panel. Never jump a safety. Door sticker is law. HVAC Jesus in work clothes. Vocational only. No combat. Shop modes ≥88px. Gloves on every control. Phone diamond full visible. Clear pan FIRST on float (empty, trap/vent/hose) then re-prove switch — never jump. No-cool prove steps lock (correct only advances). Guided manifold strip pinned. Meter before any hose. Store build strips Lincoln marks. Clock In lands shop floor. Fault buttons ≥88px (enforced). HUB reminds clear pan first. First-year lock cleaned (no duplicate STOP). Shop floor stable — real pressures, faults, parts LEFT only. Phone glove targets 88px. Hold feedback buttons 88px.</p>
+  <p class="version-strip">HVAC Allstars - v3.5.1842 · School SKU. Parts LEFT. HOLD both dials full green 0.0 ~1s before seat (one at a time OK). Early release on either dial resets BOTH. Re-prove ZERO every NEW ticket. FEEL LINES first (gloves on). EQUALIZED ≠ charge — DO NOT RECOVER. Both hot/cold = STOP. Prove OPEN (0 V or OL) BEFORE any tool. Never jump a safety. Clear pan FIRST on float. Vocational only. No combat. Shop modes ≥88px. Store build strips Lincoln marks. Shop floor stable — real pressures, faults, parts LEFT only.</p>
   <script src="analog-gauges.js?v=20"></script>
   <script src="hold-zero-feedback.js?v=26"></script>
   <script src="service.js"></script>
@@ -94,7 +94,7 @@
   <script src="shop-floor-return.js?v=1"></script>
   <script>
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js?v=1840').catch(function () {});
+      navigator.serviceWorker.register('./sw.js?v=1842').catch(function () {});
     }
   </script>
 </body>
