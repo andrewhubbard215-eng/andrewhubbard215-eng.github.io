@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v25: larger progress text for gloves. Early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v26: glove min-height 88px enforced on buttons. Early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -12,7 +12,7 @@
       50% { background: #ef4444; }
     }
     .holding-zero { animation: hold-pulse 0.4s ease-in-out infinite; box-shadow: 0 0 0 8px #fbbf24; }
-    #feel-confirm, .btn { min-height: 72px !important; min-width: 72px !important; font-size: 15px; }
+    #feel-confirm, .btn { min-height: 88px !important; min-width: 88px !important; font-size: 16px; }
     .early-release { animation: early-flash 0.3s ease-in-out 4; }
     .mode-card, .game-name-btn { min-height: 88px !important; font-size: 16px !important; padding: 16px 18px !important; }
     #sb-formula { font-size: 18px !important; font-weight: bold; line-height: 1.4; padding: 8px; background: #1e293b; color: #fef3c7; border-radius: 4px; }
