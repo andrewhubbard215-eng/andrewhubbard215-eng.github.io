@@ -1,20 +1,20 @@
-/* Phone sandbox fit — glove targets + gauge readability. v26: diamond 58vh whole visible. Status max-height 120px. Fault chips ≥64px. Glove targets stay 64px. Left rail clear for drag. */
+/* Phone sandbox fit — glove targets + gauge readability. v29: glove targets ≥88px. Fault chips ≥88px. Diamond whole visible. Left rail clear for drag. */
 @media (max-width: 900px) {
   #sandbox-root .sb-palette button,
   #sandbox-root aside.sb-palette .btn,
   #sandbox-root [data-part] {
-    min-height: 64px !important;
-    min-width: 72px !important;
-    font-size: 13px !important;
-    padding: 8px 4px !important;
+    min-height: 88px !important;
+    min-width: 88px !important;
+    font-size: 14px !important;
+    padding: 10px 6px !important;
     touch-action: manipulation;
   }
   #sandbox-root #sb-faults .btn,
   #sandbox-root #sb-faults button {
-    min-height: 64px !important;
-    min-width: 64px !important;
-    font-size: 14px !important;
-    padding: 10px 8px !important;
+    min-height: 88px !important;
+    min-width: 88px !important;
+    font-size: 15px !important;
+    padding: 12px 8px !important;
   }
   #sandbox-root .sb-gauges,
   #sb-gauge-run {
@@ -86,7 +86,7 @@
   #sandbox-root #sb-faults {
     order: 1 !important;
     flex: 0 0 auto !important;
-    max-height: 72px !important;
+    max-height: 96px !important;
     overflow-x: auto !important;
     overflow-y: hidden !important;
   }
