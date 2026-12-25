@@ -109,7 +109,7 @@
     if (chip) {
       chip.style.display = on ? "none" : "block";
       if (!on && lo != null && hi != null && Math.abs(lo - hi) <= 8) {
-        chip.textContent = "EQUALIZED ≠ charge — DO NOT RECOVER. GLOVES ON. FEEL LINES first. Hoses OFF. HOLD BOTH dials FULL green ~1s until solid green 0.0 on BOTH. Then seat 4 LEFT only. Start → wait STABLE → SH/SC."; chip.style.background = "#8B0000"; chip.style.color = "#fff"; chip.style.fontWeight = "bold"; chip.style.padding = "8px 12px"; chip.style.borderRadius = "4px";
+        chip.textContent = "EQUALIZED — charge migrated to colder coil. DO NOT RECOVER. No SH/SC until compressor runs. GLOVES ON. FEEL LINES first (both hot or both cold = STOP). HOLD both dials full green 0.0 ~1s then seat 4 LEFT."; chip.style.background = "#8B0000"; chip.style.color = "#fff"; chip.style.fontWeight = "bold"; chip.style.padding = "12px 16px"; chip.style.borderRadius = "6px"; chip.style.fontSize = "16px"; chip.style.lineHeight = "1.4"; chip.style.minHeight = "64px";
       } else if (!on) {
         chip.textContent = "STANDING — compressor off. No SH/SC until it runs.";
       }
