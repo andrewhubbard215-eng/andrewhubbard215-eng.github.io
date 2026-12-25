@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1843: phone parts rail + faults min-height 64px for gloves;  dial hold clarified; version strip trimmed for phone. Vocational only. No combat. */
-const VER = "lt-allstars-v1843";
+/* HVAC Allstars — offline cache (v1844: re-prove ZERO every new ticket clarified in strip. Vocational only. No combat. */
+const VER = "lt-allstars-v1844";
 const CORE = [
 "./",
 "./index.html",
