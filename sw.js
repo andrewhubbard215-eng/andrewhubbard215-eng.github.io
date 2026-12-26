@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1857: Gloves stay on the whole job. Shop floor stable. Vocational only. No combat. */
-const VER = "lt-allstars-v1857";
+/* HVAC Allstars — offline cache (v1858: Gloves stay on the whole job. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1858";
 const CORE = [
 "./",
 "./index.html",
