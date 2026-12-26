@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1850: reinforce GLOVES STAY ON in strip + lock. Shop floor stable. Vocational only. No combat. */
-const VER = "lt-allstars-v1850";
+/* HVAC Allstars — offline cache (v1851: phone gauges 130px for clearer pressures. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1851";
 const CORE = [
 "./",
 "./index.html",
