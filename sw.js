@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1851: phone gauges 130px for clearer pressures. Shop floor stable. Vocational only. No combat. */
-const VER = "lt-allstars-v1851";
+/* HVAC Allstars — offline cache (v1852: align analog-gauges ?v=22. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1852";
 const CORE = [
 "./",
 "./index.html",
@@ -34,7 +34,7 @@ const CORE = [
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
-"./analog-gauges.js?v=20",
+"./analog-gauges.js?v=22",
 "./hold-zero-feedback.js?v=26",
 "./clock-form.js?v=4",
 "./clock-fix.js",
