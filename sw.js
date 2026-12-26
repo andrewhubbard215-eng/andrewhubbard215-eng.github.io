@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1855: Inducer prove +1 vacuum-vs-sticker step. Shop floor stable. Vocational only. No combat. */
-const VER = "lt-allstars-v1855";
+/* HVAC Allstars — offline cache (v1856: Inducer prove path reinforced with gloves/FEEL LINES/never jump. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1856";
 const CORE = [
 "./",
 "./index.html",
@@ -25,7 +25,7 @@ const CORE = [
 "./loto-lock.js?v=13",
 "./furnace-soo-prove.js?v=2",
 "./pressure-switch-prove.js?v=9",
-"./inducer-prove.js?v=2",
+"./inducer-prove.js?v=3",
 "./lugs-color-drill.js?v=1",
 "./service.js?v=1",
 "./route-ticket-gauges.js",
