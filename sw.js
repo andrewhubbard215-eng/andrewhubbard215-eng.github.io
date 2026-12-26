@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1852: align analog-gauges ?v=22. Shop floor stable. Vocational only. No combat. */
-const VER = "lt-allstars-v1852";
+/* HVAC Allstars — offline cache (v1853: NEXT step tip. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1853";
 const CORE = [
 "./",
 "./index.html",
@@ -30,7 +30,7 @@ const CORE = [
 "./service.js?v=1",
 "./route-ticket-gauges.js",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=104",
+"./shop-floor-copy.js?v=105",
 "./sandbox-seat-nudge.js?v=2",
 "./land-lugs-route.js",
 "./electrical-phone.js",
