@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1853: NEXT step tip. Shop floor stable. Vocational only. No combat. */
-const VER = "lt-allstars-v1853";
+/* HVAC Allstars — offline cache (v1854: NEXT step tip. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1854";
 const CORE = [
 "./",
 "./index.html",
@@ -24,7 +24,7 @@ const CORE = [
 "./board-codes-drill.js?v=4",
 "./loto-lock.js?v=13",
 "./furnace-soo-prove.js?v=2",
-"./pressure-switch-prove.js?v=8",
+"./pressure-switch-prove.js?v=9",
 "./inducer-prove.js?v=2",
 "./lugs-color-drill.js?v=1",
 "./service.js?v=1",
