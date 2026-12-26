@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1856: Inducer prove path reinforced with gloves/FEEL LINES/never jump. Shop floor stable. Vocational only. No combat. */
-const VER = "lt-allstars-v1856";
+/* HVAC Allstars — offline cache (v1857: Gloves stay on the whole job. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1857";
 const CORE = [
 "./",
 "./index.html",
