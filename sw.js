@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1854: NEXT step tip. Shop floor stable. Vocational only. No combat. */
-const VER = "lt-allstars-v1854";
+/* HVAC Allstars — offline cache (v1855: Inducer prove +1 vacuum-vs-sticker step. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1855";
 const CORE = [
 "./",
 "./index.html",
