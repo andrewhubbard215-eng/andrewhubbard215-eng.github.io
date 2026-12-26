@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1859: Gloves stay on whole job — never remove. Re-prove zero every ticket. Vocational only. No combat. */
-const VER = "lt-allstars-v1859";
+/* HVAC Allstars — offline cache (v1860: Load sandbox.js so bay paints. Gloves stay on. Vocational only. No combat. */
+const VER = "lt-allstars-v1860";
 const CORE = [
 "./",
 "./index.html",
@@ -19,6 +19,7 @@ const CORE = [
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
+"./sandbox.js",
 "./ready-stable.js?v=44",
 "./no-cool-prove-sheet.js?v=16",
 "./board-codes-drill.js?v=4",
