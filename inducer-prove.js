@@ -42,7 +42,7 @@
 
   function ask() {
     if (i >= STEPS.length) {
-      document.getElementById("ind-ask").textContent = "Done. " + score + " / " + STEPS.length + " correct. Path: motor 24V → spin → clear hose/trap/vent → vacuum vs sticker → switch LAST. Gloves on. Never jump a safety. FEEL LINES first on the live unit.";
+      document.getElementById("ind-ask").textContent = "Done. " + score + " / " + STEPS.length + " correct. Path: motor 24V → spin → clear hose/trap/vent → vacuum vs sticker → switch LAST. Gloves on the whole job. Never jump a safety. FEEL LINES first on the live unit (liq warm / suc cool). Both hot or both cold = STOP. EQUALIZED ≠ charge — DO NOT RECOVER.";
       document.getElementById("ind-choices").innerHTML = "";
       return;
     }
