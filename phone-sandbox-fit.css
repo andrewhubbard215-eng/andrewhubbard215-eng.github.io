@@ -1,4 +1,4 @@
-/* Phone sandbox fit — glove targets + gauge readability. v29: glove targets ≥88px. Fault chips ≥88px. Diamond whole visible. Left rail clear for drag. */
+/* Phone sandbox fit — glove targets + gauge readability. v30: gauges 130px for clearer numbers on phone. Fault chips ≥88px. Diamond whole visible. Left rail clear for drag. */
 @media (max-width: 900px) {
   #sandbox-root .sb-palette button,
   #sandbox-root aside.sb-palette .btn,
@@ -22,8 +22,8 @@
   }
   #sandbox-root .sb-gauges canvas,
   #sb-analog canvas {
-    width: 110px !important;
-    height: 110px !important;
+    width: 130px !important;
+    height: 130px !important;
     touch-action: manipulation;
   }
   #sandbox-root .sb-status,
