@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1849: SW registration cache-bust matched to content version. Gloves stay on. Vocational only. No combat. */
-const VER = "lt-allstars-v1849";
+/* HVAC Allstars — offline cache (v1850: reinforce GLOVES STAY ON in strip + lock. Shop floor stable. Vocational only. No combat. */
+const VER = "lt-allstars-v1850";
 const CORE = [
 "./",
 "./index.html",
