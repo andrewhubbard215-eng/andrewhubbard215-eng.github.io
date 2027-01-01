@@ -124,3 +124,23 @@
     btn.setAttribute("aria-pressed", "true");
   }, true);
 })();
+
+/* v3: sticky PARTS LEFT ONLY banner for first-year phone scan in sandbox. Vocational. Gloves. No combat. */
+(function(){
+  function ensurePartsBanner(){
+    var root = document.getElementById("sandbox-root");
+    if (!root || !document.getElementById("screen-sandbox") || !document.getElementById("screen-sandbox").classList.contains("active")) return;
+    var ban = document.getElementById("parts-left-banner");
+    if (!ban) {
+      ban = document.createElement("div");
+      ban.id = "parts-left-banner";
+      ban.setAttribute("role", "status");
+      ban.style.cssText = "position:sticky;top:0;z-index:50;background:#166534;color:#ecfdf5;padding:14px 12px;margin:0 0 8px 0;border-radius:8px;font-size:18px;font-weight:bold;text-align:center;min-height:88px;display:flex;align-items:center;justify-content:center;line-height:1.3;box-shadow:0 2px 8px rgba(0,0,0,.4);";
+      ban.textContent = "PARTS LEFT ONLY — TAP the LEFT buttons (COMP LEFT · COND LEFT · TXV LEFT · EVAP LEFT) to seat. Do not drag from right. Gloves stay on. Then HOLD ZERO both dials full green ~1s.";
+      if (root.firstChild) root.insertBefore(ban, root.firstChild);
+      else root.appendChild(ban);
+    }
+  }
+  ensurePartsBanner();
+  setInterval(ensurePartsBanner, 1200);
+})();
