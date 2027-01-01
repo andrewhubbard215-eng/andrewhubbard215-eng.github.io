@@ -1,10 +1,10 @@
-/* HVAC Allstars — offline cache (v1949: sync CORE to shop-floor-copy.js?v=126 so tonight's GLOVES ON + STANDING ≠ CHARGE + AMBIENT FIRST + TAP RED LOCK LOTO FIRST status lead loads on Pages. Thumb stays down on green bar. Vocational. No combat. */
-const VER = "lt-allstars-v1949";
+/* HVAC Allstars — offline cache (v1950: sandbox-layout.css?v=49 so #sb-run Seat 4 LEFT first is 88px glove target. Vocational playability. No combat. */
+const VER = "lt-allstars-v1950";
 const CORE = [
 "./",
 "./index.html",
 "./style.css?v=171",
-"./sandbox-layout.css?v=48",
+"./sandbox-layout.css?v=49",
 "./sandbox-pc.css?v=12",
 "./phone-floor.css?v=67",
 "./phone-sandbox-fit.css?v=35",
