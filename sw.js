@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1954: hold-zero live % in status + overlay, 88px bar. Vocational playability. No combat. */
-const VER = "lt-allstars-v1954";
+/* HVAC Allstars — offline cache (v1955: clock-in NEXT STEP banner (gloves, LOTO first) for first-year phone scan. Vocational playability. No combat. */
+const VER = "lt-allstars-v1955";
 const CORE = [
 "./",
 "./index.html",
