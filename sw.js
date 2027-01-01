@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1948: shop-floor status leads with GLOVES ON WHOLE JOB + STANDING ≠ CHARGE + AMBIENT FIRST (read outdoor temp + indoor return BEFORE charge call, dirty filter = low airflow STOP) for phone first-years. Thumb stays down on green bar. Vocational. No combat. */
-const VER = "lt-allstars-v1948";
+/* HVAC Allstars — offline cache (v1949: sync CORE to shop-floor-copy.js?v=126 so tonight's GLOVES ON + STANDING ≠ CHARGE + AMBIENT FIRST + TAP RED LOCK LOTO FIRST status lead loads on Pages. Thumb stays down on green bar. Vocational. No combat. */
+const VER = "lt-allstars-v1949";
 const CORE = [
 "./",
 "./index.html",
@@ -24,7 +24,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=125",
+"./shop-floor-copy.js?v=126",
 "./sandbox-seat-nudge.js?v=2",
 "./ready-stable.js?v=44",
 "./no-cool-prove-sheet.js?v=18",
