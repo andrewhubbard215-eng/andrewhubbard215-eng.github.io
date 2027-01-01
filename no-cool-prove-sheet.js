@@ -1,4 +1,4 @@
-/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float (CLEAR PAN FIRST, re-prove after empty, never jump) → coil → T1 → compressor. Door sticker is law. Gloves on. FEEL LINES first. Steps lock: correct path only advances. Saturday service: follow this meter path — prove OPEN (0 V or OL) before any touch. v18: added HPC open step with why-wrong. */
+/* No-Cool Prove Path Sheet — vocational drill. call → 240 → disconnect → R–C → Y → HPC → LPC → float (CLEAR PAN FIRST, re-prove after empty, never jump) → coil → T1 → compressor. Door sticker is law. Gloves on. FEEL LINES first. Steps lock: correct path only advances. Saturday service: follow this meter path — prove OPEN (0 V or OL) before any touch. v19: narrow-glass button text wraps cleanly (≥88px gloves), shorter why on phone. */
 (function () {
   "use strict";
   var STEPS = [
@@ -53,9 +53,9 @@
       "<p class='eyebrow' style='background:#1e293b;padding:8px;border-radius:4px;'>Prove OPEN (0 V or OL) on the meter BEFORE any touch or replace. Never jump a safety. Gloves on. Clear pan first then re-prove float. HPC: prove cause before switch.</p>" +
       "<p class='eyebrow'>" + (i + 1) + " of " + STEPS.length + "</p>" +
       "<p>" + step.ask + "</p>" +
-      "<div class='el-locker-opts'>" +
-      "<button class='btn' style='min-height:88px;padding:12px 16px;font-size:16px;' data-ok='1'>" + step.good + "</button>" +
-      "<button class='btn' style='min-height:88px;padding:12px 16px;font-size:16px;' data-ok='0'>" + step.bad + "</button>" +
+      "<div class='el-locker-opts' style='display:flex;flex-direction:column;gap:12px;'>" +
+      "<button class='btn' style='min-height:88px;padding:12px 16px;font-size:16px;white-space:normal;word-wrap:break-word;line-height:1.3;text-align:left;' data-ok='1'>" + step.good + "</button>" +
+      "<button class='btn' style='min-height:88px;padding:12px 16px;font-size:16px;white-space:normal;word-wrap:break-word;line-height:1.3;text-align:left;' data-ok='0'>" + step.bad + "</button>" +
       "</div>" +
       "<p class='hub-chip' style='margin-top:12px'>" + (whyMsg || "Meter the path. Never jump a safety. Gloves on.") + "</p>" +
       "<p class='muted'>Score " + score + "/" + tried + "</p>";
