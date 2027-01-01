@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1962: phone LEFT rail part buttons min-height 88px for glove hit accuracy. Vocational playability. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1962";
+/* HVAC Allstars — offline cache (v1963: tighter NEXT status lead on loop open — HOLD ZERO thumb stays down first for phone scan. Vocational. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1963";
 const CORE = [
 "./",
 "./index.html",
