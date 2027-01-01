@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1959: clock-in NEXT STEP tighter for phone — AMBIENT FIRST + THUMB STAYS DOWN. Vocational playability. No combat. */
-const VER = "lt-allstars-v1959";
+/* HVAC Allstars — offline cache (v1960: status NEXT STEP tighter for phone — LOCK LOTO FIRST + THUMB STAYS DOWN + AMBIENT FIRST. Vocational playability. No combat. */
+const VER = "lt-allstars-v1960";
 const CORE = [
 "./",
 "./index.html",
@@ -24,7 +24,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=128",
+"./shop-floor-copy.js?v=129",
 "./sandbox-seat-nudge.js?v=3",
 "./ready-stable.js?v=44",
 "./no-cool-prove-sheet.js?v=18",
