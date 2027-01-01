@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1957: sandbox NEXT STEP status tighter for phone — LOCK LOTO FIRST + AMBIENT FIRST + dirty filter STOP. Vocational playability. No combat. */
-const VER = "lt-allstars-v1957";
+/* HVAC Allstars — offline cache (v1958: clock-in NEXT STEP banner tighter for phone — LOTO FIRST + THUMB STAYS DOWN. Vocational playability. No combat. */
+const VER = "lt-allstars-v1958";
 const CORE = [
 "./",
 "./index.html",
