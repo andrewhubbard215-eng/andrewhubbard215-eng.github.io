@@ -1,0 +1,1 @@
+SHOP-NOTE-2026-01-01-morning.md: v3.5.1951 phone DX diamond whole visible, left rail 110px for drag from parts tray onto boxes, HUB chip not covering labs. Ladder readable. Vocational upgrade: phone fit for first-year techs. No combat. Gloves ≥88px.
