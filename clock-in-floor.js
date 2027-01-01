@@ -41,6 +41,7 @@
   function openMode(m) {
     if (!m || m === "character") return;
     if (m === "hub") return goHub();
+    if (m === "exam") m = "quiz"; /* All-Star Exam card opens the exam (quiz-root), not the empty screen-exam. */
     if (m === "sandbox" && typeof window.ltStartSandbox === "function") {
       try { window.ltStartSandbox(); return; } catch (_) {}
     }

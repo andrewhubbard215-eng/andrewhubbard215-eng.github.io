@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1953: hold-zero live % in status + overlay, 88px bar. Vocational playability. No combat. */
-const VER = "lt-allstars-v1953";
+/* HVAC Allstars — offline cache (v1954: hold-zero live % in status + overlay, 88px bar. Vocational playability. No combat. */
+const VER = "lt-allstars-v1954";
 const CORE = [
 "./",
 "./index.html",
@@ -19,7 +19,7 @@ const CORE = [
 "./hold-zero-feedback.js?v=32",
 "./service.js",
 "./route-ticket-gauges.js",
-"./clock-in-floor.js?v=60",
+"./clock-in-floor.js?v=61",
 "./route-floor.js",
 "./land-lugs-route.js",
 "./electrical-phone.js",
