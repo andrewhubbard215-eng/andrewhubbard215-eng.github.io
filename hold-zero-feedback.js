@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v32: hold progress shows seconds + % fill, minHeight 88px for gloves. THUMB STAYS DOWN. Early release resets BOTH. Vocational. Early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. THUMB STAYS DOWN ON BAR — release early resets BOTH. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v33: hold progress shows seconds + % fill, minHeight 88px for gloves. THUMB STAYS DOWN. Early release resets BOTH. Vocational. Early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. THUMB STAYS DOWN ON BAR — release early resets BOTH. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -42,7 +42,7 @@
     });
     window.LTBothZeroProven = false;
   }
-  function statusMsg() {
+  function statusMsg(livePct) {
     var st = document.getElementById("sb-status");
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
@@ -58,7 +58,8 @@
     if (holds.high) parts.push("HIGH proven");
     else if (progress.high > 0) parts.push("HOLDING HIGH — THUMB STAYS DOWN ON BAR (early release resets BOTH)");
     var proven = (holds.low ? 1 : 0) + (holds.high ? 1 : 0);
-    var msg = "ZERO " + proven + "/2. THUMB STAYS DOWN ON GREEN BAR ONLY. " + (parts.length ? parts.join(" · ") : "HOLD each dial FULL green ~1s until solid 0.0 (one then other OK).") + " Early release resets BOTH. Both proven before seat LEFT. Re-prove every ticket. GLOVES ON.");
+    var pctNote = livePct ? " HOLDING " + livePct + "% — " : " ";
+    var msg = "ZERO " + proven + "/2." + pctNote + "THUMB STAYS DOWN ON GREEN BAR ONLY. " + (parts.length ? parts.join(" · ") : "HOLD each dial FULL green ~1s until solid 0.0 (one then other OK).") + " Early release resets BOTH. Both proven before seat LEFT. Re-prove every ticket. GLOVES ON.");
     if (chip) chip.textContent = msg;
     if (st) st.textContent = msg;
   }
@@ -127,6 +128,7 @@
           var pct = Math.min(100, (elapsed / 1000) * 100);
           progEl.style.background = "linear-gradient(to right, #16a34a " + pct + "%, #7c2d12 " + pct + "%)";
           progEl.textContent = "HOLD " + (elapsed/1000).toFixed(1) + "s (" + Math.round(pct) + "%) — THUMB STAYS DOWN";
+          statusMsg(Math.round(pct));
           if (elapsed < 1000) timers[side + "raf"] = requestAnimationFrame(tickProg);
           else prove(side);
         }
