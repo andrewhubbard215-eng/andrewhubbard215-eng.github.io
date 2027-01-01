@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1956: sandbox PARTS LEFT ONLY sticky banner (tap LEFT buttons to seat, gloves on, HOLD ZERO). Vocational playability. No combat. */
-const VER = "lt-allstars-v1956";
+/* HVAC Allstars — offline cache (v1957: sandbox NEXT STEP status tighter for phone — LOCK LOTO FIRST + AMBIENT FIRST + dirty filter STOP. Vocational playability. No combat. */
+const VER = "lt-allstars-v1957";
 const CORE = [
 "./",
 "./index.html",
@@ -24,7 +24,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=126",
+"./shop-floor-copy.js?v=127",
 "./sandbox-seat-nudge.js?v=3",
 "./ready-stable.js?v=44",
 "./no-cool-prove-sheet.js?v=18",
