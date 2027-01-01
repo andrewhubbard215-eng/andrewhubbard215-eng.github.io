@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1951: sandbox-layout.css?v=49 so #sb-run Seat 4 LEFT first is 88px glove target. Vocational playability. No combat. */
-const VER = "lt-allstars-v1951";
+/* HVAC Allstars — offline cache (v1952: hold-zero progress % + 88px bar. Vocational playability. No combat. */
+const VER = "lt-allstars-v1952";
 const CORE = [
 "./",
 "./index.html",
@@ -16,7 +16,7 @@ const CORE = [
 "./sku.js?v=17",
 "./sandbox.js",
 "./analog-gauges.js?v=26",
-"./hold-zero-feedback.js?v=31",
+"./hold-zero-feedback.js?v=32",
 "./service.js",
 "./route-ticket-gauges.js",
 "./clock-in-floor.js?v=60",
