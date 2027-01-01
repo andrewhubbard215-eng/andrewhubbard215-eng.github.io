@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1961: no-cool prove sheet buttons wrap clean on narrow glass for gloves. Vocational playability. No combat. */
-const VER = "lt-allstars-v1961";
+/* HVAC Allstars — offline cache (v1962: phone LEFT rail part buttons min-height 88px for glove hit accuracy. Vocational playability. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1962";
 const CORE = [
 "./",
 "./index.html",
@@ -9,7 +9,7 @@ const CORE = [
 "./phone-floor.css?v=67",
 "./phone-sandbox-fit.css?v=36",
 "./phone-p0.css?v=21",
-"./phone-rail.css?v=10",
+"./phone-rail.css?v=11",
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",
