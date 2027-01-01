@@ -1,0 +1,101 @@
+/* Phone rail — full part names LEFT, diamond stays on glass */
+@media (max-width: 480px) {
+  .sb-layout {
+    grid-template-columns: 108px minmax(0, 1fr) !important;
+  }
+  .sb-palette, .parts-tray, .sb-tray, [data-parts-tray] {
+    width: 108px !important;
+    max-width: 108px !important;
+  }
+  .sb-palette .btn,
+  .parts-tray .btn,
+  [data-parts-tray] .btn {
+    font-size: 12px !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    line-height: 1.15 !important;
+  }
+  body.lab-open #hub-ai,
+  body.lab-open .hub-ai-dock,
+  body.lab-open .hub-chat {
+    max-width: 42vw;
+    max-height: 22vh;
+  }
+}
+
+/* Dispatch sits above the hose drop. Palette stays left. Preview stays up. */
+@media (max-width: 480px) {
+  #lt-dispatch, .svc-rail, #screen-service .svc-card {
+    position: relative !important;
+    bottom: auto !important;
+  }
+  #svc-system-host { padding-bottom: 96px; }
+  #lt-dispatch, #sb-dispatch { position: relative !important; bottom: auto !important; top: auto !important; }
+  .lt-hose, .lt-port, .sb-palette, .parts-tray { position: relative; z-index: 6; }
+  .lt-palette, .sb-palette { left: 0 !important; }
+  #lt-preview { position: sticky; top: 0; z-index: 5; }
+}
+
+/* Phone: sheet scrolls inside 26vh so Hook gauges, preview, and hose drop stay on the glass. Choices stay tappable inside the sheet. */
+@media (max-width: 720px) {
+  #screen-service .svc-rail,
+  #screen-service .svc-sheet {
+    max-height: 26vh !important;
+    overflow-y: auto !important;
+  }
+}
+
+/* v3.5.1227 phone: more clearance so hose/parts drop stays above dispatch bar on small screens. Parts LEFT. No combat. */
+@media (max-width: 480px) {
+  .lt-hose, .lt-port, .sb-palette, .parts-tray {
+    margin-bottom: 12px !important;
+  }
+  #svc-system-host, #lt-ticket-bay { padding-bottom: 128px !important; }
+}
+
+/* Compact part labels on very small widths */
+@media (max-width: 380px) {
+  .sb-palette [data-part] span,
+  .parts-tray [data-part] span {
+    display: block; max-width: 72px; margin: 0 auto;
+    font: 700 10px/1.2 sans-serif !important; letter-spacing: 0;
+    background: rgba(11,18,32,.92); border-radius: 4px; padding: 1px 3px;
+  }
+}
+
+/* v3.5.552 LEFT rail stays put when a part seats: same box before/after, scrollbar space reserved. */
+#sandbox-root .sb-palette, #sandbox-root .parts-tray, #sandbox-root [data-parts-tray] { scrollbar-gutter: stable; overflow-anchor: none; }
+#sandbox-root .sb-palette [data-part], #sandbox-root .parts-tray [data-part], #sandbox-root [data-parts-tray] [data-part] {
+  box-sizing: border-box !important; border-width: 2px !important; border-style: solid !important;
+  min-height: 44px; margin-top: 0; margin-bottom: 4px; transform: none !important;
+}
+#sandbox-root .sb-palette [data-part].primary, #sandbox-root .sb-palette [data-part][aria-pressed="true"],
+#sandbox-root .parts-tray [data-part].primary, #sandbox-root [data-parts-tray] [data-part].primary {
+  border-width: 2px !important; margin-bottom: 4px;
+}
+
+/* v3.5.564 phone PACKS list: no hard-cut button sliver at the bottom edge. Soft fade says more below; buttons snap whole; last one clears the fade. */
+@media (max-width: 720px) {
+  #sandbox-root .sb-zone-b {
+    padding-bottom: 32px !important;
+    scroll-snap-type: y proximity;
+    scroll-padding: 4px 0 32px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+  }
+  #sandbox-root .sb-zone-b > * { scroll-snap-align: start; flex-shrink: 0; }
+}
+
+/* v3.5.1213 phone rail spacing: more room between LEFT part buttons so full names stay readable and tappable on small phones / with gloves. Parts LEFT only. */
+/* v3.5.1229: LEFT rail min-height 52px + gap for glove taps on shop phones. Vocational only. */
+@media (max-width: 480px) {
+  #sandbox-root .sb-palette [data-part],
+  #sandbox-root .parts-tray [data-part],
+  #sandbox-root [data-parts-tray] [data-part] {
+    margin-bottom: 8px !important;
+    padding: 8px 4px !important;
+    min-height: 52px !important;
+    line-height: 1.2 !important;
+  }
+}

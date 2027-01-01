@@ -1,0 +1,1 @@
+Afternoon 2026-12-17. Live play stable. Clock In → Sandbox DX no crash. Shipped phone fault chips + #sb-run min-height 56px (was 44) for gloved hands. v3.5.1446 / SW v1710. Vocational only. Parts LEFT. No combat.

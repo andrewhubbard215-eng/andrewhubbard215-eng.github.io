@@ -1,0 +1,1 @@
+2026-12-28 Morning: v3.5.1888 / SW v1888. Played live — Clock In → shop → sandbox DX stable, no crash. LOTO locks, parts LEFT rail, diamond visible on 390px phone. Shipped Furnace SOO Prove button on shop floor + phone CSS for prove sheets (88px gloves). Vocational only. No combat. Next: hard-refresh phone confirm SOO button and sheet.

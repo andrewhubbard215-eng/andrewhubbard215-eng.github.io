@@ -1,0 +1,153 @@
+/* Phone sandbox fit — glove targets + gauge readability. v35: whole DX diamond visible on phone, left rail drag clear (100px), HUB not covering labs. Gloves ≥88px. Ladder readable. */
+@media (max-width: 900px) {
+  #sandbox-root button,
+  #sandbox-root .btn,
+  #sandbox-root [role="button"] {
+    min-height: 88px !important;
+    min-width: 72px !important;
+    font-size: 14px !important;
+    padding: 8px 6px !important;
+    touch-action: manipulation;
+    box-sizing: border-box;
+  }
+  #sandbox-root .sb-palette button,
+  #sandbox-root aside.sb-palette .btn,
+  #sandbox-root [data-part] {
+    min-height: 88px !important;
+    min-width: 88px !important;
+    font-size: 13px !important;
+    padding: 8px 4px !important;
+    touch-action: manipulation;
+  }
+  #sandbox-root #sb-faults .btn,
+  #sandbox-root #sb-faults button {
+    min-height: 88px !important;
+    min-width: 88px !important;
+    font-size: 15px !important;
+    padding: 12px 8px !important;
+  }
+  #sandbox-root .sb-gauges,
+  #sb-gauge-run {
+    font-size: 14px !important;
+  }
+  #sandbox-root .sb-gauges canvas,
+  #sb-analog canvas {
+    width: 160px !important;
+    height: 160px !important;
+    touch-action: manipulation;
+  }
+  #sandbox-root .sb-status,
+  #sandbox-root #sb-status {
+    font-size: 16px !important;
+    max-height: 120px !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    background: rgba(0,0,0,0.55) !important;
+    padding: 8px 10px !important;
+    border-radius: 4px !important;
+    line-height: 1.3 !important;
+  }
+  #sandbox-root [id$="-prog"] { font-size: 22px !important; padding: 8px 12px !important; border-width: 4px !important; }
+  #sandbox-root #sb-canvas, #sb-canvas-wrap { max-height: 60vh !important; height: 60vh !important; }
+  #feel-lines-banner {
+    position: sticky !important;
+    top: 4px !important;
+    z-index: 20 !important;
+    font-size: 18px !important;
+    padding: 10px 8px !important;
+    margin: 4px 0 !important;
+  }
+  #sandbox-root .hub-chip, #sandbox-root .sb-hub {
+    max-height: 70px !important;
+    overflow-y: auto !important;
+    font-size: 14px !important;
+  }
+}
+/* Morning shift 2026-12-30: force whole DX diamond visible on phone. No overflow push. HUB not covering labs. Left rail clear for drag. */
+@media (max-width: 900px) {
+  #sandbox-root .sb-layout {
+    display: grid !important;
+    grid-template-columns: 100px minmax(0, 1fr) !important;
+    grid-template-rows: auto 1fr auto !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    overflow: hidden !important;
+  }
+  #sandbox-root .sb-main {
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    height: 100% !important;
+    max-height: 100% !important;
+  }
+  #sandbox-root #sb-canvas-wrap,
+  #sandbox-root #sb-canvas {
+    order: 2 !important;
+    flex: 1 1 auto !important;
+    min-height: 260px !important;
+    max-height: 62vh !important;
+    height: auto !important;
+    position: relative !important;
+    top: auto !important;
+    overflow: hidden !important;
+  }
+  #sandbox-root #sb-faults {
+    order: 1 !important;
+    flex: 0 0 auto !important;
+    max-height: 90px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+  }
+  #sandbox-root .sb-status,
+  #sandbox-root #sb-status {
+    order: 3 !important;
+    flex: 0 0 auto !important;
+    max-height: 80px !important;
+  }
+  #sandbox-root .sb-palette {
+    overflow-y: auto !important;
+    max-height: 100% !important;
+  }
+  /* HUB not covering */
+  #sandbox-root .hub-chip,
+  #sandbox-root .sb-hub,
+  .hub-ai-dock {
+    max-height: 50px !important;
+    z-index: 5 !important;
+    pointer-events: auto !important;
+  }
+}
+
+/* v1920 phone: ensure diamond canvas takes remaining space without HUB cover */
+@media (max-width: 480px) {
+  #sandbox-root #sb-canvas {
+    max-height: 64vh !important;
+    height: 64vh !important;
+    min-height: 240px !important;
+  }
+  #sandbox-root .sb-fp, #sb-fp {
+    max-height: 70px !important;
+    overflow-y: auto !important;
+    font-size: 12px !important;
+  }
+}
+
+/* Morning 2026-12-30: furnace SOO and prove sheets readable on phone. Gloves ≥88px. Ladder readable. */
+@media (max-width: 900px) {
+  #furnace-soo-wrap, #ps-prove-wrap, #no-cool-prove-wrap, #board-code-drill-wrap, #inducer-prove-wrap {
+    font-size: 18px !important;
+    line-height: 1.4 !important;
+    padding: 12px !important;
+  }
+  #furnace-soo-wrap button, #ps-prove-wrap button, #no-cool-prove-wrap button, #inducer-prove-wrap button {
+    min-height: 88px !important;
+    font-size: 18px !important;
+    padding: 14px 16px !important;
+  }
+  #furnace-soo-shop-btn {
+    min-height: 88px !important;
+    font-size: 16px !important;
+  }
+}

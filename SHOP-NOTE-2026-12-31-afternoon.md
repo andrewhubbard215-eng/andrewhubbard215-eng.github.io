@@ -1,0 +1,1 @@
+Afternoon shift 2026-12-31: played live (clock-in → shop → sandbox). Stable, no crash. Shipped tighter NEXT STEP status lead: TAP RED LOCK LOTO first for phone first-years. Vocational playability. Gloves on. No combat. Next: check LOTO button visibility on phone after wipe.
