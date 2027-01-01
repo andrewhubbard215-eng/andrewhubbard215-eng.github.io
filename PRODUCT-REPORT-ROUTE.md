@@ -1,8 +1,8 @@
-DATE: 2026-12-31
-LIVE: v3.5.1950
-SW: lt-allstars-v1950 (synced)
-PLAYED: Clock In → shop floor PASS. Sandbox DX loads, parts LEFT, faults live, Start gated. Service calls: ticket + choices present. No-Cool sheet available. Electrical/Lugs, Mini-split, Exam, HUB present. No crash. Layout fills. No leftover. Directions visible. Drops land. Gloves controls ≥88px (fixed #sb-run).
-BROKE: #sb-run (Seat 4 LEFT first) was 48px — under glove target.
-FIXED: sandbox-layout.css min-height 88px on #sb-run / #sb-gauge-run #sb-run. Bumped css?v=49, version strip, SW v1950. Vocational only. No combat. sku.js untouched.
-STILL OPEN: Full guided manifold walk to confirm needles + large center digital psig after actual Start + wait STABLE (automation limited on full seat/start sequence). Meter school full probe sequence.
-NEXT: Manual full manifold guided path (hang/seat/hook/start/read) + complete Meter School chip land.
+DATE: 2027-01-01
+LIVE: v3.5.1957
+SW: lt-allstars-v1957 (synced)
+PLAYED: Clock In → shop floor PASS. Manifold school guided: hang/seat/hook text visible, gauges present, large digital 218 psig readable, needles element present. Meter school: red direction bar fixed at top, Equip ground chip vanishes on land to GND. Sandbox: parts LEFT only, seating buttons, Start gated until loop. Service calls: ticket on rail, next ticket changes fault, system interactable. HUB present, does not cover gauges/COM. Layout fills monitor. No leftover box. Directions visible. Drops land. Gloves controls ≥88px.
+BROKE: none (no crash, leftover, hidden directions, PC layout, or blocked drop).
+FIXED: none this shift (quality bar holds).
+STILL OPEN: Full guided manifold walk to confirm needles MOVE + digital updates after actual Start + wait STABLE (browser automation limited on hold-zero full sequence). Complete unguided Meter School probe R to C 24 VAC confirmation.
+NEXT: Manual full manifold guided path (hang/seat/hook/start/read/clamp/math) on physical PC to confirm live pressures.
