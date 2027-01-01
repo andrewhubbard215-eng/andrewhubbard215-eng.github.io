@@ -88,14 +88,23 @@
 }
 
 /* v3.5.1213 phone rail spacing: more room between LEFT part buttons so full names stay readable and tappable on small phones / with gloves. Parts LEFT only. */
-/* v3.5.1229: LEFT rail min-height 52px + gap for glove taps on shop phones. Vocational only. */
+/* v3.5.1962: LEFT rail part buttons min-height 88px + more padding for glove hit accuracy on shop phones. Thumb stays on button. Vocational only. No combat. */
 @media (max-width: 480px) {
   #sandbox-root .sb-palette [data-part],
   #sandbox-root .parts-tray [data-part],
   #sandbox-root [data-parts-tray] [data-part] {
-    margin-bottom: 8px !important;
-    padding: 8px 4px !important;
-    min-height: 52px !important;
-    line-height: 1.2 !important;
+    margin-bottom: 10px !important;
+    padding: 12px 6px !important;
+    min-height: 88px !important;
+    min-width: 88px !important;
+    line-height: 1.25 !important;
+    touch-action: manipulation !important;
+  }
+  #sandbox-root .sb-palette [data-part]:active,
+  #sandbox-root .parts-tray [data-part]:active,
+  #sandbox-root [data-parts-tray] [data-part]:active {
+    background: #166534 !important;
+    color: #ecfdf5 !important;
+    transform: none !important;
   }
 }
