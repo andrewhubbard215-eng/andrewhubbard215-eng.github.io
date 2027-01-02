@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1963: tighter NEXT status lead on loop open — HOLD ZERO thumb stays down first for phone scan. Vocational. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1963";
+/* HVAC Allstars — offline cache (v1964: tighter phone-scannable NEXT STEP: TAP RED LOCK LOTO FIRST. Then METER 24V. HOLD ZERO full green — THUMB STAYS DOWN. Seat LEFT only. Vocational. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1964";
 const CORE = [
 "./",
 "./index.html",
@@ -24,9 +24,9 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=129",
+"./shop-floor-copy.js?v=130",
 "./sandbox-seat-nudge.js?v=3",
-"./ready-stable.js?v=44",
+"./ready-stable.js?v=46",
 "./no-cool-prove-sheet.js?v=18",
 "./board-codes-drill.js?v=5",
 "./loto-lock.js?v=16",

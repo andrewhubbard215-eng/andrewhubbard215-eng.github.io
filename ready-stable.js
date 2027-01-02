@@ -83,7 +83,7 @@
       if (loto) loto.style.display = "block";
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "NEXT: HOLD ZERO both dials FULL green ~1s — THUMB STAYS DOWN (early release resets BOTH). Then Seat 4 LEFT + Start. STANDING ≠ charge — do not recover. Both hot or both cold = STOP. GLOVES ON whole job. Re-prove ZERO every ticket. Parts LEFT only.";
+        st.textContent = "NEXT: TAP RED LOCK LOTO FIRST. Then METER 24V. HOLD ZERO full green — THUMB STAYS DOWN. Seat LEFT only. STANDING ≠ charge. Dirty filter = STOP. Gloves never off.";
         st.style.color = "#ffffff";
         st.style.fontWeight = "bold";
         st.style.background = "#1e3a8a";
