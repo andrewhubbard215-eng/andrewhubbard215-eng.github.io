@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1973: playtest cache bust. Layout fills, directions visible, digital readable. Vocational. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1973";
+/* HVAC Allstars — offline cache (v1974: stronger AMBIENT FIRST on both-zero proven chip. Vocational. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1974";
 const CORE = [
   "./",
   "./index.html",
