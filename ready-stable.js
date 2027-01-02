@@ -83,7 +83,7 @@
       if (loto) loto.style.display = "block";
       var cur = (st.textContent || "").toLowerCase();
       if (!cur || cur.indexOf("loop open") !== -1 || cur.indexOf("standing") !== -1 || cur.length < 40) {
-        st.textContent = "NEXT: TAP RED LOCK LOTO FIRST. Then METER 24V. HOLD ZERO full green — THUMB STAYS DOWN. Seat LEFT only. STANDING ≠ charge. Dirty filter = STOP. Gloves never off.";
+        st.textContent = "NEXT: TAP RED LOCK LOTO FIRST. Then METER 24V. HOLD ZERO full green — THUMB STAYS DOWN. Seat LEFT only. STANDING ≠ charge. AMBIENT FIRST — outdoor temp + indoor return BEFORE any charge decision. Dirty filter = STOP. Gloves never off.";
         st.style.color = "#ffffff";
         st.style.fontWeight = "bold";
         st.style.background = "#1e3a8a";

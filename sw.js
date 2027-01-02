@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1971: status chip min 88px glove target when both zeros proven. Cache bust synced. Vocational. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1971";
+/* HVAC Allstars — offline cache (v1972: ambient-first reminder tightened on standing status. Cache bust synced. Vocational. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1972";
 const CORE = [
   "./",
   "./index.html",
