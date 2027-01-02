@@ -49,7 +49,7 @@
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
       if (chip) {
-        chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — seat LEFT (4) + Start. AMBIENT FIRST: outdoor temp + indoor return BEFORE any charge decision. Dirty filter = STOP. Wait STABLE, FEEL LINES (both hot/cold = STOP). Equalized ≠ charge. Do not recover.";
+        chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — seat LEFT (4) + Start. AMBIENT FIRST: outdoor temp + indoor return BEFORE any charge decision. Dirty filter = STOP. CLEAR PAN FIRST on float (empty pan/trap/vent/hose then re-prove switch, never jump). Wait STABLE, FEEL LINES (both hot/cold = STOP). Equalized ≠ charge. Do not recover.";
         chip.style.background = "#166534";
         chip.style.color = "#ecfdf5";
         chip.style.minHeight = "88px";
@@ -62,7 +62,7 @@
         chip.style.fontSize = "16px";
         chip.style.fontWeight = "bold";
       }
-      if (st) st.textContent = "GLOVES ON — BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. AMBIENT FIRST (outdoor + return) BEFORE charge. Dirty filter = STOP. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
+      if (st) st.textContent = "GLOVES ON — BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. AMBIENT FIRST (outdoor + return) BEFORE charge. Dirty filter = STOP. CLEAR PAN FIRST on float then re-prove. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
       window.LTBothZeroProven = true;
       return;
     }
