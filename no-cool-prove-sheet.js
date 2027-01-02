@@ -25,7 +25,11 @@
   function draw(wrap) {
     if (i >= STEPS.length) {
       wrap.innerHTML = "<header class='sb-toolbar'><strong>No-Cool Prove Path complete</strong></header><p>Score " + score + "/" + tried + ". A first-year tech follows the meter, never the jump. Prove OPEN (0 V or OL) before any touch or replace. Door sticker is law. Gloves on. Clear pan first on float then re-prove. LPC/HPC: prove cause (airflow/charge/ice/fan) before switch. After any run: FEEL LINES first (liq warm / suc cool). Both hot or both cold = STOP. EQUALIZED ≠ charge — DO NOT RECOVER.</p><button class='btn' id='nc-again' style='min-height:88px;padding:16px 24px;font-size:18px;margin-right:12px;'>Run again</button><button class='btn' id='nc-close' style='min-height:88px;padding:16px 24px;font-size:18px;'>Close</button>";
-      wrap.querySelector("#nc-close").onclick = function () { wrap.remove(); };
+      wrap.querySelector("#nc-close").onclick = function () { 
+      try { sessionStorage.setItem("nc-sheet-dismissed", "1"); } catch(e) {}
+      if (window._ncInterval) clearInterval(window._ncInterval);
+      wrap.remove(); 
+    };
       wrap.querySelector("#nc-again").onclick = function () { i = 0; score = 0; tried = 0; whyMsg = ""; draw(wrap); };
       return;
     }
@@ -41,7 +45,11 @@
       "</div>" +
       "<p class='hub-chip' style='margin-top:12px'>" + (whyMsg || "Meter the path. Never jump a safety. Gloves on.") + "</p>" +
       "<p class='muted'>Score " + score + "/" + tried + "</p>";
-    wrap.querySelector("#nc-close").onclick = function () { wrap.remove(); };
+    wrap.querySelector("#nc-close").onclick = function () { 
+      try { sessionStorage.setItem("nc-sheet-dismissed", "1"); } catch(e) {}
+      if (window._ncInterval) clearInterval(window._ncInterval);
+      wrap.remove(); 
+    };
     wrap.querySelectorAll("[data-ok]").forEach(function (b) {
       b.onclick = function () {
         tried++;
@@ -53,10 +61,14 @@
       };
     });
   }
-  var n = 0;
-  var t = setInterval(function () {
+  function tryMount() {
+    try { if (sessionStorage.getItem("nc-sheet-dismissed") === "1") return; } catch(e) {}
     mount();
-    if (++n > 30) clearInterval(t);
-  }, 400);
-  document.addEventListener("DOMContentLoaded", mount);
+  }
+  var n = 0;
+  window._ncInterval = setInterval(function () {
+    tryMount();
+    if (++n > 8) clearInterval(window._ncInterval); // only a few tries, stop fighting close
+  }, 600);
+  document.addEventListener("DOMContentLoaded", tryMount);
 })();
