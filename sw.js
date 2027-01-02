@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1965: phone LEFT rail widened to 112px so part buttons hold full 88px glove targets on 390px glass. Vocational. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1965";
+/* HVAC Allstars — offline cache (v1966: status leads with GLOVES ON WHOLE JOB + STANDING ≠ CHARGE — DO NOT RECOVER for first-year phone scan. Vocational. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1966";
 const CORE = [
 "./",
 "./index.html",
@@ -24,7 +24,7 @@ const CORE = [
 "./land-lugs-route.js",
 "./electrical-phone.js",
 "./minisplit.js?v=10",
-"./shop-floor-copy.js?v=130",
+"./shop-floor-copy.js?v=131",
 "./sandbox-seat-nudge.js?v=3",
 "./ready-stable.js?v=46",
 "./no-cool-prove-sheet.js?v=18",
