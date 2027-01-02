@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1964: tighter phone-scannable NEXT STEP: TAP RED LOCK LOTO FIRST. Then METER 24V. HOLD ZERO full green — THUMB STAYS DOWN. Seat LEFT only. Vocational. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1964";
+/* HVAC Allstars — offline cache (v1965: phone LEFT rail widened to 112px so part buttons hold full 88px glove targets on 390px glass. Vocational. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1965";
 const CORE = [
 "./",
 "./index.html",
@@ -9,7 +9,7 @@ const CORE = [
 "./phone-floor.css?v=67",
 "./phone-sandbox-fit.css?v=36",
 "./phone-p0.css?v=21",
-"./phone-rail.css?v=11",
+"./phone-rail.css?v=12",
 "./saturday-phone.css?v=5",
 "./theme-amber-bench.css?v=2",
 "./exam-epa.css?v=2",

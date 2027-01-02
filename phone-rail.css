@@ -1,11 +1,11 @@
 /* Phone rail — full part names LEFT, diamond stays on glass */
 @media (max-width: 480px) {
   .sb-layout {
-    grid-template-columns: 108px minmax(0, 1fr) !important;
+    grid-template-columns: 112px minmax(0, 1fr) !important;
   }
   .sb-palette, .parts-tray, .sb-tray, [data-parts-tray] {
-    width: 108px !important;
-    max-width: 108px !important;
+    width: 112px !important;
+    max-width: 112px !important;
   }
   .sb-palette .btn,
   .parts-tray .btn,
@@ -89,6 +89,7 @@
 
 /* v3.5.1213 phone rail spacing: more room between LEFT part buttons so full names stay readable and tappable on small phones / with gloves. Parts LEFT only. */
 /* v3.5.1962: LEFT rail part buttons min-height 88px + more padding for glove hit accuracy on shop phones. Thumb stays on button. Vocational only. No combat. */
+/* v3.5.1965: rail widened to 112px so 88px glove targets clear edges on 390px phone glass without squeeze. Vocational playability. Parts LEFT. No combat. */
 @media (max-width: 480px) {
   #sandbox-root .sb-palette [data-part],
   #sandbox-root .parts-tray [data-part],
@@ -97,6 +98,7 @@
     padding: 12px 6px !important;
     min-height: 88px !important;
     min-width: 88px !important;
+    width: 88px !important;
     line-height: 1.25 !important;
     touch-action: manipulation !important;
   }
