@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1969: tighter LPC prove in no-cool sheet (meter across ~24 V open = symptom, prove cause airflow/ice/blower/charge before switch, ice/filter first). Vocational precision. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1970";
+/* HVAC Allstars — offline cache (v1971: status chip min 88px glove target when both zeros proven. Cache bust synced. Vocational. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1971";
 const CORE = [
   "./",
   "./index.html",
