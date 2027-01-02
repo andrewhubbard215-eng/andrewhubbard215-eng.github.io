@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v35: status chip min 88px glove target + green border when both zeros proven. Hold progress shows seconds + % fill, tighter font for phone. THUMB STAYS DOWN. Early release resets BOTH. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v36: stronger AMBIENT FIRST on both-zero proven chip. Status chip min 88px glove target + green border when both zeros proven. Hold progress shows seconds + % fill, tighter font for phone. THUMB STAYS DOWN. Early release resets BOTH. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -49,7 +49,7 @@
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
       if (chip) {
-        chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — seat LEFT (4) + Start. Wait STABLE, FEEL LINES (both hot/cold = STOP). Equalized ≠ charge. Do not recover.";
+        chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — seat LEFT (4) + Start. AMBIENT FIRST: outdoor temp + indoor return BEFORE any charge decision. Dirty filter = STOP. Wait STABLE, FEEL LINES (both hot/cold = STOP). Equalized ≠ charge. Do not recover.";
         chip.style.background = "#166534";
         chip.style.color = "#ecfdf5";
         chip.style.minHeight = "88px";
@@ -62,7 +62,7 @@
         chip.style.fontSize = "16px";
         chip.style.fontWeight = "bold";
       }
-      if (st) st.textContent = "GLOVES ON — BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
+      if (st) st.textContent = "GLOVES ON — BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. AMBIENT FIRST (outdoor + return) BEFORE charge. Dirty filter = STOP. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
       window.LTBothZeroProven = true;
       return;
     }
@@ -101,7 +101,7 @@
     if (holds.low && holds.high) {
       var ban = document.getElementById("loto-banner");
       if (ban) {
-        ban.textContent = "LOTO + ZERO PROVEN — Breaker locked. Seat 4 LEFT only then Start. Equalized ≠ charge. Do not recover. GLOVES ON.";
+        ban.textContent = "LOTO + ZERO PROVEN — Breaker locked. Seat 4 LEFT only then Start. Equalized ≠ charge. Do not recover. GLOVES ON. AMBIENT FIRST.";
         ban.style.background = "#166534";
         ban.style.color = "#ecfdf5";
         ban.style.borderColor = "#22c55e";
