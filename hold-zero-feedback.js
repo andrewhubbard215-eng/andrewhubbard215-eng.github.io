@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v33: hold progress shows seconds + % fill, minHeight 88px for gloves. THUMB STAYS DOWN. Early release resets BOTH. Vocational. Early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. THUMB STAYS DOWN ON BAR — release early resets BOTH. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v34: hold progress shows seconds + % fill, tighter font for phone (42/28px) so % stays readable without overflow, minHeight 88px for gloves. THUMB STAYS DOWN. Early release resets BOTH. Vocational. Early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. THUMB STAYS DOWN ON BAR — release early resets BOTH. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -16,6 +16,8 @@
     .early-release { animation: early-flash 0.3s ease-in-out 4; }
     .mode-card, .game-name-btn { min-height: 88px !important; font-size: 16px !important; padding: 16px 18px !important; }
     #sb-formula { font-size: 18px !important; font-weight: bold; line-height: 1.4; padding: 8px; background: #1e293b; color: #fef3c7; border-radius: 4px; }
+    [id$="-prog"] { font-size: 42px !important; }
+    @media (max-width: 480px) { [id$="-prog"] { font-size: 28px !important; padding: 8px 12px !important; min-width: 120px !important; } }
   `;
   document.head.appendChild(style);
 })();
@@ -69,7 +71,7 @@
     if (!el) {
       el = document.createElement("div");
       el.id = id;
-      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:72px;padding:12px 18px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:140px;text-align:center;";
+      el.style.cssText = "position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fef3c7;font-weight:bold;font-size:42px;padding:12px 18px;border-radius:6px;border:4px solid #fbbf24;pointer-events:none;z-index:5;min-width:140px;text-align:center;min-height:88px;display:flex;align-items:center;justify-content:center;";
       el.textContent = "";
       cv.style.position = "relative";
       if (cv.parentNode) { cv.parentNode.style.position = "relative"; cv.parentNode.appendChild(el); }
@@ -95,7 +97,7 @@
       cv.classList.remove("holding-zero");
       cv.dataset.proven = "1";
       cv.style.opacity = "1";
-      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713 GLOVES"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "48px"; p.style.padding = "16px 22px";
+      var p = ensureProg(cv); p.textContent = "0.0 PROVEN \u2713 GLOVES"; p.style.background = "#166534"; p.style.color = "#fff"; p.style.borderColor = "#22c55e"; p.style.fontSize = "32px"; p.style.padding = "12px 16px";
     }
     statusMsg();
   }
@@ -117,7 +119,7 @@
         progEl.style.background = "linear-gradient(to right, #16a34a 0%, #7c2d12 0%)";
         progEl.style.color = "#fff";
         progEl.style.borderColor = "#fbbf24";
-        progEl.style.fontSize = "48px";
+        progEl.style.fontSize = "28px";
         progEl.style.minHeight = "88px";
         progEl.style.display = "flex";
         progEl.style.alignItems = "center";
@@ -131,7 +133,6 @@
           statusMsg(Math.round(pct));
           if (elapsed < 1000) timers[side + "raf"] = requestAnimationFrame(tickProg);
           else prove(side);
-        }
         }
         timers[side] = setTimeout(function () { prove(side); }, 1000);
         tickProg();
@@ -152,11 +153,11 @@
             resetBothVisuals();
             var p = document.getElementById(cv.id + "-prog");
             if (p) {
-              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s \u2014 BOTH RESET. Full re-prove. GLOVES ON.";
+              p.textContent = "EARLY " + (heldMs/1000).toFixed(1) + "s — BOTH RESET. Full re-prove. GLOVES ON.";
               p.style.background = "#7f1d1d";
               p.style.color = "#fff";
               p.style.borderColor = "#ef4444";
-              p.style.fontSize = "36px";
+              p.style.fontSize = "24px";
               p.classList.add("early-release");
               setTimeout(function () { if (p && !holds[side] && !progress[side]) { p.textContent = ""; p.classList.remove("early-release"); } }, 3000);
             }
