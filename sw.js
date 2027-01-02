@@ -1,5 +1,5 @@
-/* HVAC Allstars — offline cache (v1967: status leads with GLOVES ON WHOLE JOB + STANDING ≠ CHARGE — DO NOT RECOVER for first-year phone scan. No-cool sheet LPC prove added. Vocational. Parts LEFT. No combat. */
-const VER = "lt-allstars-v1967";
+/* HVAC Allstars — offline cache (v1968: hold-zero progress % fill tighter for phone glove visibility (font 42/28px, minHeight 88px locked). Vocational playability. Parts LEFT. No combat. */
+const VER = "lt-allstars-v1968";
 const CORE = [
 "./",
 "./index.html",
@@ -16,7 +16,7 @@ const CORE = [
 "./sku.js?v=17",
 "./sandbox.js",
 "./analog-gauges.js?v=26",
-"./hold-zero-feedback.js?v=32",
+"./hold-zero-feedback.js?v=34",
 "./service.js",
 "./route-ticket-gauges.js",
 "./clock-in-floor.js?v=61",
