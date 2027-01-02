@@ -1,4 +1,4 @@
-/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v34: hold progress shows seconds + % fill, tighter font for phone (42/28px) so % stays readable without overflow, minHeight 88px for gloves. THUMB STAYS DOWN. Early release resets BOTH. Vocational. Early release on EITHER dial resets BOTH proven zeros — full re-prove required. Both must hold solid 0.0 before seat. Re-prove every ticket. THUMB STAYS DOWN ON BAR — release early resets BOTH. */
+/* hold-zero early-release timing feedback — vocational. Gloves. Parts LEFT. No combat. v35: status chip min 88px glove target + green border when both zeros proven. Hold progress shows seconds + % fill, tighter font for phone. THUMB STAYS DOWN. Early release resets BOTH. */
 (function(){
   var style = document.createElement("style");
   style.textContent = `
@@ -48,12 +48,30 @@
     var st = document.getElementById("sb-status");
     var chip = document.getElementById("sb-eq-chip");
     if (holds.low && holds.high) {
-      if (chip) { chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — seat LEFT (4) + Start. Wait STABLE, FEEL LINES (both hot/cold = STOP). Equalized ≠ charge. Do not recover."; chip.style.background = "#166534"; chip.style.color = "#ecfdf5"; }
+      if (chip) {
+        chip.textContent = "GLOVES ON — BOTH ZERO PROVEN — seat LEFT (4) + Start. Wait STABLE, FEEL LINES (both hot/cold = STOP). Equalized ≠ charge. Do not recover.";
+        chip.style.background = "#166534";
+        chip.style.color = "#ecfdf5";
+        chip.style.minHeight = "88px";
+        chip.style.display = "flex";
+        chip.style.alignItems = "center";
+        chip.style.justifyContent = "center";
+        chip.style.border = "4px solid #22c55e";
+        chip.style.borderRadius = "8px";
+        chip.style.padding = "12px";
+        chip.style.fontSize = "16px";
+        chip.style.fontWeight = "bold";
+      }
       if (st) st.textContent = "GLOVES ON — BOTH PROVEN ZERO — seat LEFT (4 parts) then Start. 2 min STABLE then FEEL LINES (gloved hand) → hit GLOVES ON confirm → then SH/SC. Re-prove ZERO every ticket.";
       window.LTBothZeroProven = true;
       return;
     }
     window.LTBothZeroProven = false;
+    if (chip) {
+      chip.style.minHeight = "";
+      chip.style.border = "";
+      chip.style.display = "";
+    }
     var parts = [];
     if (holds.low) parts.push("LOW proven");
     else if (progress.low > 0) parts.push("HOLDING LOW — THUMB STAYS DOWN ON BAR (early release resets BOTH)");
@@ -61,7 +79,7 @@
     else if (progress.high > 0) parts.push("HOLDING HIGH — THUMB STAYS DOWN ON BAR (early release resets BOTH)");
     var proven = (holds.low ? 1 : 0) + (holds.high ? 1 : 0);
     var pctNote = livePct ? " HOLDING " + livePct + "% — " : " ";
-    var msg = "ZERO " + proven + "/2." + pctNote + "THUMB STAYS DOWN ON GREEN BAR ONLY. " + (parts.length ? parts.join(" · ") : "HOLD each dial FULL green ~1s until solid 0.0 (one then other OK).") + " Early release resets BOTH. Both proven before seat LEFT. Re-prove every ticket. GLOVES ON.");
+    var msg = "ZERO " + proven + "/2." + pctNote + "THUMB STAYS DOWN ON GREEN BAR ONLY. " + (parts.length ? parts.join(" · ") : "HOLD each dial FULL green ~1s until solid 0.0 (one then other OK).") + " Early release resets BOTH. Both proven before seat LEFT. Re-prove every ticket. GLOVES ON.";
     if (chip) chip.textContent = msg;
     if (st) st.textContent = msg;
   }
